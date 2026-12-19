@@ -1,0 +1,2140 @@
+{
+  "meta": {
+    "total_npcs": 87,
+    "base_npcs": 79,
+    "dlc_npcs": 8,
+    "total_places": 87,
+    "base_places": 84,
+    "dlc_places": 3,
+    "total_lamp_subregions": 54,
+    "sources": [
+      "Bloodborne Complete Edition (v1.09) Local PS4 Archives — dvdroot_ps4/msg/engus/item.msgbnd.dcx (NpcName.fmg, PlaceName.fmg)",
+      "Bloodborne Complete Edition (v1.09) Local PS4 Archives — dvdroot_ps4/msg/engus/menu.msgbnd.dcx (EventText.fmg lamp warp destinations)",
+      "Bloodborne Complete Edition (v1.09) Local PS4 Archives — dvdroot_ps4/msg/jpnjp/item.msgbnd.dcx (Japanese NpcName & PlaceName)"
+    ]
+  },
+  "npcs": [
+    {
+      "fmg_id": 1000,
+      "name": "Madman's Escort",
+      "raw_fmg_text": "Madman's Escort",
+      "jpn_name": "異常者の側近",
+      "category": "Chalice Dungeon Boss Escort",
+      "dlc": "Base Game",
+      "region": "Lower Hintertomb Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Companion hunter summoned alongside Forgotten Madman."
+    },
+    {
+      "fmg_id": 1010,
+      "name": "Forgotten Madman",
+      "raw_fmg_text": "Forgotten Madman",
+      "jpn_name": "忘れられた異常者",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Lower Hintertomb Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Healing Church / Byrgenwerth madman boss in Hintertomb Layer 2."
+    },
+    {
+      "fmg_id": 6400,
+      "name": "Old Hunter Henryk",
+      "raw_fmg_text": "Old Hunter Henryk",
+      "jpn_name": "古狩人ヘンリック",
+      "category": "Old Hunter / Hostile Hunter",
+      "dlc": "Base Game",
+      "region": "Tomb of Oedon / Forbidden Woods",
+      "is_cut_or_internal": false,
+      "notes": "Gascoigne's veteran partner; hunted by Eileen at Tomb of Oedon and summonable as an Old Hunter with Impurity."
+    },
+    {
+      "fmg_id": 6500,
+      "name": "Valtr, Master of the League",
+      "raw_fmg_text": "Valtr, Master of the League",
+      "jpn_name": "連盟の長、ヴァルトール",
+      "category": "Covenant Leader / Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Forbidden Woods / Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Bucket-helmed Master of the League; summonable for Ludwig."
+    },
+    {
+      "fmg_id": 6505,
+      "name": "Valtr, Beast Eater",
+      "raw_fmg_text": "Valtr, Beast Eater",
+      "jpn_name": "獣喰らいのヴァルトール",
+      "category": "Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Forbidden Woods / Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Helm-less form of Valtr after bequeathing the Master's Iron Helm."
+    },
+    {
+      "fmg_id": 6530,
+      "name": "Yamamura the Wanderer",
+      "raw_fmg_text": "Yamamura the Wanderer",
+      "jpn_name": "流浪の狩人、ヤマムラ",
+      "category": "Old Hunter Summon (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Underground Cell / Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Eastern hunter driven mad by the hunt; imprisoned in the Underground Cell."
+    },
+    {
+      "fmg_id": 6540,
+      "name": "Younger Madaras Twin",
+      "raw_fmg_text": "Younger Madaras Twin",
+      "jpn_name": "マダラスの弟",
+      "category": "Old Hunter Summon / Hostile Hunter",
+      "dlc": "Base Game",
+      "region": "Forbidden Woods",
+      "is_cut_or_internal": false,
+      "notes": "Surviving Madaras Twin; summonable with Impurity and hostile after Valtr's departure."
+    },
+    {
+      "fmg_id": 6550,
+      "name": "Mensis Scholar Damian",
+      "raw_fmg_text": "Mensis Scholar Damian",
+      "jpn_name": "メンシスのダミアーン",
+      "category": "Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Byrgenwerth / Upper Cathedral Ward",
+      "is_cut_or_internal": false,
+      "notes": "Choir/Mensis arcane scholar summonable against Rom and Ebrietas."
+    },
+    {
+      "fmg_id": 6600,
+      "name": "Henriett",
+      "raw_fmg_text": "Henriett",
+      "jpn_name": "ヘンリエット",
+      "category": "Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Cathedral Ward / Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Kirkhammer-wielding Old Hunter summonable for Vicar Amelia and Laurence."
+    },
+    {
+      "fmg_id": 6640,
+      "name": "Defector Antal",
+      "raw_fmg_text": "Defector Antal",
+      "jpn_name": "離反者アンタル",
+      "category": "Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Old Yharnam / Yahar'gul",
+      "is_cut_or_internal": false,
+      "notes": "Former Yahar'gul scholar summonable against Darkbeast Paarl and The One Reborn."
+    },
+    {
+      "fmg_id": 7040,
+      "name": "Tomb Prospector Olek",
+      "raw_fmg_text": "Tomb Prospector Olek",
+      "jpn_name": "墓暴きオレック",
+      "category": "Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Tomb Prospector cooperator found across Pthumerian Chalice Dungeons."
+    },
+    {
+      "fmg_id": 7045,
+      "name": "Tomb Prospector Gremia",
+      "raw_fmg_text": "Tomb Prospector Gremia",
+      "jpn_name": "墓暴きサー・グレミア",
+      "category": "Cut / Chalice Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Sir Gremia (JPN: 墓暴きサー・グレミア), referenced by Gremia Tomb."
+    },
+    {
+      "fmg_id": 7060,
+      "name": "Beastclaw Jozef",
+      "raw_fmg_text": "Beastclaw Jozef",
+      "jpn_name": "獣爪のユゼフ",
+      "category": "Chalice Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Lower Loran Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Beast Claw-wielding hunter summonable in Chalice Dungeons."
+    },
+    {
+      "fmg_id": 7160,
+      "name": "Queen Killer",
+      "raw_fmg_text": "Queen Killer",
+      "jpn_name": "女王殺し",
+      "category": "Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Cursed Pthumerian Defilement / Pthumeru Ihyll",
+      "is_cut_or_internal": false,
+      "notes": "Iconic Gold Ardeo & Logarius' Wheel hunter summonable before Amygdala and Queen Yharnam."
+    },
+    {
+      "fmg_id": 7300,
+      "name": "Vitus",
+      "raw_fmg_text": "Vitus",
+      "jpn_name": "ヴィート",
+      "category": "Chalice Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Isz / Loran Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Old Hunter cooperator in deep Chalice Dungeons."
+    },
+    {
+      "fmg_id": 7310,
+      "name": "Madman Wallar",
+      "raw_fmg_text": "Madman Wallar",
+      "jpn_name": "異常者ワラー",
+      "category": "Chalice Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Loran / Pthumeru Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Labyrinth Madman-inspired Old Hunter summon."
+    },
+    {
+      "fmg_id": 101000,
+      "name": "Degenerate Beast",
+      "raw_fmg_text": "Degenerate Beast",
+      "jpn_name": "堕落者の獣",
+      "category": "Cut / Unused Entity",
+      "dlc": "Base Game",
+      "region": "Cut Content",
+      "is_cut_or_internal": true,
+      "notes": "Unused enemy/boss name entry (JPN: 堕落者の獣)."
+    },
+    {
+      "fmg_id": 106000,
+      "name": "Brainsucker",
+      "raw_fmg_text": "Brainsucker",
+      "jpn_name": "脳喰らい",
+      "category": "Chalice Dungeon Boss / Kin Enemy",
+      "dlc": "Base Game",
+      "region": "Upper Cathedral Ward / Isz",
+      "is_cut_or_internal": false,
+      "notes": "Tentacled Choir Insight-draining Kin; appears as a Chalice boss."
+    },
+    {
+      "fmg_id": 127000,
+      "name": "Maneater Boar",
+      "raw_fmg_text": "Maneater Boar",
+      "jpn_name": "人喰い豚",
+      "category": "Chalice Dungeon Boss / Beast",
+      "dlc": "Base Game",
+      "region": "Central Yharnam / Pthumeru",
+      "is_cut_or_internal": false,
+      "notes": "Giant mutated boar boss variant in Chalice Dungeons."
+    },
+    {
+      "fmg_id": 209000,
+      "name": "Blood-starved Beast",
+      "raw_fmg_text": "Blood-starved Beast",
+      "jpn_name": "血に渇いた獣",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Church of the Good Chalice, Old Yharnam",
+      "is_cut_or_internal": false,
+      "notes": "Flayed poison beast guarding the Pthumeru Chalice."
+    },
+    {
+      "fmg_id": 209010,
+      "name": "Blood-starved Beast",
+      "raw_fmg_text": "Blood-starved Beast",
+      "jpn_name": "血に渇いた獣",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Hintertomb / Ailing Loran",
+      "is_cut_or_internal": false,
+      "notes": "Chalice Labyrinth variant of the Blood-starved Beast."
+    },
+    {
+      "fmg_id": 210000,
+      "name": "The Witch of Hemwick",
+      "raw_fmg_text": "The Witch of Hemwick",
+      "jpn_name": "ヘムウィックの魔女",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Witch's Abode, Hemwick Charnel Lane",
+      "is_cut_or_internal": false,
+      "notes": "Eye-gouging crone guarding the Rune Workshop Tool."
+    },
+    {
+      "fmg_id": 212010,
+      "name": "Shadow of Yharnam",
+      "raw_fmg_text": "Shadow of Yharnam",
+      "jpn_name": "ヤーナムの影",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Forbidden Grave, Forbidden Woods",
+      "is_cut_or_internal": false,
+      "notes": "Katana-wielding Shadow of Queen Yharnam."
+    },
+    {
+      "fmg_id": 212020,
+      "name": "Shadow of Yharnam",
+      "raw_fmg_text": "Shadow of Yharnam",
+      "jpn_name": "ヤーナムの影",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Forbidden Grave, Forbidden Woods",
+      "is_cut_or_internal": false,
+      "notes": "Candle and katana pyromancer Shadow of Queen Yharnam."
+    },
+    {
+      "fmg_id": 212030,
+      "name": "Shadow of Yharnam",
+      "raw_fmg_text": "Shadow of Yharnam",
+      "jpn_name": "ヤーナムの影",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Forbidden Grave, Forbidden Woods",
+      "is_cut_or_internal": false,
+      "notes": "Tonitrus/mace and fire-orb Shadow of Queen Yharnam."
+    },
+    {
+      "fmg_id": 216000,
+      "name": "Keeper of the Old Lords",
+      "raw_fmg_text": "Keeper of the Old Lords",
+      "jpn_name": "旧主の番人",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Central Pthumeru / Defiled Chalice",
+      "is_cut_or_internal": false,
+      "notes": "Pyromancer guardian of the slumbering Pthumerian sovereigns; wears Bone Ash Set."
+    },
+    {
+      "fmg_id": 218000,
+      "name": "Loran Silverbeast",
+      "raw_fmg_text": "Loran Silverbeast",
+      "jpn_name": "ローランの銀獣",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Loran / Nightmare Frontier",
+      "is_cut_or_internal": false,
+      "notes": "Torch-bearing Loran Silverbeast boss variant."
+    },
+    {
+      "fmg_id": 232000,
+      "name": "Martyr Logarius",
+      "raw_fmg_text": "Martyr Logarius",
+      "jpn_name": "殉教者ローゲリウス",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Logarius' Seat, Forsaken Castle Cainhurst",
+      "is_cut_or_internal": false,
+      "notes": "Leader of the Executioners wearing the Crown of Illusions to seal Queen Annalise."
+    },
+    {
+      "fmg_id": 251000,
+      "name": "Ebrietas, Daughter of the Cosmos",
+      "raw_fmg_text": "Ebrietas, Daughter of the Cosmos",
+      "jpn_name": "星の娘、エーブリエタース",
+      "category": "Great One Boss",
+      "dlc": "Base Game",
+      "region": "Altar of Despair, Upper Cathedral Ward",
+      "is_cut_or_internal": false,
+      "notes": "Left-behind Great One communed with by the Choir."
+    },
+    {
+      "fmg_id": 251010,
+      "name": "Ebrietas, Daughter of the Cosmos",
+      "raw_fmg_text": "Ebrietas, Daughter of the Cosmos",
+      "jpn_name": "星の娘、エーブリエタース",
+      "category": "Chalice Great One Boss",
+      "dlc": "Base Game",
+      "region": "Great Isz Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Isz Gravestone Layer 3 encounter with Ebrietas."
+    },
+    {
+      "fmg_id": 257000,
+      "name": "Celestial Emissary",
+      "raw_fmg_text": "Celestial Emissary",
+      "jpn_name": "星界からの使者",
+      "category": "Kin Boss",
+      "dlc": "Base Game",
+      "region": "Lumenflower Gardens, Upper Cathedral Ward",
+      "is_cut_or_internal": false,
+      "notes": "Orphanage Kin created by the Choir as a vessel for cosmic communion."
+    },
+    {
+      "fmg_id": 257010,
+      "name": "Celestial Emissary",
+      "raw_fmg_text": "Celestial Emissary",
+      "jpn_name": "星界からの使者",
+      "category": "Chalice Kin Boss",
+      "dlc": "Base Game",
+      "region": "Great Isz Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Isz Gravestone encounter with the Celestial Emissary."
+    },
+    {
+      "fmg_id": 271000,
+      "name": "Father Gascoigne",
+      "raw_fmg_text": "Father Gascoigne",
+      "jpn_name": "ガスコイン神父",
+      "category": "Boss / Old Hunter Summon",
+      "dlc": "Base Game",
+      "region": "Central Yharnam / Tomb of Oedon",
+      "is_cut_or_internal": false,
+      "notes": "Co-op Old Hunter summon entry for Father Gascoigne before Cleric Beast."
+    },
+    {
+      "fmg_id": 272000,
+      "name": "Father Gascoigne",
+      "raw_fmg_text": "Father Gascoigne",
+      "jpn_name": "ガスコイン神父",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Tomb of Oedon, Central Yharnam",
+      "is_cut_or_internal": false,
+      "notes": "Boss encounter entry for Father Gascoigne."
+    },
+    {
+      "fmg_id": 304000,
+      "name": "Merciless Watcher",
+      "raw_fmg_text": "Merciless Watcher",
+      "jpn_name": "残酷な守り人",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Club/cleaver Pthumerian tomb guardian."
+    },
+    {
+      "fmg_id": 304001,
+      "name": "Watcher Chieftain",
+      "raw_fmg_text": "Watcher Chieftain",
+      "jpn_name": "守り人の長",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Shotgun-wielding Chieftain of the Merciless Watchers."
+    },
+    {
+      "fmg_id": 304002,
+      "name": "Merciless Watcher",
+      "raw_fmg_text": "Merciless Watcher",
+      "jpn_name": "残酷な守り人",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Blade-wielding Merciless Watcher."
+    },
+    {
+      "fmg_id": 304003,
+      "name": "Merciless Watcher",
+      "raw_fmg_text": "Merciless Watcher",
+      "jpn_name": "残酷な守り人",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Lantern/halberd Merciless Watcher."
+    },
+    {
+      "fmg_id": 305000,
+      "name": "Pthumerian Descendant",
+      "raw_fmg_text": "Pthumerian Descendant",
+      "jpn_name": "トゥメルの末裔",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Central Pthumeru / Pthumeru Ihyll",
+      "is_cut_or_internal": false,
+      "notes": "Shotel-boomeranging scion of ancient Pthumeru."
+    },
+    {
+      "fmg_id": 305001,
+      "name": "Pthumerian Descendant",
+      "raw_fmg_text": "Pthumerian Descendant",
+      "jpn_name": "トゥメルの末裔",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumeru Ihyll",
+      "is_cut_or_internal": false,
+      "notes": "High-tier Pthumeru Ihyll Pthumerian Descendant."
+    },
+    {
+      "fmg_id": 305002,
+      "name": "Pthumerian Elder",
+      "raw_fmg_text": "Pthumerian Elder",
+      "jpn_name": "トゥメルの古老",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Lower Hintertomb / Pthumeru Ihyll",
+      "is_cut_or_internal": false,
+      "notes": "Pyromancy-wielding Pthumerian Elder."
+    },
+    {
+      "fmg_id": 306000,
+      "name": "Pthumerian Bride",
+      "raw_fmg_text": "Pthumerian Bride",
+      "jpn_name": "トゥメルの花嫁",
+      "category": "Cut / Internal Boss Variant",
+      "dlc": "Base Game",
+      "region": "Pthumeru Ihyll",
+      "is_cut_or_internal": true,
+      "notes": "Early/internal title 'Pthumerian Bride' (JPN: トゥメルの花嫁) for Queen Yharnam."
+    },
+    {
+      "fmg_id": 306001,
+      "name": "Yharnam, Pthumerian Queen",
+      "raw_fmg_text": "Yharnam, Pthumerian Queen",
+      "jpn_name": "トゥメルの女王、ヤーナム",
+      "category": "Chalice Sovereign Boss",
+      "dlc": "Base Game",
+      "region": "Pthumeru Ihyll (Layer 3)",
+      "is_cut_or_internal": false,
+      "notes": "Blood-bound Pthumerian monarch and mother of Mergo."
+    },
+    {
+      "fmg_id": 313000,
+      "name": "Undead Giant",
+      "raw_fmg_text": "Undead Giant",
+      "jpn_name": "死体の巨人",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Blade-and-cannon Undead Giant guardian of the labyrinth."
+    },
+    {
+      "fmg_id": 403000,
+      "name": "Living Failures",
+      "raw_fmg_text": "Living Failures",
+      "jpn_name": "失敗作たち",
+      "category": "Kin Boss (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Lumenwood Garden, Research Hall",
+      "is_cut_or_internal": false,
+      "notes": "Imperfect celestial results of the Research Hall's Brain Fluid experiments."
+    },
+    {
+      "fmg_id": 450000,
+      "name": "Laurence, the First Vicar",
+      "raw_fmg_text": "Laurence, the First Vicar",
+      "jpn_name": "初代教区長ローレンス",
+      "category": "Boss (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Nightmare Grand Cathedral, Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Flaming Cleric Beast incarnation of Laurence, founder of the Healing Church."
+    },
+    {
+      "fmg_id": 451000,
+      "name": "Ludwig the Accursed",
+      "raw_fmg_text": "Ludwig the Accursed",
+      "jpn_name": "醜い獣、ルドウイーク",
+      "category": "Boss Phase I (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Underground Corpse Pile, Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Grotesque equine beast form of the Church's first hunter."
+    },
+    {
+      "fmg_id": 451005,
+      "name": "Ludwig, the Holy Blade",
+      "raw_fmg_text": "Ludwig, the Holy Blade",
+      "jpn_name": "聖剣のルドウイーク",
+      "category": "Boss Phase II (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Underground Corpse Pile, Hunter's Nightmare",
+      "is_cut_or_internal": false,
+      "notes": "Reawakened swordsman form of Ludwig wielding the Holy Moonlight Sword."
+    },
+    {
+      "fmg_id": 452000,
+      "name": "Lady Maria of the Astral Clocktower",
+      "raw_fmg_text": "Lady Maria of the Astral Clocktower",
+      "jpn_name": "時計塔のマリア",
+      "category": "Boss (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Astral Clocktower",
+      "is_cut_or_internal": false,
+      "notes": "Cainhurst kinswoman and Gehrman's finest pupil guarding the Fishing Hamlet."
+    },
+    {
+      "fmg_id": 453000,
+      "name": "Orphan of Kos",
+      "raw_fmg_text": "Orphan of Kos",
+      "jpn_name": "ゴースの遺子",
+      "category": "Great One Boss Phase I (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Coast, Fishing Hamlet",
+      "is_cut_or_internal": false,
+      "notes": "Wizened newborn child of Mother Kos."
+    },
+    {
+      "fmg_id": 454000,
+      "name": "Orphan of Kos",
+      "raw_fmg_text": "Orphan of Kos",
+      "jpn_name": "ゴースの遺子",
+      "category": "Great One Boss Phase II (DLC)",
+      "dlc": "The Old Hunters",
+      "region": "Coast, Fishing Hamlet",
+      "is_cut_or_internal": false,
+      "notes": "Winged lightning-calling second phase of the Orphan of Kos."
+    },
+    {
+      "fmg_id": 500000,
+      "name": "Cleric Beast",
+      "raw_fmg_text": "Cleric Beast",
+      "jpn_name": "聖職者の獣",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Great Bridge, Central Yharnam",
+      "is_cut_or_internal": false,
+      "notes": "Transformed Healing Church cleric stalking the Great Bridge."
+    },
+    {
+      "fmg_id": 501000,
+      "name": "Watchdog of the Old Lords",
+      "raw_fmg_text": "Watchdog of the Old Lords",
+      "jpn_name": "旧主の番犬",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumerian Labyrinth / Defiled Chalice",
+      "is_cut_or_internal": false,
+      "notes": "Magma-bleeding hound guarding the tombs of the Old Lords."
+    },
+    {
+      "fmg_id": 502000,
+      "name": "Vicar Amelia",
+      "raw_fmg_text": "Vicar Amelia",
+      "jpn_name": "教区長エミーリア",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Grand Cathedral, Cathedral Ward",
+      "is_cut_or_internal": false,
+      "notes": "White-robed Vicar transformed while clutching her Gold Pendant before Laurence's Skull."
+    },
+    {
+      "fmg_id": 504000,
+      "name": "Loran Darkbeast",
+      "raw_fmg_text": "Loran Darkbeast",
+      "jpn_name": "ローランの黒獣",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Lower Loran Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Giant bolt-charged Loran Darkbeast."
+    },
+    {
+      "fmg_id": 504010,
+      "name": "Abhorrent Beast",
+      "raw_fmg_text": "Abhorrent Beast",
+      "jpn_name": "恐ろしい獣",
+      "category": "Boss / Chalice Boss",
+      "dlc": "Base Game",
+      "region": "Forbidden Woods / Ailing & Lower Loran",
+      "is_cut_or_internal": false,
+      "notes": "Wind-and-bolt beast form of the Suspicious Beggar and Loran counterpart."
+    },
+    {
+      "fmg_id": 507000,
+      "name": "The One Reborn",
+      "raw_fmg_text": "The One Reborn",
+      "jpn_name": "再誕者",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Advent Plaza, Yahar'gul",
+      "is_cut_or_internal": false,
+      "notes": "Amalgamation of abducted Yharnam corpses summoned by Mensis Chime Maidens under the Blood Moon."
+    },
+    {
+      "fmg_id": 508000,
+      "name": "Darkbeast Paarl",
+      "raw_fmg_text": "Darkbeast Paarl",
+      "jpn_name": "黒獣パール",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Graveyard of the Darkbeast, Old Yharnam",
+      "is_cut_or_internal": false,
+      "notes": "Skeletal bolt-wreathed Darkbeast linking Old Yharnam to Lower Cathedral Ward."
+    },
+    {
+      "fmg_id": 508010,
+      "name": "Loran Darkbeast",
+      "raw_fmg_text": "Loran Darkbeast",
+      "jpn_name": "ローランの黒獣",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Lower Loran Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Depth 5 Lower Loran Darkbeast variant."
+    },
+    {
+      "fmg_id": 509000,
+      "name": "Bloodletting Beast",
+      "raw_fmg_text": "Bloodletting Beast",
+      "jpn_name": "獣血の主",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Lower Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "JPN: 獣血の主 ('Host of the Beast Blood') — headless/parasite-ridden progenitor beast."
+    },
+    {
+      "fmg_id": 509010,
+      "name": "Bloodletting Beast",
+      "raw_fmg_text": "Bloodletting Beast",
+      "jpn_name": "獣血の主",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Pthumeru Ihyll",
+      "is_cut_or_internal": false,
+      "notes": "Headless centipede-crowned Bloodletting Beast ('Host of the Beast Blood') in Pthumeru Ihyll."
+    },
+    {
+      "fmg_id": 510000,
+      "name": "Rom, the Vacuous Spider",
+      "raw_fmg_text": "Rom, the Vacuous Spider",
+      "jpn_name": "白痴の蜘蛛、ロマ",
+      "category": "Kin Boss",
+      "dlc": "Base Game",
+      "region": "Moonside Lake, Byrgenwerth",
+      "is_cut_or_internal": false,
+      "notes": "Former Byrgenwerth scholar granted eyes by Kos; holds back the Blood Moon illusion."
+    },
+    {
+      "fmg_id": 510010,
+      "name": "Rom, the Vacuous Spider",
+      "raw_fmg_text": "Rom, the Vacuous Spider",
+      "jpn_name": "白痴の蜘蛛、ロマ",
+      "category": "Chalice Kin Boss",
+      "dlc": "Base Game",
+      "region": "Lower Pthumerian Labyrinth",
+      "is_cut_or_internal": false,
+      "notes": "Subterranean Chalice encounter with Rom, the Vacuous Spider."
+    },
+    {
+      "fmg_id": 511000,
+      "name": "Great One Beast",
+      "raw_fmg_text": "Great One Beast",
+      "jpn_name": "大いなる上位者の獣",
+      "category": "Cut Chalice Boss",
+      "dlc": "Base Game",
+      "region": "Cut Chalice Content",
+      "is_cut_or_internal": true,
+      "notes": "Famous cut 'Great One Beast' (JPN: 大いなる上位者の獣, Fauna the Silverbeast) preserved in game files."
+    },
+    {
+      "fmg_id": 512000,
+      "name": "Amygdala",
+      "raw_fmg_text": "Amygdala",
+      "jpn_name": "アメンドーズ",
+      "category": "Great One Boss",
+      "dlc": "Base Game",
+      "region": "Amygdala's Chamber, Nightmare Frontier",
+      "is_cut_or_internal": false,
+      "notes": "Multi-armed lesser Great One presiding over the Nightmare Frontier."
+    },
+    {
+      "fmg_id": 512010,
+      "name": "Amygdala",
+      "raw_fmg_text": "Amygdala",
+      "jpn_name": "アメンドーズ",
+      "category": "Chalice Great One Boss",
+      "dlc": "Base Game",
+      "region": "Cursed Pthumerian Defilement",
+      "is_cut_or_internal": false,
+      "notes": "Defiled Chalice Layer 3 encounter with Amygdala."
+    },
+    {
+      "fmg_id": 540000,
+      "name": "Moon Presence",
+      "raw_fmg_text": "Moon Presence",
+      "jpn_name": "月の魔物",
+      "category": "Great One Final Boss",
+      "dlc": "Base Game",
+      "region": "Hunter's Dream",
+      "is_cut_or_internal": false,
+      "notes": "JPN: 月の魔物 — Flora, the nameless Paleblood Moon Presence beckoned by Laurence and Gehrman."
+    },
+    {
+      "fmg_id": 551000,
+      "name": "Mergo's Wet Nurse",
+      "raw_fmg_text": "Mergo's Wet Nurse",
+      "jpn_name": "メルゴーの乳母",
+      "category": "Great One Boss",
+      "dlc": "Base Game",
+      "region": "Wet Nurse's Lunarium, Nightmare of Mensis",
+      "is_cut_or_internal": false,
+      "notes": "Multi-bladed guardian shrouding the invisible infant Great One Mergo."
+    },
+    {
+      "fmg_id": 551010,
+      "name": "Mergo's Wet Nurse",
+      "raw_fmg_text": "Mergo's Wet Nurse",
+      "jpn_name": "メルゴーの乳母",
+      "category": "Unused Boss Variant",
+      "dlc": "Base Game",
+      "region": "Nightmare of Mensis",
+      "is_cut_or_internal": false,
+      "notes": "Secondary NpcName entry for Mergo's Wet Nurse."
+    },
+    {
+      "fmg_id": 750000,
+      "name": "Beast-possessed Soul",
+      "raw_fmg_text": "Beast-possessed Soul",
+      "jpn_name": "獣憑き",
+      "category": "Chalice Dungeon Boss",
+      "dlc": "Base Game",
+      "region": "Central Pthumeru / Ailing Loran",
+      "is_cut_or_internal": false,
+      "notes": "Pyrokinetic horned beast boss and wandering labyrinth creature."
+    },
+    {
+      "fmg_id": 802000,
+      "name": "Slug Princess",
+      "raw_fmg_text": "Slug Princess",
+      "jpn_name": "ナメクジ王女",
+      "category": "Cut / Unused Entity",
+      "dlc": "Base Game",
+      "region": "Cut Content",
+      "is_cut_or_internal": true,
+      "notes": "Unused 'Slug Princess' entry (JPN: ナメクジの王女)."
+    },
+    {
+      "fmg_id": 803000,
+      "name": "Heroine Doll",
+      "raw_fmg_text": "Heroine Doll",
+      "jpn_name": "人形のヒロイン",
+      "category": "Internal / Cut Entity",
+      "dlc": "Base Game",
+      "region": "Hunter's Dream",
+      "is_cut_or_internal": true,
+      "notes": "Internal developer name 'Heroine Doll' (JPN: ヒロイン人形) for the Plain Doll."
+    },
+    {
+      "fmg_id": 804000,
+      "name": "Gehrman, the First Hunter",
+      "raw_fmg_text": "Gehrman, the First Hunter",
+      "jpn_name": "最初の狩人、ゲールマン",
+      "category": "Final Boss",
+      "dlc": "Base Game",
+      "region": "Hunter's Dream",
+      "is_cut_or_internal": false,
+      "notes": "First Hunter boss encounter beneath the burning Workshop's great tree."
+    },
+    {
+      "fmg_id": 805000,
+      "name": "Gehrman, the First Hunter",
+      "raw_fmg_text": "Gehrman, the First Hunter",
+      "jpn_name": "最初の狩人、ゲールマン",
+      "category": "Final Boss Variant",
+      "dlc": "Base Game",
+      "region": "Hunter's Dream",
+      "is_cut_or_internal": false,
+      "notes": "Secondary NpcName entry for Gehrman, the First Hunter."
+    },
+    {
+      "fmg_id": 899000,
+      "name": "Micolash, Host of the Nightmare",
+      "raw_fmg_text": "Micolash, Host of the Nightmare",
+      "jpn_name": "悪夢の主、ミコラーシュ",
+      "category": "Boss",
+      "dlc": "Base Game",
+      "region": "Mergo's Loft, Nightmare of Mensis",
+      "is_cut_or_internal": false,
+      "notes": "Presiding master of the School of Mensis trapped in nightmare long after his waking corpse mummified."
+    },
+    {
+      "fmg_id": 899010,
+      "name": "Vileblood Hunter Alfred",
+      "raw_fmg_text": "Vileblood Hunter Alfred",
+      "jpn_name": "血族狩りアルフレート",
+      "category": "Co-op Ally / NPC",
+      "dlc": "Base Game",
+      "region": "Old Yharnam / Cathedral Ward",
+      "is_cut_or_internal": false,
+      "notes": "NpcName banner title for Alfred when summoned in Old Yharnam."
+    },
+    {
+      "fmg_id": 900020,
+      "name": "The Vileblood",
+      "raw_fmg_text": "The Vileblood",
+      "jpn_name": "穢れた血族",
+      "category": "Covenant Adversary Title",
+      "dlc": "Base Game",
+      "region": "Multiplayer",
+      "is_cut_or_internal": false,
+      "notes": "Title displayed for Cainhurst Vileblood oath-bearers."
+    },
+    {
+      "fmg_id": 900030,
+      "name": "The Executioners",
+      "raw_fmg_text": "The Executioners",
+      "jpn_name": "処刑隊",
+      "category": "Covenant Adversary Title",
+      "dlc": "Base Game",
+      "region": "Multiplayer",
+      "is_cut_or_internal": false,
+      "notes": "Title displayed for Healing Church Executioner oath-bearers."
+    },
+    {
+      "fmg_id": 900040,
+      "name": "Hunter of Hunters",
+      "raw_fmg_text": "Hunter of Hunters",
+      "jpn_name": "狩人狩り",
+      "category": "Covenant Adversary Title",
+      "dlc": "Base Game",
+      "region": "Multiplayer",
+      "is_cut_or_internal": false,
+      "notes": "Title displayed for Eileen's Hunter of Hunters oath-bearers."
+    },
+    {
+      "fmg_id": 901040,
+      "name": "Nameless Tomb Prospector",
+      "raw_fmg_text": "Nameless Tomb Prospector",
+      "jpn_name": "名も無き墓暴き",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused named Tomb Prospector hunter entry."
+    },
+    {
+      "fmg_id": 901060,
+      "name": "Izzy's Admirer",
+      "raw_fmg_text": "Izzy's Admirer",
+      "jpn_name": "イジーの後継",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused hunter 'Izzy's Admirer' referencing Irreverent Izzy."
+    },
+    {
+      "fmg_id": 901070,
+      "name": "Nameless Madman",
+      "raw_fmg_text": "Nameless Madman",
+      "jpn_name": "名も無き異常者",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused named Madman hunter entry."
+    },
+    {
+      "fmg_id": 901110,
+      "name": "Bone Ash Hunter Carla",
+      "raw_fmg_text": "Bone Ash Hunter Carla",
+      "jpn_name": "骨炭の狩人、カルラ",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused named Bone Ash hunter 'Carla'."
+    },
+    {
+      "fmg_id": 901150,
+      "name": "Drifting Vileblood Leo",
+      "raw_fmg_text": "Drifting Vileblood Leo",
+      "jpn_name": "さまよえる血の狩人、レオー",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused Cainhurst hunter 'Drifting Vileblood Leo'."
+    },
+    {
+      "fmg_id": 901160,
+      "name": "Ardeo Man",
+      "raw_fmg_text": "Ardeo Man",
+      "jpn_name": "アルデオの男",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused Executioner hunter 'Ardeo Man'."
+    },
+    {
+      "fmg_id": 901170,
+      "name": "Defeated Hunter",
+      "raw_fmg_text": "Defeated Hunter",
+      "jpn_name": "絶望の狩人",
+      "category": "Cut / Chalice NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Chalice Labyrinth",
+      "is_cut_or_internal": true,
+      "notes": "Unused 'Defeated Hunter' entry."
+    },
+    {
+      "fmg_id": 901180,
+      "name": "Choir Intelligencer Edgar",
+      "raw_fmg_text": "Choir Intelligencer Edgar",
+      "jpn_name": "聖歌の間者、エドガール",
+      "category": "Hostile NPC Hunter",
+      "dlc": "Base Game",
+      "region": "Nightmare of Mensis",
+      "is_cut_or_internal": false,
+      "notes": "Ludwig's Holy Blade & Rosmarinus Choir spy infiltrated into Mensis's Nightmare."
+    }
+  ],
+  "places": [
+    {
+      "fmg_id": 2100,
+      "name": "Hunter's Dream",
+      "raw_fmg_text": "Hunter's Dream",
+      "jpn_name": "狩人の夢",
+      "category": "Dream & Nightmare Realms",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2110,
+      "name": "Abandoned Old Workshop",
+      "raw_fmg_text": "Abandoned Old Workshop ",
+      "jpn_name": "捨てられた古工房",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2200,
+      "name": "Hemwick Charnel Lane",
+      "raw_fmg_text": "Hemwick Charnel Lane",
+      "jpn_name": "ヘムウィックの墓地街",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2300,
+      "name": "Old Yharnam",
+      "raw_fmg_text": "Old Yharnam",
+      "jpn_name": "旧市街",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2400,
+      "name": "Cathedral Ward",
+      "raw_fmg_text": "Cathedral Ward",
+      "jpn_name": "聖堂街",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2410,
+      "name": "Central Yharnam",
+      "raw_fmg_text": "Central Yharnam",
+      "jpn_name": "ヤーナム市街",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2411,
+      "name": "Iosefka's Clinic",
+      "raw_fmg_text": "Iosefka's Clinic",
+      "jpn_name": "ヨセフカの診療所",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2420,
+      "name": "Upper Cathedral Ward",
+      "raw_fmg_text": "Upper Cathedral Ward",
+      "jpn_name": "聖堂街　上層",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2421,
+      "name": "Healing Church Workshop",
+      "raw_fmg_text": "Healing Church Workshop ",
+      "jpn_name": "医療教会の工房",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2422,
+      "name": "Altar of Despair",
+      "raw_fmg_text": "Altar of Despair ",
+      "jpn_name": "嘆きの祭壇",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2500,
+      "name": "Forsaken Cainhurst Castle",
+      "raw_fmg_text": "Forsaken Cainhurst Castle",
+      "jpn_name": "廃城カインハースト",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2600,
+      "name": "Nightmare of Mensis",
+      "raw_fmg_text": "Nightmare of Mensis",
+      "jpn_name": "メンシスの悪夢",
+      "category": "Dream & Nightmare Realms",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2700,
+      "name": "Forbidden Woods",
+      "raw_fmg_text": "Forbidden Woods",
+      "jpn_name": "禁域の森",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 2800,
+      "name": "Yahar'gul, Unseen Village",
+      "raw_fmg_text": "Yahar'gul, Unseen Village",
+      "jpn_name": "隠し街ヤハグル",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3200,
+      "name": "Byrgenwerth",
+      "raw_fmg_text": "Byrgenwerth",
+      "jpn_name": "ビルゲンワース",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3201,
+      "name": "Lecture Building",
+      "raw_fmg_text": "Lecture Building",
+      "jpn_name": "教室棟",
+      "category": "Dream & Nightmare Realms",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3202,
+      "name": "Moonside Lake",
+      "raw_fmg_text": "Moonside Lake",
+      "jpn_name": "月前の湖",
+      "category": "Waking World",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3300,
+      "name": "Nightmare Frontier",
+      "raw_fmg_text": "Nightmare Frontier",
+      "jpn_name": "悪夢の辺境",
+      "category": "Dream & Nightmare Realms",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3400,
+      "name": "Hunter's Nightmare",
+      "raw_fmg_text": "Hunter's Nightmare",
+      "jpn_name": "狩人の悪夢",
+      "category": "Nightmare Realm (The Old Hunters)",
+      "dlc": "The Old Hunters",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3500,
+      "name": "Research Hall",
+      "raw_fmg_text": "Research Hall",
+      "jpn_name": "実験棟",
+      "category": "Nightmare Realm (The Old Hunters)",
+      "dlc": "The Old Hunters",
+      "notes": ""
+    },
+    {
+      "fmg_id": 3600,
+      "name": "Fishing Hamlet",
+      "raw_fmg_text": "Fishing Hamlet",
+      "jpn_name": "漁村",
+      "category": "Nightmare Realm (The Old Hunters)",
+      "dlc": "The Old Hunters",
+      "notes": ""
+    },
+    {
+      "fmg_id": 90301,
+      "name": "Layer 1",
+      "raw_fmg_text": " Layer 1",
+      "jpn_name": "第一層",
+      "category": "Chalice Dungeon Layer & Prototype",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 90302,
+      "name": "Layer 2",
+      "raw_fmg_text": " Layer 2",
+      "jpn_name": "第二層",
+      "category": "Chalice Dungeon Layer & Prototype",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 90303,
+      "name": "Layer 3",
+      "raw_fmg_text": " Layer 3",
+      "jpn_name": "第三層",
+      "category": "Chalice Dungeon Layer & Prototype",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 90304,
+      "name": "Layer 4",
+      "raw_fmg_text": " Layer 4",
+      "jpn_name": "第四層",
+      "category": "Chalice Dungeon Layer & Prototype",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 90900,
+      "name": "Gremia Tomb: Depth 1",
+      "raw_fmg_text": "Gremia Tomb: Depth 1 ",
+      "jpn_name": "墓所グレミア　深度1",
+      "category": "Chalice Dungeon Layer & Prototype",
+      "dlc": "Base Game",
+      "notes": "Unused/prototype Chalice Dungeon PlaceName referencing Tomb Prospector Sir Gremia."
+    },
+    {
+      "fmg_id": 100000,
+      "name": "Pthumerian Labyrinth",
+      "raw_fmg_text": "Pthumerian Labyrinth ",
+      "jpn_name": "トゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 100009,
+      "name": "Pthumerian Labyrinth (Fixed)",
+      "raw_fmg_text": "Pthumerian Labyrinth (Fixed)",
+      "jpn_name": "トゥメル遺跡（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 100110,
+      "name": "Fetid Pthumerian Labyrinth",
+      "raw_fmg_text": "Fetid Pthumerian Labyrinth ",
+      "jpn_name": "死臭のトゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 200000,
+      "name": "Central Pthumerian Labyrinth",
+      "raw_fmg_text": "Central Pthumerian Labyrinth ",
+      "jpn_name": "中央トゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 200009,
+      "name": "Central Pthumerian Labyrinth (Fixed)",
+      "raw_fmg_text": "Central Pthumerian Labyrinth (Fixed)",
+      "jpn_name": "中央トゥメル遺跡（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 200110,
+      "name": "Fetid Central Pthumerian Labyrinth",
+      "raw_fmg_text": "Fetid Central Pthumerian Labyrinth ",
+      "jpn_name": "死臭の中央トゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 201000,
+      "name": "Hintertomb",
+      "raw_fmg_text": "Hintertomb ",
+      "jpn_name": "僻墓",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 201009,
+      "name": "Hintertomb (Fixed)",
+      "raw_fmg_text": "Hintertomb (Fixed)",
+      "jpn_name": "僻墓（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 201110,
+      "name": "Fetid Hintertomb",
+      "raw_fmg_text": "Fetid Hintertomb ",
+      "jpn_name": "死臭の僻墓",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 300000,
+      "name": "Lower Pthumerian Labyrinth",
+      "raw_fmg_text": "Lower Pthumerian Labyrinth ",
+      "jpn_name": "深きトゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 300009,
+      "name": "Lower Pthumerian Labyrinth (Fixed)",
+      "raw_fmg_text": "Lower Pthumerian Labyrinth (Fixed)",
+      "jpn_name": "深きトゥメル遺跡（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 300110,
+      "name": "Fetid Lower Pthumerian Labyrinth",
+      "raw_fmg_text": "Fetid Lower Pthumerian Labyrinth ",
+      "jpn_name": "死臭の深きトゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 300200,
+      "name": "Rotted Lower Pthumerian Labyrinth",
+      "raw_fmg_text": "Rotted Lower Pthumerian Labyrinth ",
+      "jpn_name": "腐臭の深きトゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 300400,
+      "name": "Sinister Lower Pthumerian Labyrinth",
+      "raw_fmg_text": "Sinister Lower Pthumerian Labyrinth ",
+      "jpn_name": "不吉なる深きトゥメル遺跡",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 301000,
+      "name": "Lower Hintertomb",
+      "raw_fmg_text": "Lower Hintertomb ",
+      "jpn_name": "深き僻墓",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 301009,
+      "name": "Lower Hintertomb (Fixed)",
+      "raw_fmg_text": "Lower Hintertomb (Fixed)",
+      "jpn_name": "深き僻墓（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 301110,
+      "name": "Fetid Lower Hintertomb",
+      "raw_fmg_text": "Fetid Lower Hintertomb ",
+      "jpn_name": "死臭の深僻墓",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 301200,
+      "name": "Rotted Lower Hintertomb",
+      "raw_fmg_text": "Rotted Lower Hintertomb ",
+      "jpn_name": "腐臭の深僻墓",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 301400,
+      "name": "Sinister Lower Hintertomb",
+      "raw_fmg_text": "Sinister Lower Hintertomb ",
+      "jpn_name": "不吉なる深僻墓",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 302000,
+      "name": "Ailing Loran: Depth 3",
+      "raw_fmg_text": "Ailing Loran: Depth 3 ",
+      "jpn_name": "病めるローラン　深度３",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 302110,
+      "name": "Shadow Loran: Depth 3",
+      "raw_fmg_text": "Shadow Loran: Depth 3 ",
+      "jpn_name": "影さすローラン　深度３",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 302400,
+      "name": "Sinister Loran: Depth 3",
+      "raw_fmg_text": "Sinister Loran: Depth 3 ",
+      "jpn_name": "不吉なるローラン　深度３",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 400000,
+      "name": "Pthumerian Defilement",
+      "raw_fmg_text": "Pthumerian Defilement ",
+      "jpn_name": "トゥメルの冒涜",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 400110,
+      "name": "Fetid Pthumerian Defilement",
+      "raw_fmg_text": "Fetid Pthumerian Defilement ",
+      "jpn_name": "死臭なすトゥメルの冒涜",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 400200,
+      "name": "Rotted Pthumerian Defilement",
+      "raw_fmg_text": "Rotted Pthumerian Defilement ",
+      "jpn_name": "腐臭なすトゥメルの冒涜",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 400400,
+      "name": "Sinister Pthumerian Labyrinth: Depth 4",
+      "raw_fmg_text": "Sinister Pthumerian Labyrinth: Depth 4 ",
+      "jpn_name": "不吉なるトゥメル遺跡　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 400700,
+      "name": "Cursed Pthumerian Defilement",
+      "raw_fmg_text": "Cursed Pthumerian Defilement ",
+      "jpn_name": "呪われたトゥメルの冒涜",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 400709,
+      "name": "Pthumerian Defilement (Fixed)",
+      "raw_fmg_text": "Pthumerian Defilement (Fixed)",
+      "jpn_name": "トゥメルの冒涜（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 401000,
+      "name": "Hintertomb: Depth 4",
+      "raw_fmg_text": "Hintertomb: Depth 4 ",
+      "jpn_name": "僻墓　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 401110,
+      "name": "Shadow Hintertomb: Depth 4",
+      "raw_fmg_text": "Shadow Hintertomb: Depth 4 ",
+      "jpn_name": "影の僻墓　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 401400,
+      "name": "Sinister Hintertomb: Depth 4",
+      "raw_fmg_text": "Sinister Hintertomb: Depth 4 ",
+      "jpn_name": "不吉なる僻墓　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 402000,
+      "name": "Ailing Loran",
+      "raw_fmg_text": "Ailing Loran ",
+      "jpn_name": "病めるローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 402009,
+      "name": "Ailing Loran (Fixed)",
+      "raw_fmg_text": "Ailing Loran (Fixed)",
+      "jpn_name": "病めるローラン（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 402110,
+      "name": "Fetid Ailing Loran",
+      "raw_fmg_text": "Fetid Ailing Loran ",
+      "jpn_name": "死臭の病めるローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 402200,
+      "name": "Rotted Ailing Loran",
+      "raw_fmg_text": "Rotted Ailing Loran ",
+      "jpn_name": "腐臭の病めるローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 402400,
+      "name": "Sinister Loran: Depth 4",
+      "raw_fmg_text": "Sinister Loran: Depth 4 ",
+      "jpn_name": "不吉なるローラン　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 403000,
+      "name": "Isz Gravestone: Depth 4",
+      "raw_fmg_text": "Isz Gravestone: Depth 4 ",
+      "jpn_name": "イズの碑　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 403110,
+      "name": "Shadow Isz Gravestone: Depth 4",
+      "raw_fmg_text": "Shadow Isz Gravestone: Depth 4 ",
+      "jpn_name": "影さすイズの碑　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 403400,
+      "name": "Sinister Isz Gravestone: Depth 4",
+      "raw_fmg_text": "Sinister Isz Gravestone: Depth 4 ",
+      "jpn_name": "不吉なるイズの碑　深度４",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 500000,
+      "name": "Pthumeru Ihyll",
+      "raw_fmg_text": "Pthumeru Ihyll ",
+      "jpn_name": "トゥメル＝イル",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 500009,
+      "name": "Pthumeru Ihyll (Fixed)",
+      "raw_fmg_text": "Pthumeru Ihyll (Fixed)",
+      "jpn_name": "トゥメル＝イル（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 500110,
+      "name": "Fetid Pthumeru Ihyll",
+      "raw_fmg_text": "Fetid Pthumeru Ihyll ",
+      "jpn_name": "死臭のトゥメル＝イル",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 500200,
+      "name": "Rotted Pthumeru Ihyll",
+      "raw_fmg_text": "Rotted Pthumeru Ihyll ",
+      "jpn_name": "腐臭のトゥメル＝イル",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 500400,
+      "name": "Sinister Pthumeru Ihyll",
+      "raw_fmg_text": "Sinister Pthumeru Ihyll ",
+      "jpn_name": "不吉なるトゥメル＝イル",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 500700,
+      "name": "Cursed Pthumeru Ihyll",
+      "raw_fmg_text": "Cursed Pthumeru Ihyll ",
+      "jpn_name": "呪われたトゥメル＝イル",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 501000,
+      "name": "Hintertomb: Depth 5",
+      "raw_fmg_text": "Hintertomb: Depth 5 ",
+      "jpn_name": "僻墓　深度５",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 501110,
+      "name": "Shadow Hintertomb: Depth 5",
+      "raw_fmg_text": "Shadow Hintertomb: Depth 5 ",
+      "jpn_name": "影の僻墓　深度５",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 501400,
+      "name": "Sinister Hintertomb: Depth 5",
+      "raw_fmg_text": "Sinister Hintertomb: Depth 5 ",
+      "jpn_name": "不吉なる僻墓　深度５",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 501700,
+      "name": "Cursed Hintertomb: Depth 5",
+      "raw_fmg_text": "Cursed Hintertomb: Depth 5 ",
+      "jpn_name": "呪われた僻墓　深度５",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 502000,
+      "name": "Lower Loran",
+      "raw_fmg_text": "Lower Loran ",
+      "jpn_name": "深きローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 502009,
+      "name": "Lower Loran (Fixed)",
+      "raw_fmg_text": "Lower Loran (Fixed)",
+      "jpn_name": "深きローラン（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 502110,
+      "name": "Fetid Lower Loran",
+      "raw_fmg_text": "Fetid Lower Loran ",
+      "jpn_name": "死臭の深きローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 502200,
+      "name": "Rotted Lower Loran",
+      "raw_fmg_text": "Rotted Lower Loran ",
+      "jpn_name": "腐臭の深きローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 502400,
+      "name": "Sinister Lower Loran",
+      "raw_fmg_text": "Sinister Lower Loran ",
+      "jpn_name": "不吉なる深きローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 502700,
+      "name": "Cursed Lower Loran",
+      "raw_fmg_text": "Cursed Lower Loran ",
+      "jpn_name": "呪われた深きローラン",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 503000,
+      "name": "Isz Gravestone",
+      "raw_fmg_text": "Isz Gravestone ",
+      "jpn_name": "イズの碑",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 503009,
+      "name": "Isz Gravestone (Fixed)",
+      "raw_fmg_text": "Isz Gravestone (Fixed)",
+      "jpn_name": "イズの碑（固定）",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 503110,
+      "name": "Fetid Isz Gravestone",
+      "raw_fmg_text": "Fetid Isz Gravestone ",
+      "jpn_name": "死臭のイズの碑",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 503200,
+      "name": "Rotted Isz Gravestone",
+      "raw_fmg_text": "Rotted Isz Gravestone ",
+      "jpn_name": "腐臭のイズの碑",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 503400,
+      "name": "Sinister Isz Gravestone",
+      "raw_fmg_text": "Sinister Isz Gravestone ",
+      "jpn_name": "不吉なるイズの碑",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    },
+    {
+      "fmg_id": 503700,
+      "name": "Cursed Isz Gravestone",
+      "raw_fmg_text": "Cursed Isz Gravestone ",
+      "jpn_name": "呪われたイズの碑",
+      "category": "Chalice Labyrinth",
+      "dlc": "Base Game",
+      "notes": ""
+    }
+  ],
+  "lamp_subregions": [
+    {
+      "fmg_id": 70002100,
+      "name": "Hunter's Dream",
+      "jpn_name": "狩人の夢",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002110,
+      "name": "Abandoned Old Workshop",
+      "jpn_name": "捨てられた古工房",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002200,
+      "name": "Hemwick Charnel Lane",
+      "jpn_name": "ヘムウィックの墓地街",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002201,
+      "name": "Witch's Abode",
+      "jpn_name": "魔女の館",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002300,
+      "name": "Old Yharnam",
+      "jpn_name": "ヤーナム旧市街",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002301,
+      "name": "Church of the Good Chalice",
+      "jpn_name": "聖杯教会",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002302,
+      "name": "Graveyard of the Darkbeast",
+      "jpn_name": "黒獣の墓地",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002400,
+      "name": "Cathedral Ward",
+      "jpn_name": "ヤーナム聖堂街",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002401,
+      "name": "Grand Cathedral",
+      "jpn_name": "大聖堂",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002410,
+      "name": "1st Floor Sickroom",
+      "jpn_name": "一階病室",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002411,
+      "name": "Central Yharnam",
+      "jpn_name": "ヤーナム市街",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002412,
+      "name": "Great Bridge",
+      "jpn_name": "大橋",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002413,
+      "name": "Tomb of Oedon",
+      "jpn_name": "オドンの地下墓",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002420,
+      "name": "Upper Cathedral Ward",
+      "jpn_name": "聖堂街　上層",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002421,
+      "name": "Altar of Despair",
+      "jpn_name": "嘆きの祭壇",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002422,
+      "name": "Lumenflower Gardens",
+      "jpn_name": "星輪草の庭",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002500,
+      "name": "Forsaken Castle Cainhurst",
+      "jpn_name": "廃城カインハースト",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002501,
+      "name": "Vileblood Queen's Chamber",
+      "jpn_name": "血の女王の間",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002502,
+      "name": "Logarius' Seat",
+      "jpn_name": "ローゲリウスの座",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002600,
+      "name": "Nightmare of Mensis",
+      "jpn_name": "メンシスの悪夢",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002601,
+      "name": "Wet Nurse's Lunarium",
+      "jpn_name": "乳母の月見台",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002602,
+      "name": "Mergo's Loft: Middle",
+      "jpn_name": "メルゴーの高楼　中腹",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002603,
+      "name": "Mergo's Loft: Base",
+      "jpn_name": "メルゴーの高楼　ふもと",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002700,
+      "name": "Forbidden Woods",
+      "jpn_name": "禁域の森",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002701,
+      "name": "Forbidden Grave",
+      "jpn_name": "禁域の墓",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002800,
+      "name": "Yahar'gul, Unseen Village",
+      "jpn_name": "隠し街ヤハグル",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002801,
+      "name": "Advent Plaza",
+      "jpn_name": "再誕の広場",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002802,
+      "name": "Hypogean Gaol",
+      "jpn_name": "地下牢",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002803,
+      "name": "Yahar'gul Chapel",
+      "jpn_name": "ヤハグル教会",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002900,
+      "name": "Chamber of the Seal",
+      "jpn_name": "封印の間",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002901,
+      "name": "Layer One",
+      "jpn_name": "第一層",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002902,
+      "name": "Layer One: Heart",
+      "jpn_name": "第一層　奥部",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002903,
+      "name": "Layer Two",
+      "jpn_name": "第二層",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002904,
+      "name": "Layer Two: Heart",
+      "jpn_name": "第二層　奥部",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002905,
+      "name": "Layer Three",
+      "jpn_name": "第三層",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002906,
+      "name": "Layer Three: Heart",
+      "jpn_name": "第三層　奥部",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002907,
+      "name": "Layer Four",
+      "jpn_name": "第四層",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70002908,
+      "name": "Layer Four: Heart",
+      "jpn_name": "第四層　奥部",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003200,
+      "name": "Byrgenwerth",
+      "jpn_name": "ビルゲンワース",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003201,
+      "name": "Lecture Building",
+      "jpn_name": "教室棟",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003202,
+      "name": "Moonside Lake",
+      "jpn_name": "月前の湖",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003203,
+      "name": "Lecture Building 2nd Floor",
+      "jpn_name": "教室棟2F",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003300,
+      "name": "Nightmare Frontier",
+      "jpn_name": "悪夢の辺境",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003301,
+      "name": "Amygdala's Chamber",
+      "jpn_name": "アメンドーズの寝所",
+      "dlc": "Base Game",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003400,
+      "name": "Hunter's Nightmare",
+      "jpn_name": "狩人の悪夢",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003401,
+      "name": "Nightmare Church",
+      "jpn_name": "悪夢の教会",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003402,
+      "name": "Underground Corpse Pile",
+      "jpn_name": "地下死体溜り",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003403,
+      "name": "Nightmare Grand Cathedral",
+      "jpn_name": "悪夢の大聖堂",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003500,
+      "name": "Research Hall",
+      "jpn_name": "実験棟",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003501,
+      "name": "Lumenwood Garden",
+      "jpn_name": "星輪樹の庭",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003502,
+      "name": "Astral Clocktower",
+      "jpn_name": "時計塔",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003600,
+      "name": "Fishing Hamlet",
+      "jpn_name": "漁村",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003601,
+      "name": "Lighthouse Hut",
+      "jpn_name": "灯台脇の小屋",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    },
+    {
+      "fmg_id": 70003602,
+      "name": "Coast",
+      "jpn_name": "海岸",
+      "dlc": "The Old Hunters",
+      "source_table": "EventText"
+    }
+  ]
+}
