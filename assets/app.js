@@ -82,7 +82,7 @@
 
   function foldNoPunct(str) {
     return fold(str)
-      .replace(/[^a-z0-9'\s]+/g, " ")
+      .replace(/[^\p{L}\p{M}\p{N}'\s]+/gu, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -340,10 +340,12 @@
       ta.value = text;
       ta.style.position = "fixed";
       ta.style.opacity = "0";
-      document.body.appendChild(ta);
+      const focused = document.activeElement;
+      (document.querySelector(".source-drawer.open") || document.body).appendChild(ta);
       ta.select();
       document.execCommand("copy");
-      document.body.removeChild(ta);
+      ta.remove();
+      focused?.focus({preventScroll:true});
       if (cb) cb();
     } catch (_) {}
   }
@@ -601,7 +603,7 @@
         docType: "Story",
         entityBoost: 28,
         dlc: myst.dlc || "Both",
-        category: "Central Mystery Resolved",
+        category: "Central Mystery",
         id: myst.id,
         idFold: fold(myst.id.replace(/_/g, " ")),
         title: myst.title,
@@ -611,10 +613,10 @@
         personClauseFold: "",
         personBareFold: "",
         aliasFold: fold(`${parenPart} ${(myst.key_figures || []).join(" ")}`),
-        sub: "Central Mystery Resolved",
+        sub: "Central Mystery · " + myst.evidence,
         subFold: fold(myst.question || ""),
-        body: stripMd(`${myst.question || ""} ${myst.answer || ""}`),
-        bodyFold: fold(stripMd(`${myst.question || ""} ${myst.answer || ""} ${citeText}`)),
+        body: stripMd(`${myst.answer_short} ${myst.reason} ${myst.counterpoint} ${myst.question || ""} ${myst.answer || ""}`),
+        bodyFold: fold(stripMd(`${myst.answer_short} ${myst.reason} ${myst.counterpoint} ${myst.question || ""} ${myst.answer || ""} ${citeText}`)),
         quoteCleanFold: "",
         href: `#mysteries?id=${encodeURIComponent(myst.id)}`,
       });
@@ -826,6 +828,7 @@
             bodyFold: fold(plainLine),
             quoteCleanFold: foldNoPunct(plainLine),
             isDialogue: true,
+            cut: ln.cut,
             href: `#dialogue?speaker=${encodeURIComponent(sp.speaker_id)}${ln.fmg_id ? "&line=" + encodeURIComponent(ln.fmg_id) : ""}`,
           });
         }
@@ -874,7 +877,7 @@
 
     for (let i = 0; i < idx.searchDocs.length; i++) {
       const doc = idx.searchDocs[i];
-      if (!dlcMatches(doc.dlc, filterDlc)) continue;
+      if (!dlcMatches(doc.dlc, filterDlc) || !statusMatches(filters.status,doc.cut)) continue;
 
       // Fast token gate: every query token must appear somewhere in the record
       let allTokensPresent = true;
@@ -1104,69 +1107,76 @@
     return null;
   }
 
-  function resolveItemCandidates(sourceName, quoteHint = "") {
-    if (!sourceName) return { active: null, siblings: [] };
-    const raw = String(sourceName).trim();
-    if (idx.itemById.has(raw)) {
-      const it = idx.itemById.get(raw);
-      const sibs = idx.itemsByNameFold.get(fold(it.name)) || [it];
-      return { active: it, siblings: sibs };
-    }
-    const sf = fold(raw.replace(/\([^)]*\)/g, "").trim()) || fold(raw);
-    let candidates = idx.itemsByNameFold.get(sf) || idx.itemsByNameFold.get(fold(raw)) || [];
-
-    if (!candidates.length) {
-      // Substring fallback on item names
-      for (const [k, arr] of idx.itemsByNameFold.entries()) {
-        if (k.includes(sf) || sf.includes(k)) {
-          candidates = arr;
-          break;
-        }
-      }
-    }
-    if (!candidates.length) return { active: null, siblings: [] };
-    if (candidates.length === 1 || !quoteHint) {
-      return { active: candidates[0], siblings: candidates };
-    }
-
-    // Disambiguate shared-name items (e.g. 4 Umbilical Cords or 3 Brain Fluids) by matching quoteHint!
-    const qFold = foldNoPunct(quoteHint);
-    const clauses = String(quoteHint)
-      .split(/[.?!;—…]+/)
-      .map((s) => foldNoPunct(s))
-      .filter((s) => s.length >= 10);
-
-    for (const cand of candidates) {
-      const capFold = foldNoPunct(cand.caption || "");
-      if (qFold && capFold.includes(qFold)) {
-        return { active: cand, siblings: candidates };
-      }
-      if (clauses.some((cl) => capFold.includes(cl))) {
-        return { active: cand, siblings: candidates };
-      }
-    }
+  // Non-citation links can offer a set of variants. Quotations always use pinned IDs.
+  function resolveItemCandidates(sourceName) {
+    const candidates = idx.itemsByNameFold.get(fold(sourceName)) || [];
     return { active: candidates[0], siblings: candidates };
   }
 
-  function openDrawerShell(kickerText, innerHtml) {
-    const backdrop = document.getElementById("drawer-backdrop");
+  let returnControl = null;
+  let drawerOrigin = "";
+  let lastTitle = "";
+
+  function openDrawerShell(kickerText, innerHtml, record) {
     const drawer = document.getElementById("source-drawer");
-    const kicker = document.getElementById("drawer-kicker");
-    const body = document.getElementById("drawer-body");
-    kicker.textContent = kickerText;
-    body.innerHTML = innerHtml;
-    backdrop.hidden = false;
+    if (!drawer.classList.contains("open")) {
+      returnControl = document.activeElement;
+      lastTitle = document.title;
+      drawerOrigin = withoutRecord();
+    }
+    const recordLink = record || "";
+    const view = document.getElementById("drawer-body");
+    document.getElementById("drawer-kicker").textContent = kickerText;
+    view.innerHTML = innerHtml;
+    if (recordLink) {
+      const copy = document.createElement("button");
+      copy.className = "btn";
+      copy.type = "button";
+      copy.textContent = "Copy record link";
+      copy.addEventListener("click", () => copyTextToClipboard(new URL(record, location.href).href, copy));
+      (view.querySelector(".badge-row:has(.btn)") || view).append(copy);
+      rememberRecord(record);
+    }
+    document.getElementById("drawer-backdrop").hidden = false;
     drawer.classList.add("open");
+    drawer.inert = false;
     drawer.setAttribute("aria-hidden", "false");
-    body.scrollTop = 0;
+
+    document.title = (view.querySelector("h2")?.textContent || "Record") + " · The Paleblood Codex";
+    view.scrollTop = 0;
+    setDrawerFocus();
   }
 
-  function closeDrawer() {
-    const backdrop = document.getElementById("drawer-backdrop");
+  // Spoiler protection can temporarily hide a restored drawer. Keep the
+  // reveal controls reachable until the reader opts in.
+  function setDrawerFocus() {
     const drawer = document.getElementById("source-drawer");
+    if (!drawer.classList.contains("open")) return;
+    const visible = !drawer.classList.contains("ar-hidden");
+    document.body.classList.toggle("bb-inspecting",visible);
+    document.querySelector(".app-shell").inert = visible;
+    if (visible && !drawer.contains(document.activeElement) && !document.querySelector("dialog[open]")) {
+      document.getElementById("drawer-close-btn").focus({preventScroll:true});
+    }
+  }
+
+  function closeDrawer(onNavigation = false) {
+    const drawer = document.getElementById("source-drawer");
+    if (!drawer.classList.contains("open")) return;
+    document.querySelector(".app-shell").inert = false;
+    const origin = returnControl?.isConnected && returnControl !== document.body ? returnControl : document.getElementById("app-view");
+    origin.focus({preventScroll:true});
     drawer.classList.remove("open");
+    drawer.inert = true;
     drawer.setAttribute("aria-hidden", "true");
-    backdrop.hidden = true;
+    document.getElementById("drawer-body").replaceChildren();
+    document.getElementById("drawer-backdrop").hidden = true;
+    document.body.classList.remove("bb-inspecting");
+    document.title = lastTitle;
+    if (!onNavigation) {
+      if (history.state?.bbOverlay) { suppressOverlayReturn = true; history.back(); }
+      else { replaceAddress(drawerOrigin); history.replaceState({...history.state,bbDirect:false},"",location.href); pageTitle(parseHash().route,parseHash().params); }
+    }
   }
 
   function openItemDrawer(itemOrId, quoteHint = "") {
@@ -1205,7 +1215,7 @@
         ${item.subcategory ? `<span class="badge">${esc(item.subcategory)}</span>` : ""}
         ${item.fmg_id !== null && item.fmg_id !== undefined ? `<span class="badge badge-fmg">FMG #${esc(item.fmg_id)}</span>` : ""}
       </div>
-      <h2 class="drawer-title" id="drawer-title">${esc(item.name)}</h2>
+      <h2 class="drawer-title" id="drawer-title" data-archive-item="${esc(item.id)}">${esc(item.name)}</h2>
       ${item.variant_label ? `<div class="drawer-info-line">${esc(item.variant_label)}</div>` : ""}
       ${item.info && fold(item.info) !== fold(item.caption) ? `<div class="drawer-info-line">${escMd(item.info)}</div>` : ""}
       ${switcherHtml}
@@ -1237,7 +1247,7 @@
       }
     `;
 
-    openDrawerShell(`VERBATIM ITEM RECORD • ${(item.category || "ITEM").toUpperCase()}`, html);
+    openDrawerShell(`VERBATIM ITEM RECORD • ${(item.category || "ITEM").toUpperCase()}`, html, `#items?id=${encodeURIComponent(item.id)}`);
 
     const bodyEl = document.getElementById("drawer-body");
     const copyBtn = document.getElementById("drawer-copy-citation-btn");
@@ -1248,7 +1258,7 @@
       btn.addEventListener("click", () => openItemDrawer(btn.dataset.openItemId, quoteHint));
     });
     bodyEl.querySelectorAll("[data-close-drawer]").forEach((el) => {
-      el.addEventListener("click", () => closeDrawer());
+      el.addEventListener("click", () => closeDrawer(true));
     });
   }
 
@@ -1262,7 +1272,7 @@
         <span class="badge">${esc(ls.category || "Hunter Creation Origin & Menu Lore")}</span>
         ${ls.fmg_id !== null && ls.fmg_id !== undefined ? `<span class="badge badge-fmg">FMG #${esc(ls.fmg_id)}</span>` : ""}
       </div>
-      <h2 class="drawer-title" id="drawer-title">${esc(ls.name)}</h2>
+      <h2 class="drawer-title" id="drawer-title" data-archive-item="${esc(ls.id)}">${esc(ls.name)}</h2>
       ${ls.jpn_name ? `<div class="drawer-info-line">${esc(ls.jpn_name)}</div>` : ""}
       ${ls.info ? `<div class="drawer-info-line">${escMd(ls.info)}</div>` : ""}
       <div class="verbatim-box">
@@ -1275,41 +1285,45 @@
         </button>
       </div>
     `;
-    openDrawerShell("VERBATIM MENU & HUNTER ORIGIN RECORD", html);
+    openDrawerShell("VERBATIM MENU & HUNTER ORIGIN RECORD", html, `#items?scope=Loading&loading=${encodeURIComponent(ls.id)}`);
     const copyBtn = document.getElementById("drawer-copy-origin-btn");
     if (copyBtn) {
       copyBtn.addEventListener("click", () => copyTextToClipboard(citationString, copyBtn));
     }
   }
 
-  function openSpeakerExcerptDrawer(speaker, quoteHint = "") {
+  function lineHref(speaker, start, end) {
+    const p = new URLSearchParams({speaker, line:start});
+    if (end && Number(end) !== Number(start)) p.set("end",end);
+    return "#dialogue?" + p;
+  }
+
+  function lineCredit(speaker, section, ln) {
+    return `Bloodborne · ${speaker.name} · ${section.context} · #${ln.fmg_id}${ln.cut ? " · Cut / unused" : ""}`;
+  }
+
+  function lineTools(speaker, section, ln) {
+    const hash = lineHref(speaker.speaker_id, ln.fmg_id);
+    const label = lineCredit(speaker, section, ln);
+    return `<div class="bb-copy-tools">
+      <button type="button" class="copy-mini-btn" data-copy-text="${esc(label + '\n' + ln.text)}" aria-label="Copy quote ${esc(ln.fmg_id)}">Copy</button>
+      <button type="button" class="copy-mini-btn" data-copy-text="${esc(new URL(hash, location.href).href)}" aria-label="Copy link to line ${esc(ln.fmg_id)}">Link</button>
+    </div>`;
+  }
+
+  function statusBadge(record) {
+    return record.cut ? '<span class="badge badge-crimson">Cut / unused</span>' : "";
+  }
+
+  function openSpeakerExcerptDrawer(speaker, start, end = start) {
     if (!speaker) return;
-    // Match full quote OR individual multi-line clauses split on [.?!;—…]+ (#42 hardening!)
-    const fullFold = foldNoPunct(quoteHint);
-    const clauses = String(quoteHint || "")
-      .split(/[.?!;—…]+/)
-      .map((s) => foldNoPunct(s))
-      .filter((s) => s.length >= 10);
-
-    const matchedLines = [];
-    for (const sec of speaker.sections || []) {
-      for (const ln of sec.lines || []) {
-        const lf = foldNoPunct(ln.text);
-        const isHit =
-          (fullFold && (lf.includes(fullFold) || fullFold.includes(lf))) ||
-          clauses.some((cl) => lf.includes(cl));
-        if (isHit) {
-          matchedLines.push({ context: sec.context, line: ln });
-        }
-      }
-    }
-
-    const displayLines =
-      matchedLines.length > 0
-        ? matchedLines.slice(0, 14)
-        : (speaker.sections || [])
-            .slice(0, 2)
-            .flatMap((sec) => (sec.lines || []).slice(0, 6).map((ln) => ({ context: sec.context, line: ln })));
+    const lines = speaker.sections.flatMap(section =>
+      section.lines.map(line => ({ section, context:section.context, line })));
+    const first = lines.findIndex(r => String(r.line.fmg_id) === String(start));
+    const last = lines.findIndex(r => String(r.line.fmg_id) === String(end));
+    if (first < 0 || last < first) return;
+    const displayLines = lines.slice(first, last + 1);
+    const href = lineHref(speaker.speaker_id, start, end);
 
     const linkedCharIds = (XREF.speaker_to_chars && XREF.speaker_to_chars[speaker.speaker_id]) || [];
     const linkedChars = linkedCharIds.map((cid) => idx.charById.get(cid)).filter(Boolean);
@@ -1322,11 +1336,7 @@
       </div>
       <h2 class="drawer-title" id="drawer-title">${esc(speaker.name)}</h2>
       ${speaker.title ? `<div class="drawer-info-line">${esc(speaker.title)}</div>` : ""}
-      ${
-        quoteHint
-          ? `<div class="quote-callout"><div class="quote-callout-text">${formatQuoteHtml(quoteHint)}</div><div class="quote-callout-meta">Cited Primary-Source Passage</div></div>`
-          : ""
-      }
+      <p>Selected passage · #${esc(start)}${last !== first ? "–" + esc(end) : ""}</p>
       <div class="verbatim-box" style="font-family:var(--font-sans); font-size:14.2px">
         ${displayLines
           .map(
@@ -1335,14 +1345,16 @@
             <div style="font-size:11px; color:var(--brass); margin-bottom:2px">
               ${esc(m.context)} ${m.line.fmg_id ? `• <span style="font-family:var(--font-mono)">FMG #${esc(m.line.fmg_id)}</span>` : ""}
             </div>
-            <div style="color:var(--ivory-bright)">${formatFmgDialogueHtml(m.line.text)}</div>
+            ${statusBadge(m.line)}
+            <div data-archive-speaker="${esc(speaker.speaker_id)}" data-archive-line="${esc(m.line.fmg_id)}" style="color:var(--ivory-bright)">${formatFmgDialogueHtml(m.line.text)}</div>
+            ${lineTools(speaker, m.section, m.line)}
             ${m.line.notes ? `<div style="font-size:11.5px; color:var(--eldritch-teal); margin-top:2px">${esc(m.line.notes)}</div>` : ""}
           </div>`
           )
           .join("")}
       </div>
       <div class="badge-row" style="margin-bottom:18px">
-        <a href="#dialogue?speaker=${encodeURIComponent(speaker.speaker_id)}" class="btn btn-primary" data-close-drawer="1">
+        <a href="${esc(href)}" class="btn btn-primary" data-close-drawer="1">
           Open Full Speaker Transcript (${speaker.line_count} Lines) →
         </a>
       </div>
@@ -1364,9 +1376,11 @@
       }
     `;
 
-    openDrawerShell("VERBATIM DIALOGUE & LORE NOTE ARCHIVE", html);
+    openDrawerShell("Dialogue and lore notes", html, href);
+    document.querySelectorAll("#drawer-body [data-copy-text]").forEach(button =>
+      button.addEventListener("click", () => copyTextToClipboard(button.dataset.copyText, button)));
     document.getElementById("drawer-body").querySelectorAll("[data-close-drawer]").forEach((el) => {
-      el.addEventListener("click", () => closeDrawer());
+      el.addEventListener("click", () => closeDrawer(true));
     });
   }
 
@@ -1394,106 +1408,49 @@
     `;
     openDrawerShell("ELDRITCH COSMOLOGY • GREAT ONE", html);
     document.getElementById("drawer-body").querySelectorAll("[data-close-drawer]").forEach((el) => {
-      el.addEventListener("click", () => closeDrawer());
+      el.addEventListener("click", () => closeDrawer(true));
     });
   }
 
-  function openCitationDrawer(cite) {
-    if (!cite) return;
-    const cType = fold(cite.type || "");
-    const source = String(cite.source || "").trim();
-    const quote = String(cite.quote || "").trim();
-
-    // 1. Try item resolution first if type === "item" or matches item name
-    if (cType === "item" || (!cType.includes("dialogue") && !cType.includes("note"))) {
-      const { active } = resolveItemCandidates(source, quote);
-      if (active) {
-        openItemDrawer(active, quote);
-        return;
-      }
-    }
-
-    // 2. Try speaker / Handwritten World Lore Note resolution
-    const sf = fold(source);
-    let bestSpeaker = null;
-    for (const sp of DIALOGUE.speakers || []) {
-      const spf = fold(sp.name);
-      if (sp.speaker_id === sf || spf === sf || spf.includes(sf) || sf.includes(spf)) {
-        bestSpeaker = sp;
-        break;
-      }
-      if ((sf.includes("note") || cType.includes("note")) && sp.is_lore_notes) {
-        bestSpeaker = sp;
-      }
-    }
-
-    // Scan speakers by verbatim quote clause if speaker name was descriptive (e.g. "Lecture Building Lore Note")
-    if (quote) {
-      const clauses = quote
-        .split(/[.?!;—…]+/)
-        .map((s) => foldNoPunct(s))
-        .filter((s) => s.length >= 10);
-      const qf = foldNoPunct(quote);
-      for (const sp of DIALOGUE.speakers || []) {
-        let hit = false;
-        for (const sec of sp.sections || []) {
-          for (const ln of sec.lines || []) {
-            const lf = foldNoPunct(ln.text);
-            if ((qf && lf.includes(qf)) || clauses.some((cl) => lf.includes(cl))) {
-              hit = true;
-              break;
-            }
-          }
-          if (hit) break;
-        }
-        if (hit) {
-          bestSpeaker = sp;
-          break;
-        }
-      }
-    }
-
-    if (bestSpeaker) {
-      openSpeakerExcerptDrawer(bestSpeaker, quote);
-      return;
-    }
-
-    // 3. Fallback: try item match even if labeled dialogue/note, or render standalone verbatim citation card
-    const { active: fallbackItem } = resolveItemCandidates(source, quote);
-    if (fallbackItem) {
-      openItemDrawer(fallbackItem, quote);
-      return;
-    }
-
-    const fallbackHtml = `
-      <div class="badge-row">
-        <span class="badge badge-crimson">${esc((cite.type || "Primary Source").toUpperCase())}</span>
-      </div>
-      <h2 class="drawer-title" id="drawer-title">${esc(source || "Primary Source Citation")}</h2>
-      <div class="verbatim-box">
-        ${renderParagraphs(quote || "Verbatim source reference.")}
-      </div>
-    `;
-    openDrawerShell("VERBATIM PRIMARY CITATION", fallbackHtml);
+  function renderCitationChips(citations, label = "Primary sources") {
+    if (!citations?.length) return "";
+    return `<div class="chip-group bb-sources">
+      ${label ? `<span class="chip-group-label">${esc(label)}</span>` : ""}
+      ${citations.map((c,i) => {
+        if (!c.verified) return `<span class="badge">Source under review · ${esc(c.source)}</span>`;
+        const first = c.line_ids?.[0];
+        const last = c.line_ids?.at(-1);
+        const locator = c.item_id ? "#" + idx.itemById.get(c.item_id).fmg_id :
+          "#" + first + (last !== first ? "–" + last : "");
+        return `<button type="button" class="cite-chip" data-cite-idx="${i}" data-cite-source="${esc(c.source)}"
+          data-cite-type="${esc(c.type)}" data-cite-quote="${esc(c.quote)}" data-item-id="${esc(c.item_id)}" data-speaker-id="${esc(c.speaker_id)}"
+          data-start="${esc(first)}" data-end="${esc(last)}" aria-haspopup="dialog">
+          <span class="cite-chip-type">${esc(c.type)}</span><span>${esc(c.source)} · ${esc(locator)}</span>${statusBadge(c)}
+        </button>`;
+      }).join("")}
+    </div>`;
   }
 
-  // Shared chip HTML builders
-  function renderCitationChips(citations) {
-    if (!citations || !citations.length) return "";
-    return `
-      <div class="chip-group">
-        <span class="chip-group-label">Primary Citations:</span>
-        ${citations
-          .map((c, i) => {
-            const tLabel = (c.type || "SOURCE").toUpperCase();
-            return `<button type="button" class="cite-chip" data-cite-idx="${i}" data-cite-type="${esc(c.type || "")}" data-cite-source="${esc(c.source || "")}" data-cite-quote="${esc(c.quote || "")}">
-              <span class="cite-chip-type">${esc(tLabel)}</span>
-              <span>${esc(c.source || "Source")}</span>
-            </button>`;
-          })
-          .join("")}
-      </div>
-    `;
+  // Only attach a local note where we can locate the quoted words in this paragraph.
+  // The complete source list remains in its original editorial order below the essay.
+  function essayHtml(body, citations) {
+    const normalize = text => foldNoPunct(stripMd(text)).replaceAll("'", "");
+    return body.split(/\n\s*\n/).map(paragraph => {
+      const plain = normalize(paragraph);
+      const sources = citations.filter(c => {
+        const quote = normalize(c.quote);
+        return quote.length > 20 && plain.includes(quote);
+      });
+      let boundary = 75;
+      const excerpt = paragraph.replace(/([.!?][”"’*]*)\s+(?=[A-Z*])/g, (end, punctuation, offset) => {
+        const soFar = paragraph.slice(0,offset + punctuation.length);
+        if (soFar.split(/\s+/).length < boundary || (soFar.match(/\*/g) || []).length % 2 ||
+            (soFar.match(/\x60/g) || []).length % 2 || (soFar.match(/"/g) || []).length % 2) return end;
+        boundary = soFar.split(/\s+/).length + 75;
+        return punctuation + "\n\n";
+      });
+      return renderParagraphs(excerpt) + renderCitationChips(sources, "In this passage");
+    }).join("");
   }
 
   function renderFigureChips(figures, label = "Key Figures:") {
@@ -1528,11 +1485,9 @@
     container.querySelectorAll(".cite-chip").forEach((btn) => {
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
-        openCitationDrawer({
-          type: btn.dataset.citeType,
-          source: btn.dataset.citeSource,
-          quote: btn.dataset.citeQuote,
-        });
+        const data = btn.dataset;
+        if (data.itemId) openItemDrawer(data.itemId);
+        else openSpeakerExcerptDrawer(idx.speakerById.get(data.speakerId), data.start, data.end);
       });
     });
     container.querySelectorAll("[data-search-jump]").forEach((btn) => {
@@ -1544,7 +1499,8 @@
     container.querySelectorAll("[data-open-item]").forEach((btn) => {
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
-        const { active } = resolveItemCandidates(btn.dataset.openItem);
+        const options = resolveItemCandidates(btn.dataset.openItem);
+        const active = options.siblings.find(i => XREF.char_to_items[btn.dataset.figure]?.includes(i.id)) || options.active;
         if (active) openItemDrawer(active);
         else window.location.hash = `#search?q=${encodeURIComponent(btn.dataset.openItem)}`;
       });
@@ -1574,7 +1530,7 @@
       .split(/\n\s*\n/)
       .map((s) => s.trim())
       .filter(Boolean);
-    const introPreview = introParagraphs[0] || "Assemble every scattered Caryll rune, Trick Weapon inscription, Handwritten World Lore Note, and nightmare whisper across Yharnam, Byrgenwerth, the Pthumerian Labyrinth, and The Old Hunters.";
+    const introPreview = "Follow the hunt from the first Pthumerian tombs to the Fishing Hamlet. Read the story in order, trace a character, or check an interpretation against the words of a hunter.";
 
     // Gather the 4 distinct One Third of Umbilical Cords for immediate museum showcase
     const umbilicalCords =
@@ -1589,7 +1545,7 @@
       <section class="hero-card">
         <svg class="hero-watermark" aria-hidden="true"><use href="#icon-blood-moon-eclipse"></use></svg>
         <div class="hero-content">
-          <div class="section-kicker">COMPLETE PRIMARY-SOURCE ARCHIVE • BASE GAME &amp; THE OLD HUNTERS</div>
+          <div class="section-kicker">Bloodborne &amp; The Old Hunters</div>
           <h1 class="hero-title">${escMd(ov.title || "The Paleblood Codex: Complete History of Yharnam, Byrgenwerth & The Old Hunters")}</h1>
           ${renderEpigraphHtml(ov)}
           <div class="hero-intro">${escMd(introPreview)}</div>
@@ -1615,43 +1571,43 @@
       </section>
 
       <section class="metrics-grid" aria-label="Archive Corpus Metrics">
-        <div class="metric-card" data-nav="#story">
+        <a class="metric-card" href="#story">
           <div class="metric-value">${totalEras} Eras</div>
           <div class="metric-label">Chronological History</div>
-          <div class="metric-sub">${totalChapters} Chapters • ${totalMysteries} Mysteries Solved</div>
-        </div>
-        <div class="metric-card" data-nav="#characters">
+          <div class="metric-sub">${totalChapters} Chapters • ${totalMysteries} Mysteries</div>
+        </a>
+        <a class="metric-card" href="#characters">
           <div class="metric-value">${totalChars.toLocaleString()}</div>
           <div class="metric-label">Character Dossiers</div>
           <div class="metric-sub">Great Ones, Byrgenwerth, Hunters &amp; DLC</div>
-        </div>
-        <div class="metric-card" data-nav="#items">
-          <div class="metric-value">${(totalItems + totalLoad).toLocaleString()}</div>
-          <div class="metric-label">Verbatim Item Records</div>
-          <div class="metric-sub">${(ITEMS.meta && ITEMS.meta.base_count) || 0} Base • ${(ITEMS.meta && ITEMS.meta.dlc_count) || 0} Old Hunters${totalLoad ? " • " + totalLoad + " Load" : ""}</div>
-        </div>
-        <div class="metric-card" data-nav="#dialogue">
+        </a>
+        <a class="metric-card" href="#items">
+          <div class="metric-value">${totalItems.toLocaleString()}</div>
+          <div class="metric-label">Items</div>
+          <div class="metric-sub">${ITEMS.meta.base_count} Base • ${ITEMS.meta.dlc_count} Old Hunters • ${totalLoad} additional origins</div>
+        </a>
+        <a class="metric-card" href="#dialogue">
           <div class="metric-value">${totalLines.toLocaleString()}</div>
           <div class="metric-label">Dialogue &amp; Lore Notes</div>
-          <div class="metric-sub">${totalSpeakers} Speakers &amp; Handwritten Note Archives</div>
-        </div>
-        <div class="metric-card" data-nav="#endings">
-          <div class="metric-value">${totalEndings}</div>
-          <div class="metric-label">Endings &amp; Conclusions</div>
-          <div class="metric-sub">Sunrise, Wishes, Childhood &amp; Kos Finale</div>
-        </div>
-        <div class="metric-card" data-nav="#lineage">
+          <div class="metric-sub">${totalSpeakers} collections • ${DIALOGUE.meta.cut_lines} lines marked cut</div>
+        </a>
+        <a class="metric-card" href="#endings">
+          <div class="metric-value">${totalEndings === 4 ? "3 + 1" : totalEndings}</div>
+          <div class="metric-label">Endings and finale</div>
+          <div class="metric-sub">Three base endings and the expansion finale</div>
+        </a>
+        <a class="metric-card" href="#lineage">
           <div class="metric-value">${lineageNodes}</div>
           <div class="metric-label">Lineage Nodes Mapped</div>
           <div class="metric-sub">${lineageEdges} Institutional, Blood &amp; Eldritch Bonds</div>
-        </div>
+        </a>
       </section>
 
       ${
         introParagraphs.length > 1
           ? `
         <details class="essay-accordion">
-          <summary>Read Full Historiographical Introduction &amp; Methodological Essay</summary>
+          <summary>Read the introduction and notes on sources</summary>
           <div class="essay-accordion-body prose" style="padding-top:16px">
             ${renderParagraphs(ov.introduction)}
           </div>
@@ -1663,7 +1619,7 @@
         ov.dlc_scope_note
           ? `
         <section class="scope-callout">
-          <div class="section-kicker" style="color:var(--crimson-bright)">CANONICAL SCOPE &amp; CONTINUITY NOTE</div>
+          <div class="section-kicker" style="color:var(--crimson-bright)">Scope and methods</div>
           <div class="prose">${renderParagraphs(ov.dlc_scope_note)}</div>
         </section>`
           : ""
@@ -1674,13 +1630,13 @@
           ? `
         <section style="margin-bottom:28px">
           <div class="section-kicker">PRIMARY-SOURCE ARTIFACT SHOWCASE • FOUR DISTINCT FMG RECORDS</div>
-          <h2 class="page-title" style="font-size:23px">The Four One Third of Umbilical Cords</h2>
-          <p class="page-lead" style="margin-bottom:14px">Every distinct <em>One Third of Umbilical Cord</em> in Bloodborne's <code>GoodsCaption.fmg</code> carries its own unique lore inscription documenting a separate Great One surrogate tragedy. Click any cord to inspect its unabridged verbatim FMG record.</p>
+          <h2 class="page-title">One Third of Umbilical Cord · Four records</h2>
+          <p class="page-lead">The name stays the same. The descriptions lead to four different stories. Open any record to switch between them.</p>
           <div class="card-grid" style="grid-template-columns: repeat(${Math.min(4, umbilicalCords.length)}, minmax(0, 1fr))">
             ${umbilicalCords
               .map(
                 (cord) => `
-              <article class="entity-card" data-inspect-item-id="${esc(cord.id)}">
+              <button type="button" class="entity-card" aria-haspopup="dialog" data-inspect-item-id="${esc(cord.id)}">
                 <div>
                   <div class="badge-row">
                     <span class="badge badge-crimson">Third Cord</span>
@@ -1694,7 +1650,7 @@
                   <span>GoodsCaption.fmg</span>
                   <span style="color:var(--brass)">Inspect Record →</span>
                 </div>
-              </article>`
+              </button>`
               )
               .join("")}
           </div>
@@ -1716,19 +1672,10 @@
       }
     `;
 
-    container.querySelectorAll("[data-nav]").forEach((el) => {
-      el.addEventListener("click", () => {
-        window.location.hash = el.dataset.nav;
-      });
-    });
     container.querySelectorAll("[data-inspect-item-id]").forEach((el) => {
       el.addEventListener("click", () => openItemDrawer(el.dataset.inspectItemId));
     });
-    container.querySelectorAll("[data-char-id]").forEach((el) => {
-      el.addEventListener("click", () => {
-        window.location.hash = `#characters?id=${encodeURIComponent(el.dataset.charId)}`;
-      });
-    });
+
   }
 
   // VIEW 2: #story
@@ -1740,7 +1687,7 @@
       return;
     }
 
-    const reqEra = params.get("era") || state.storyEraId;
+    const reqEra = idx.chapterById.get(params.get("chapter"))?.eraId || params.get("era") || state.storyEraId;
     const activeEra = eras.find((e) => e.id === reqEra) || eras[0];
     state.storyEraId = activeEra.id;
     const activeIdx = eras.indexOf(activeEra);
@@ -1750,9 +1697,9 @@
     container.innerHTML = `
       <div class="section-kicker">CHRONOLOGICAL MASTER CHRONICLE</div>
       <h1 class="page-title">The Complete Story of Bloodborne &amp; The Old Hunters</h1>
-      <p class="page-lead">Select any Era along the timeline rail below. Click any antique-brass citation chip or figure pill to inspect the exact verbatim FMG item description, spoken dialogue line, Handwritten World Lore Note, or character dossier.</p>
+      <p class="page-lead">Each chapter is an interpretation of events. Open a source to check the original wording. Dialogue marked “Cut / unused” survives in the archive and may never be heard during play.</p>
 
-      <div class="era-rail" role="tablist">
+      <div class="era-rail" role="group">
         ${eras
           .map(
             (e) => `
@@ -1794,7 +1741,7 @@
             .filter((chp) => dlcMatches(chp.dlc, state.globalDlc))
             .map(
               (chp, idxNum) => `
-            <article class="chapter-card" id="chapter-${esc(chp.id)}">
+            <article class="chapter-card" data-archive-chapter="${esc(chp.id)}" id="chapter-${esc(chp.id)}">
               <div class="badge-row">
                 <span class="badge badge-crimson">Chapter ${esc(chp.number || idxNum + 1)}</span>
                 ${renderDlcBadge(chp.dlc)}
@@ -1802,7 +1749,7 @@
               <h3 class="chapter-title">${escMd(chp.title)}</h3>
               ${chp.subtitle ? `<div class="era-subtitle" style="font-size:14.5px">${escMd(chp.subtitle)}</div>` : ""}
               ${chp.summary ? `<div class="quote-callout"><div class="quote-callout-text" style="font-size:14.3px">${escMd(chp.summary)}</div></div>` : ""}
-              <div class="prose">${renderParagraphs(chp.body)}</div>
+              <div class="prose">${essayHtml(chp.body,chp.citations)}</div>
               ${renderFigureChips(chp.key_figures)}
               ${renderCitationChips(chp.citations)}
             </article>`
@@ -1818,18 +1765,19 @@
             ${
               nextEra
                 ? `<button type="button" class="btn btn-primary" data-era-select="${esc(nextEra.id)}">${esc(nextEra.label)}: ${esc(nextEra.title)} →</button>`
-                : `<a href="#mysteries" class="btn btn-primary">Explore Central Mysteries Resolved →</a>`
+                : `<a href="#mysteries" class="btn btn-primary">Explore Central Mysteries →</a>`
             }
           </div>
         </div>
 
-        <aside class="story-toc">
-          <div class="story-toc-title">${esc(activeEra.label)} CHAPTERS</div>
+        <details class="story-toc" ${matchMedia("(min-width:1181px)").matches ? "open" : ""}>
+          <summary class="story-toc-title">Contents · ${esc(activeEra.label)}</summary>
           ${(activeEra.chapters || [])
+            .filter(chp => dlcMatches(chp.dlc, state.globalDlc))
             .map(
               (chp, i) => `
-            <a class="toc-link" data-scroll-chapter="chapter-${esc(chp.id)}">
-              ${i + 1}. Chapter ${esc(chp.number)} — ${esc(chp.title)}
+            <a class="toc-link" href="#story?era=${esc(activeEra.id)}&amp;chapter=${esc(chp.id)}">
+              ${esc(chp.number)} — ${esc(chp.title)}
             </a>`
             )
             .join("")}
@@ -1838,7 +1786,7 @@
               Central Mysteries (${(STORY.mysteries_resolved || []).length})
             </a>
           </div>
-        </aside>
+        </details>
       </div>
     `;
 
@@ -1847,15 +1795,10 @@
     container.querySelectorAll("[data-era-select]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.storyEraId = btn.dataset.eraSelect;
-        window.location.hash = `#story?era=${encodeURIComponent(btn.dataset.eraSelect)}`;
+        const p = new URLSearchParams({era:btn.dataset.eraSelect});
+        if (state.globalDlc !== "All") p.set("release",state.globalDlc);
+        window.location.hash = address("story",p);
         window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-    });
-
-    container.querySelectorAll("[data-scroll-chapter]").forEach((link) => {
-      link.addEventListener("click", () => {
-        const target = document.getElementById(link.dataset.scrollChapter);
-        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
 
@@ -1863,7 +1806,7 @@
     if (targetChapter) {
       setTimeout(() => {
         const el = document.getElementById(`chapter-${targetChapter}`);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (el && !history.state?.bbTop && !document.body.classList.contains("bb-inspecting")) { el.tabIndex = -1; el.focus({ preventScroll:true }); el.scrollIntoView({ behavior: "instant", block: "start" }); }
       }, 40);
     }
   }
@@ -1872,15 +1815,15 @@
   function renderMysteries(container, params) {
     const mysteries = (STORY.mysteries_resolved || []).filter((m) => dlcMatches(m.dlc, state.globalDlc));
     container.innerHTML = `
-      <div class="section-kicker">INVESTIGATIVE HISTORIOGRAPHY • PRIMARY-SOURCE PROOFS</div>
-      <h1 class="page-title">Ten Central Mysteries of Bloodborne Resolved</h1>
-      <p class="page-lead">Scholarly syntheses uniting English and Japanese FMG item descriptions, Lecture Building &amp; Byrgenwerth Handwritten World Lore Notes, and nightmare dialogue to resolve Bloodborne's deepest cosmological questions.</p>
+      <div class="section-kicker">Yharnam in ten questions</div>
+      <h1 class="page-title">Mysteries of Bloodborne</h1>
+      <p class="page-lead">Read the short answer, check the strongest source and weigh another reading before going deeper.</p>
 
       <div class="filter-toolbar">
         ${mysteries
           .map(
             (m) =>
-              `<button type="button" class="pill-btn" data-scroll-mystery="mystery-${esc(m.id)}">#${m.number}: ${esc(m.title.split(":")[0].split("(")[0].trim())}</button>`
+              `<a class="pill-btn" href="#mysteries?id=${esc(m.id)}">${m.number} · ${esc(m.title.split(":")[0].split("(")[0].trim())}</a>`
           )
           .join("")}
       </div>
@@ -1888,19 +1831,22 @@
       ${mysteries
         .map(
           (m) => `
-        <article class="mystery-card" id="mystery-${esc(m.id)}">
+        <article class="mystery-card" data-archive-mystery="${esc(m.id)}" id="mystery-${esc(m.id)}">
           <div class="badge-row">
-            <span class="badge badge-crimson">Mystery #${esc(m.number)}</span>
+            <span class="badge">Mystery ${m.number}</span>
             ${renderDlcBadge(m.dlc)}
+            <span class="badge badge-both">${esc(m.evidence)}</span>
           </div>
-          <h2 class="chapter-title" style="font-size:25px">${escMd(m.title)}</h2>
-          ${
-            m.question
-              ? `<div class="quote-callout"><div class="quote-callout-meta" style="margin:0 0 4px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em">Central Question</div><div class="quote-callout-text">${escMd(m.question)}</div></div>`
-              : ""
-          }
-          <div class="prose">${renderParagraphs(m.answer)}</div>
-          ${renderFigureChips(m.key_figures)}
+          <h2 class="chapter-title">${escMd(m.title)}</h2>
+          <p class="bb-short">${esc(m.answer_short)}</p>
+          ${renderCitationChips([m.citations[m.lead_citation - 1]], "Key source")}
+          <div class="prose bb-balance">
+            <p><strong>What supports it</strong> · ${esc(m.reason)}</p>
+            <p><strong>Another reading</strong> · ${esc(m.counterpoint)}</p>
+          </div>
+          ${renderFigureChips(m.key_figures,"Related people")}
+          <h3 class="bb-essay">${esc(m.question)}</h3>
+          <div class="prose">${essayHtml(m.answer,m.citations)}</div>
           ${renderCitationChips(m.citations)}
         </article>`
         )
@@ -1908,18 +1854,12 @@
     `;
 
     bindInteractiveChips(container);
-    container.querySelectorAll("[data-scroll-mystery]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const el = document.getElementById(btn.dataset.scrollMystery);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-    });
 
     const targetId = params.get("id");
     if (targetId) {
       setTimeout(() => {
         const el = document.getElementById(`mystery-${targetId}`);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (el && !history.state?.bbTop && !document.body.classList.contains("bb-inspecting")) { el.tabIndex = -1; el.focus({ preventScroll:true }); el.scrollIntoView({ behavior: "instant", block: "start" }); }
       }, 40);
     }
   }
@@ -1934,7 +1874,7 @@
       if (sp) lineCount += sp.line_count || 0;
     }
     return `
-      <article class="entity-card" data-char-id="${esc(ch.id)}">
+      <a class="entity-card" href="#characters?id=${esc(ch.id)}" data-char-id="${esc(ch.id)}">
         <div>
           <div class="badge-row">
             ${renderDlcBadge(ch.dlc)}
@@ -1948,12 +1888,12 @@
           <span>${itemCount} Items${lineCount ? " • " + lineCount + " Lines" : ""}</span>
           <span style="color:var(--brass)">Open Dossier →</span>
         </div>
-      </article>
+      </a>
     `;
   }
 
   function renderCharacterDossier(container, ch, initialTab) {
-    let activeTab = initialTab || state.charDossierTab || "bio";
+    let activeTab = ["bio","items","quest","dialogue","story"].includes(initialTab) ? initialTab : "bio";
     const linkedItemIds = (XREF.char_to_items && XREF.char_to_items[ch.id]) || [];
     const linkedItems = linkedItemIds.map((id) => idx.itemById.get(id)).filter(Boolean);
     const linkedSpeakerIds = (XREF.char_to_speakers && XREF.char_to_speakers[ch.id]) || [];
@@ -1989,7 +1929,7 @@
             ch.iconic_quotes && ch.iconic_quotes.length
               ? `
             <article class="dossier-card">
-              <div class="section-kicker">VERBATIM PRIMARY QUOTATIONS</div>
+              <div class="section-kicker">Selected passages</div>
               ${ch.iconic_quotes
                 .map(
                   (q) => `
@@ -2053,10 +1993,10 @@
                   ${(sec.lines || [])
                     .map(
                       (ln) => `
-                    <div class="dialogue-line-row">
-                      <span class="dialogue-line-id">${ln.fmg_id ? "#" + esc(ln.fmg_id) : "—"}</span>
-                      <div class="dialogue-line-text">${formatFmgDialogueHtml(ln.text)}${ln.notes ? `<span class="dialogue-line-notes">${esc(ln.notes)}</span>` : ""}</div>
-                      <button type="button" class="copy-mini-btn" data-copy-text="${esc(`${sp.name} (#${ln.fmg_id || ""}): "${ln.text}"`)}">Copy</button>
+                    <div class="dialogue-line-row" data-archive-speaker="${esc(sp.speaker_id)}" data-archive-line="${esc(ln.fmg_id)}">
+                      <a class="dialogue-line-id" href="${esc(lineHref(sp.speaker_id,ln.fmg_id))}">#${esc(ln.fmg_id)}</a>
+                      <div class="dialogue-line-text">${statusBadge(ln)} ${formatFmgDialogueHtml(ln.text)}${ln.notes ? `<span class="dialogue-line-notes">${esc(ln.notes)}</span>` : ""}</div>
+                      ${lineTools(sp,sec,ln)}
                     </div>`
                     )
                     .join("")}
@@ -2160,7 +2100,7 @@
           </div>
         </section>
 
-        <div class="subtab-bar" role="tablist">
+        <div class="subtab-bar" role="group">
           <button type="button" class="subtab-btn ${activeTab === "bio" ? "active" : ""}" data-dossier-tab="bio">
             Lore Biography (${(ch.biography || []).length})
           </button>
@@ -2185,7 +2125,9 @@
         btn.addEventListener("click", () => {
           activeTab = btn.dataset.dossierTab;
           state.charDossierTab = activeTab;
+          writeParams({tab:activeTab});
           draw();
+          container.querySelector(".subtab-btn.active")?.focus({preventScroll:true});
         });
       });
       container.querySelectorAll("[data-inspect-item-id]").forEach((card) => {
@@ -2227,7 +2169,7 @@
     container.innerHTML = `
       <div class="section-kicker">DRAMATIS PERSONAE • GREAT ONES, BYRGENWERTH, HEALING CHURCH &amp; HUNTERS</div>
       <h1 class="page-title">Complete Character &amp; Entity Encyclopedia</h1>
-      <p class="page-lead">Exhaustive primary-source biographies, encounter chronicles, linked FMG item descriptions, and attributed verbatim dialogue across every Great One, Byrgenwerth scholar, Healing Church patriarch, Hunter, survivor, summon, and boss.</p>
+      <p class="page-lead">Each dossier gathers a biography, encounters, related items and dialogue. Biographies offer interpretations. Open the linked records to check the underlying text.</p>
 
       <div class="filter-toolbar">
         <button type="button" class="pill-btn ${effectiveDlc === "All" ? "active" : ""}" data-char-dlc="All">All (${allChars.length})</button>
@@ -2246,7 +2188,7 @@
           <option value="dialogue" ${state.charFilter.sort === "dialogue" ? "selected" : ""}>Sort: Most Dialogue Lines</option>
         </select>
 
-        <input type="search" class="filter-input" id="char-search-input" placeholder="Filter dossiers by name, alias, faction, or location..." value="${esc(state.charFilter.q)}" />
+        <input type="search" class="filter-input" id="char-search-input" aria-label="Find characters" placeholder="Name, alias or faction" value="${esc(state.charFilter.q)}" />
         <span class="filter-count" id="char-count-label"></span>
       </div>
 
@@ -2294,12 +2236,6 @@
         ? shown.map((ch) => renderCharacterDirectoryCard(ch)).join("")
         : `<div class="empty-state-card" style="grid-column:1/-1"><h3>No Matching Characters</h3></div>`;
 
-      gridEl.querySelectorAll("[data-char-id]").forEach((card) => {
-        card.addEventListener("click", () => {
-          window.location.hash = `#characters?id=${encodeURIComponent(card.dataset.charId)}`;
-        });
-      });
-
       if (!qf && list.length > state.charFilter.limit) {
         moreWrap.innerHTML = `<button type="button" class="btn" id="char-show-all-btn">Show All ${list.length} Character Dossiers</button>`;
         document.getElementById("char-show-all-btn").addEventListener("click", () => {
@@ -2314,6 +2250,8 @@
     container.querySelectorAll("[data-char-dlc]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.charFilter.dlc = btn.dataset.charDlc;
+        state.globalDlc = "All";
+        updateGlobalScopePill();
         renderCharacters(container, params);
       });
     });
@@ -2427,7 +2365,7 @@
     container.innerHTML = `
       <div class="section-kicker">GENEALOGY OF GREAT ONES, BYRGENWERTH, CAINHURST, HEALING CHURCH &amp; HUNTERS</div>
       <h1 class="page-title">Interactive Institutional, Bloodline &amp; Eldritch Lineage Graph</h1>
-      <p class="page-lead">Drag to pan, scroll to zoom, hover any figure to illuminate their bloodline, mentorship, and eldritch bonds, or click any node to open their complete Character Dossier.</p>
+      <p class="page-lead">Select a figure to open the dossier. Focus or hover to trace connections. Dashed lines mark relationships inferred from the evidence.</p>
 
       <div class="filter-toolbar" style="margin-bottom:12px">
         <button type="button" class="pill-btn ${activeGroup === "All" ? "active" : ""}" data-lineage-grp="All">All Lineages (${allNodes.length})</button>
@@ -2474,9 +2412,9 @@
                   const lx = (p1.x + p2.x) / 2;
                   const ly = sameRow ? p1.y - 48 : midY - 4;
                   return `
-                    <g class="lineage-edge-wrap" data-edge-idx="${i}" data-from="${esc(e.from)}" data-to="${esc(e.to)}" data-rel="${esc(e.relation)}">
-                      <path class="lineage-edge-path" d="${d}" marker-end="url(#arrow-brass)" />
-                      <text class="lineage-edge-label" x="${lx}" y="${ly}" text-anchor="middle" opacity="${showLabelsByDefault ? "0.92" : "0"}">${esc(e.relation)}</text>
+                    <g class="lineage-edge-wrap" data-edge-idx="${i}" data-from="${esc(e.from)}" data-to="${esc(e.to)}" data-rel="${e.type ? 'Interpretation · ' : ''}${esc(e.relation)}">
+                      <path class="lineage-edge-path" ${e.type ? 'stroke-dasharray="7 5"' : ''} d="${d}" marker-end="url(#arrow-brass)" />
+                      <text class="lineage-edge-label" x="${lx}" y="${ly}" text-anchor="middle" opacity="${showLabelsByDefault ? "0.92" : "0"}">${e.type ? 'Interpretation · ' : ''}${esc(e.relation)}</text>
                     </g>`;
                 })
                 .join("")}
@@ -2500,7 +2438,7 @@
                   const subLabel = n.title || n.group || "";
                   const truncSub = subLabel.length > 30 ? subLabel.slice(0, 29) + "…" : subLabel;
                   return `
-                    <g class="lineage-node-group ${grpClass}" tabindex="0" role="button" data-node-id="${esc(n.id)}" data-node-name="${esc(n.name)}" data-node-group="${esc(n.group || "")}" transform="translate(${p.x - nodeW / 2}, ${p.y - nodeH / 2})">
+                    <g class="lineage-node-group ${grpClass}" aria-label="${esc(n.name)}" tabindex="0" role="button" data-node-id="${esc(n.id)}" data-node-name="${esc(n.name)}" data-node-group="${esc(n.group || "")}" transform="translate(${p.x - nodeW / 2}, ${p.y - nodeH / 2})">
                       <rect class="lineage-node-rect" width="${nodeW}" height="${nodeH}" rx="8" ry="8" />
                       <text class="lineage-node-name" x="${nodeW / 2}" y="23" text-anchor="middle">${esc(truncName)}</text>
                       <text class="lineage-node-sub" x="${nodeW / 2}" y="40" text-anchor="middle">${esc(truncSub)}</text>
@@ -2718,7 +2656,8 @@
       <h1 class="page-title">All Canonical Endings &amp; Expansion Finale</h1>
       <p class="page-lead">Complete comparison matrix, interactive unlock checklists (including all four distinct <em>One Third of Umbilical Cords</em>), verbatim cutscene transcripts, and English vs. Japanese <code>TalkMsg</code> localization analyses.</p>
 
-      <div class="matrix-table-wrap">
+      <p class="bb-swipe">Scroll across the table to compare outcomes.</p>
+      <div class="matrix-table-wrap" tabindex="0" role="region" aria-label="Compare endings">
         <table class="matrix-table">
           <thead>
             <tr>
@@ -2734,7 +2673,7 @@
               .map(
                 (e) => `
               <tr style="cursor:pointer" data-scroll-ending="ending-${esc(e.id)}">
-                <td><strong style="color:var(--ivory-bright); font-family:var(--font-serif); font-size:15px">${esc(e.name)}</strong></td>
+                <td><a href="#endings?id=${esc(e.id)}"><strong>${esc(e.name)}</strong></a></td>
                 <td>${renderDlcBadge(e.dlc)}</td>
                 <td>${escMd(e.patron_or_architect)}</td>
                 <td style="color:var(--brass)">${escMd(e.mending_item)}</td>
@@ -2749,7 +2688,7 @@
       ${endings
         .map(
           (e) => `
-        <article class="ending-card" id="ending-${esc(e.id)}">
+        <article class="ending-card" data-archive-ending="${esc(e.id)}" id="ending-${esc(e.id)}">
           <div class="badge-row">
             ${renderDlcBadge(e.dlc)}
             <span class="badge">${esc(e.type)}</span>
@@ -2828,8 +2767,7 @@
     bindInteractiveChips(container);
     container.querySelectorAll("[data-scroll-ending]").forEach((row) => {
       row.addEventListener("click", () => {
-        const el = document.getElementById(row.dataset.scrollEnding);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        window.location.hash = row.querySelector("a").hash;
       });
     });
     container.querySelectorAll("[data-check-key]").forEach((cb) => {
@@ -2842,269 +2780,171 @@
     if (targetId) {
       setTimeout(() => {
         const el = document.getElementById(`ending-${targetId}`);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (el && !history.state?.bbTop && !document.body.classList.contains("bb-inspecting")) { el.tabIndex = -1; el.focus({ preventScroll:true }); el.scrollIntoView({ behavior: "instant", block: "start" }); }
       }, 40);
     }
   }
 
   // VIEW 7: #dialogue (Complete Verbatim Dialogue & Handwritten World Lore Notes Archive)
+  function statusMenu(id, selected) {
+    return `<label class="bb-status">Text status
+      <select id="${id}" class="filter-select">
+        <option value="all">All records</option>
+        <option value="main" ${selected === "main" ? "selected" : ""}>Hide cut / unused</option>
+        <option value="cut" ${selected === "cut" ? "selected" : ""}>Only cut / unused</option>
+      </select>
+    </label>`;
+  }
+
+  function statusMatches(status, cut) {
+    if (status === "cut") return !!cut;
+    if (status === "main") return !cut;
+    return true;
+  }
+
   function renderDialogue(container, params) {
-    const allSpeakers = DIALOGUE.speakers || [];
-    if (!allSpeakers.length) {
-      container.innerHTML = `<div class="empty-state-card"><h2>No Dialogue Speakers Loaded</h2></div>`;
-      return;
-    }
-
-    if (params.get("speaker")) {
-      state.dialogueFilter.speakerId = params.get("speaker");
-    }
-    if (params.get("scope")) {
-      state.dialogueFilter.scope = params.get("scope");
-    }
-
-    const effScope =
-      state.dialogueFilter.scope !== "All"
-        ? state.dialogueFilter.scope
-        : state.globalDlc !== "All"
-        ? state.globalDlc
-        : "All";
-
+    const filter = state.dialogueFilter;
+    const scope = filter.scope === "All" ? state.globalDlc : filter.scope;
     container.innerHTML = `
-      <div class="section-kicker">100% VERBATIM TALKMSG, CUTSCENE SUBTITLE &amp; WORLD LORE NOTE CORPUS</div>
-      <h1 class="page-title">Complete Dialogue &amp; Handwritten Lore Notes Archive</h1>
-      <p class="page-lead">Browse all ${allSpeakers.length} attributed speakers and Handwritten World Lore Note collections across Bloodborne and The Old Hunters, or search exact verbatim quotes and FMG IDs across every single line.</p>
-
+      <div class="section-kicker">Bloodborne · English archive</div>
+      <h1 class="page-title">Dialogue and handwritten notes</h1>
+      <p class="page-lead">Browse ${DIALOGUE.meta.total_speakers} speakers and collections. ${DIALOGUE.meta.cut_lines} records carry a cut or unused label in the archive. An unmarked line may still be difficult to place in the game.</p>
       <div class="filter-toolbar">
-        <button type="button" class="pill-btn ${effScope === "All" ? "active" : ""}" data-dlg-scope="All">All</button>
-        <button type="button" class="pill-btn ${effScope === "Base Game" ? "active" : ""}" data-dlg-scope="Base Game">Base Game</button>
-        <button type="button" class="pill-btn ${effScope === "The Old Hunters" ? "active-dlc" : ""}" data-dlg-scope="The Old Hunters">The Old Hunters</button>
-        <button type="button" class="pill-btn ${effScope === "LoreNotes" ? "active" : ""}" data-dlg-scope="LoreNotes">Handwritten Lore Notes</button>
-
-        <select class="filter-select" id="dlg-sort-select" aria-label="Sort Speakers">
-          <option value="lines" ${state.dialogueFilter.sort === "lines" ? "selected" : ""}>Sort Speakers: Most Lines</option>
-          <option value="canonical" ${state.dialogueFilter.sort === "canonical" ? "selected" : ""}>Sort Speakers: Canonical</option>
-          <option value="az" ${state.dialogueFilter.sort === "az" ? "selected" : ""}>Sort Speakers: A–Z</option>
+        ${["All","Base Game","The Old Hunters","LoreNotes"].map(s =>
+          `<button type="button" class="pill-btn ${s === scope ? "active" : ""}" data-dlg-scope="${s}">${s === "LoreNotes" ? "Handwritten notes" : s}</button>`).join("")}
+        ${statusMenu("dlg-status", filter.status)}
+        <select class="filter-select" id="dlg-sort-select" aria-label="Sort speakers">
+          <option value="lines">Most lines</option>
+          <option value="canonical">Archive order</option>
+          <option value="az">A–Z</option>
         </select>
-
-        <input type="search" class="filter-input" id="dlg-quote-input" placeholder="Search exact quotes, World Lore Notes, or FMG IDs across ALL speakers (e.g. 'Seek Paleblood', 'Fear the old blood')..." value="${esc(state.dialogueFilter.quoteSearch)}" />
+        <input type="search" class="filter-input" id="dlg-quote-input" aria-label="Search dialogue" placeholder="Search quotes, notes or IDs" value="${esc(filter.quoteSearch)}" />
       </div>
-
       <div class="dialogue-layout">
         <aside class="speaker-list-panel">
-          <input type="search" class="filter-input" id="dlg-speaker-filter" style="width:100%; margin-bottom:10px" placeholder="Filter ${allSpeakers.length} speakers..." value="${esc(state.dialogueFilter.speakerSearch)}" />
+          <input type="search" class="filter-input" id="dlg-speaker-filter" aria-label="Filter speakers" placeholder="Filter speakers" value="${esc(filter.speakerSearch)}" />
           <div id="dlg-speaker-list"></div>
         </aside>
-        <section id="dlg-transcript-pane"></section>
-      </div>
-    `;
+        <section id="dlg-transcript-pane" tabindex="-1"></section>
+      </div>`;
+    const list = document.getElementById("dlg-speaker-list");
+    const pane = document.getElementById("dlg-transcript-pane");
+    const sort = document.getElementById("dlg-sort-select");
+    sort.value = filter.sort;
 
-    const speakerListEl = document.getElementById("dlg-speaker-list");
-    const transcriptPaneEl = document.getElementById("dlg-transcript-pane");
-
-    function updateDialogueView() {
-      const spQuery = fold(state.dialogueFilter.speakerSearch);
-      const quoteQuery = fold(state.dialogueFilter.quoteSearch);
-      const scope =
-        state.dialogueFilter.scope !== "All"
-          ? state.dialogueFilter.scope
-          : state.globalDlc !== "All"
-          ? state.globalDlc
-          : "All";
-
-      let filteredSpeakers = allSpeakers.filter((sp) => {
-        if (scope === "LoreNotes") {
-          if (!sp.is_lore_notes) return false;
-        } else if (!dlcMatches(sp.dlc, scope)) {
-          return false;
+    function update() {
+      const names = fold(filter.speakerSearch);
+      const query = fold(filter.quoteSearch).replace(/^#(?=\d)/, "");
+      const groups = [];
+      let total = 0;
+      for (const sp of DIALOGUE.speakers) {
+        if (scope === "LoreNotes" ? !sp.is_lore_notes : !dlcMatches(sp.dlc,scope)) continue;
+        if (names && !fold(`${sp.name} ${sp.title} ${sp.region}`).includes(names)) continue;
+        const sections = [];
+        let count = 0;
+        for (const section of sp.sections) {
+          const lines = section.lines.filter(ln => statusMatches(filter.status,ln.cut) &&
+            (!query || fold(`${ln.fmg_id} ${ln.text} ${ln.notes} ${section.context}`).includes(query)));
+          if (!lines.length) continue;
+          count += lines.length;
+          sections.push({ ...section, lines });
         }
-        if (spQuery) {
-          const hay = fold(`${sp.name} ${sp.title || ""} ${sp.region || ""}`);
-          if (!hay.includes(spQuery)) return false;
-        }
-        return true;
-      });
-
-      if (state.dialogueFilter.sort === "lines") {
-        filteredSpeakers = [...filteredSpeakers].sort((a, b) => (b.line_count || 0) - (a.line_count || 0));
-      } else if (state.dialogueFilter.sort === "az") {
-        filteredSpeakers = [...filteredSpeakers].sort((a, b) => a.name.localeCompare(b.name));
+        if (count) groups.push({sp, sections, count});
+        total += count;
       }
-
-      if (!filteredSpeakers.length) {
-        speakerListEl.innerHTML = `<div style="padding:14px; color:var(--silver-muted); font-size:13px">No matching speakers.</div>`;
-        transcriptPaneEl.innerHTML = `<div class="empty-state-card"><h3>No Speakers Match Current Filter</h3></div>`;
+      if (filter.sort === "lines") groups.sort((a,b) => b.count - a.count);
+      if (filter.sort === "az") groups.sort((a,b) => a.sp.name.localeCompare(b.sp.name));
+      const selected = groups.find(g => g.sp.speaker_id === filter.speakerId) || groups[0];
+      list.innerHTML = groups.map(({sp,count}) => `
+        <button type="button" class="speaker-item ${sp === selected.sp && !query ? "active" : ""}" data-select-speaker="${esc(sp.speaker_id)}">
+          <span class="speaker-item-top"><span class="speaker-item-name">${esc(sp.name)}</span><span class="nav-badge">${count}</span></span>
+          <span class="speaker-item-sub">${esc(sp.region || sp.dlc)}</span>
+        </button>`).join("");
+      if (!selected) {
+        pane.innerHTML = '<p role="status">No matching lines. Try clearing a filter.</p>';
         return;
       }
-
-      let activeSpeaker =
-        filteredSpeakers.find((s) => s.speaker_id === state.dialogueFilter.speakerId) || filteredSpeakers[0];
-      state.dialogueFilter.speakerId = activeSpeaker.speaker_id;
-
-      speakerListEl.innerHTML = filteredSpeakers
-        .map(
-          (sp) => `
-        <div class="speaker-item ${sp.speaker_id === activeSpeaker.speaker_id && !quoteQuery ? "active" : ""}" data-select-speaker="${esc(sp.speaker_id)}">
-          <div class="speaker-item-top">
-            <span class="speaker-item-name">${esc(sp.name)}</span>
-            <span class="nav-badge">${sp.line_count || 0}</span>
-          </div>
-          <div class="speaker-item-sub">
-            ${sp.dlc === "The Old Hunters" ? "Old Hunters" : "Base"}${sp.region ? " • " + esc(sp.region) : ""}
-          </div>
-        </div>`
-        )
-        .join("");
-
-      speakerListEl.querySelectorAll("[data-select-speaker]").forEach((el) => {
-        el.addEventListener("click", () => {
-          state.dialogueFilter.speakerId = el.dataset.selectSpeaker;
-          state.dialogueFilter.quoteSearch = "";
-          const qi = document.getElementById("dlg-quote-input");
-          if (qi) qi.value = "";
-          updateDialogueView();
-        });
-      });
-
-      // Global quote search mode across all filtered speakers
-      if (quoteQuery) {
-        const tokens = foldNoPunct(quoteQuery).split(" ").filter(Boolean);
-        const hits = [];
-        for (const sp of filteredSpeakers) {
-          for (const sec of sp.sections || []) {
-            for (const ln of sec.lines || []) {
-              const hay = fold(`${ln.fmg_id || ""} ${ln.text} ${ln.notes || ""} ${sec.context}`);
-              if (hay.includes(quoteQuery)) {
-                hits.push({ sp, sec, ln });
-                if (hits.length >= 160) break;
-              }
-            }
-            if (hits.length >= 160) break;
-          }
-          if (hits.length >= 160) break;
-        }
-
-        transcriptPaneEl.innerHTML = `
-          <div class="world-card">
-            <div class="section-kicker">CROSS-CORPUS VERBATIM QUOTE MATCHES (${hits.length})</div>
-            <h2 class="chapter-title" style="margin-top:4px">Lines Matching “${esc(state.dialogueFilter.quoteSearch)}”</h2>
-            ${
-              hits.length
-                ? `<div class="dialogue-section-card">
-                  ${hits
-                    .map(
-                      (h) => `
-                    <div class="dialogue-line-row">
-                      <span class="dialogue-line-id">${h.ln.fmg_id ? "#" + esc(h.ln.fmg_id) : "—"}</span>
-                      <div class="dialogue-line-text">
-                        <div style="font-size:11.8px; color:var(--brass); font-weight:600; margin-bottom:2px; cursor:pointer" data-jump-sp="${esc(h.sp.speaker_id)}">
-                          ${esc(h.sp.name)} — ${esc(h.sec.context)}
-                        </div>
-                        <div>${buildHighlightedText(stripFmgTagsToPlainText(h.ln.text), tokens, 500)}</div>
-                        ${h.ln.notes ? `<span class="dialogue-line-notes">${esc(h.ln.notes)}</span>` : ""}
-                      </div>
-                      <button type="button" class="copy-mini-btn" data-copy-text="${esc(`${h.sp.name} (#${h.ln.fmg_id || ""}): "${h.ln.text}"`)}">Copy</button>
-                    </div>`
-                    )
-                    .join("")}
-                </div>`
-                : `<p style="color:var(--silver-muted)">No verbatim lines matched "${esc(state.dialogueFilter.quoteSearch)}".</p>`
-            }
-          </div>
-        `;
-        transcriptPaneEl.querySelectorAll("[data-jump-sp]").forEach((el) => {
-          el.addEventListener("click", () => {
-            state.dialogueFilter.speakerId = el.dataset.jumpSp;
-            state.dialogueFilter.quoteSearch = "";
-            document.getElementById("dlg-quote-input").value = "";
-            updateDialogueView();
-          });
-        });
-        transcriptPaneEl.querySelectorAll("[data-copy-text]").forEach((btn) => {
-          btn.addEventListener("click", () => copyTextToClipboard(btn.dataset.copyText, btn));
-        });
-        return;
-      }
-
-      // Single selected speaker full transcript
-      const linkedCharIds = (XREF.speaker_to_chars && XREF.speaker_to_chars[activeSpeaker.speaker_id]) || [];
-      const primaryChar = linkedCharIds.length ? idx.charById.get(linkedCharIds[0]) : null;
-
-      transcriptPaneEl.innerHTML = `
-        <article class="world-card">
-          <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px">
-            <div>
-              <div class="badge-row">
-                ${renderDlcBadge(activeSpeaker.dlc)}
-                <span class="badge">${activeSpeaker.line_count || 0} Verbatim Lines</span>
-                <span class="badge">${(activeSpeaker.sections || []).length} Sections</span>
-              </div>
-              <h2 class="page-title" style="font-size:27px; margin:10px 0 4px">${esc(activeSpeaker.name)}</h2>
-              ${activeSpeaker.title ? `<div style="color:var(--brass); font-size:14px">${esc(activeSpeaker.title)}</div>` : ""}
-              ${activeSpeaker.region ? `<div style="color:var(--silver-muted); font-size:12.5px; margin-top:3px">Regions: ${esc(activeSpeaker.region)}</div>` : ""}
+      if (!query) filter.speakerId = selected.sp.speaker_id;
+      if (!query && !filter.line) list.querySelector(".active")?.scrollIntoView({block:"nearest",container:"nearest"});
+      const targets = query ? groups : [selected];
+      const tokens = foldNoPunct(query).split(" ").filter(Boolean);
+      pane.innerHTML = (query ? `<p role="status">${total} matches across ${groups.length} collections</p>` : "") +
+        targets.map(({sp,sections,count}) => {
+          const ch = idx.charById.get(XREF.speaker_to_chars[sp.speaker_id]?.[0]);
+          return `<article class="world-card">
+            <div class="badge-row">${renderDlcBadge(sp.dlc)}<span class="badge">${count} lines</span>
+              ${ch ? `<a class="btn" href="#characters?id=${esc(ch.id)}">Open dossier</a>` : ""}
             </div>
-            ${
-              primaryChar
-                ? `<a href="#characters?id=${encodeURIComponent(primaryChar.id)}" class="btn">View ${esc(primaryChar.name.split(",")[0])} Dossier →</a>`
-                : ""
-            }
-          </div>
-
-          ${(activeSpeaker.sections || [])
-            .map(
-              (sec) => `
-            <div class="dialogue-section-card">
-              <div class="dialogue-section-head">
-                <span>${esc(sec.context)}</span>
-                <span class="badge badge-fmg">${(sec.lines || []).length} lines</span>
-              </div>
-              ${(sec.lines || [])
-                .map(
-                  (ln) => `
-                <div class="dialogue-line-row" id="fmg-line-${esc(ln.fmg_id || "")}">
-                  <span class="dialogue-line-id">${ln.fmg_id !== null && ln.fmg_id !== undefined ? "#" + esc(ln.fmg_id) : "—"}</span>
-                  <div class="dialogue-line-text">${formatFmgDialogueHtml(ln.text)}${ln.notes ? `<span class="dialogue-line-notes">${esc(ln.notes)}</span>` : ""}</div>
-                  <button type="button" class="copy-mini-btn" data-copy-text="${esc(`${activeSpeaker.name} (#${ln.fmg_id || ""}): "${ln.text}"`)}">Copy</button>
-                </div>`
-                )
-                .join("")}
-            </div>`
-            )
-            .join("")}
-        </article>
-      `;
-
-      transcriptPaneEl.querySelectorAll("[data-copy-text]").forEach((btn) => {
-        btn.addEventListener("click", () => copyTextToClipboard(btn.dataset.copyText, btn));
+            <h2 class="page-title">${esc(sp.name)}</h2>
+            ${sp.title ? `<p>${esc(sp.title)}</p>` : ""}
+            ${sections.map(sec => `<div class="dialogue-section-card">
+              <div class="dialogue-section-head">${esc(sec.context)}</div>
+              ${sec.lines.map(ln => {
+                const active = !query && filter.line && ln.fmg_id >= Number(filter.line) && ln.fmg_id <= Number(filter.end || filter.line);
+                return `<div class="dialogue-line-row ${active ? "bb-selected" : ""}" tabindex="-1" id="fmg-line-${esc(ln.fmg_id)}" data-archive-speaker="${esc(sp.speaker_id)}" data-archive-line="${esc(ln.fmg_id)}">
+                  <a class="dialogue-line-id" href="${esc(lineHref(sp.speaker_id,ln.fmg_id))}">#${esc(ln.fmg_id)}</a>
+                  <div class="dialogue-line-text">${statusBadge(ln)}
+                    ${query ? buildHighlightedText(stripFmgTagsToPlainText(ln.text),tokens,ln.text.length) : formatFmgDialogueHtml(ln.text)}
+                    ${ln.notes ? `<span class="dialogue-line-notes">${esc(ln.notes)}</span>` : ""}
+                  </div>
+                  ${lineTools(sp,sec,ln)}
+                </div>`;
+              }).join("")}
+            </div>`).join("")}
+          </article>`;
+        }).join("");
+      if (!query && filter.line) {
+        const target = pane.querySelector(".bb-selected");
+        if (target) requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (!target.isConnected || !target.getClientRects().length || document.body.classList.contains("bb-inspecting")) return;
+          target.focus({preventScroll:true});
+          target.scrollIntoView({block:"center"});
+        }));
+      }
+    }
+    pane.addEventListener("click",event => {
+      const btn = event.target.closest("[data-copy-text]");
+      if (btn) copyTextToClipboard(btn.dataset.copyText,btn);
+    });
+    list.addEventListener("click",event => {
+      const btn = event.target.closest("[data-select-speaker]");
+      if (!btn) return;
+      filter.speakerId = btn.dataset.selectSpeaker;
+      filter.quoteSearch = filter.line = filter.end = "";
+      document.getElementById("dlg-quote-input").value = "";
+      update();
+      syncFilters();
+      pane.focus({preventScroll:true});
+      pane.scrollIntoView({block:"start"});
+    });
+    container.querySelectorAll("[data-dlg-scope]").forEach(btn => {
+      btn.onclick = () => {
+        filter.scope = btn.dataset.dlgScope;
+        state.globalDlc = "All";
+        filter.line = filter.end = "";
+        updateGlobalScopePill();
+        renderDialogue(container,params);
+        syncFilters();
+        container.querySelector(".pill-btn.active")?.focus({preventScroll:true});
+      };
+    });
+    for (const [id,field] of [["dlg-sort-select","sort"],["dlg-status","status"],["dlg-quote-input","quoteSearch"],["dlg-speaker-filter","speakerSearch"]]) {
+      const el = document.getElementById(id);
+      el.addEventListener(el.tagName === "SELECT" ? "change" : "input", () => {
+        filter[field] = el.value;
+        filter.line = filter.end = "";
+        update();
+        syncFilters();
       });
     }
-
-    container.querySelectorAll("[data-dlg-scope]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.dialogueFilter.scope = btn.dataset.dlgScope;
-        renderDialogue(container, new URLSearchParams());
-      });
-    });
-    document.getElementById("dlg-sort-select").addEventListener("change", (e) => {
-      state.dialogueFilter.sort = e.target.value;
-      updateDialogueView();
-    });
-    document.getElementById("dlg-speaker-filter").addEventListener("input", (e) => {
-      state.dialogueFilter.speakerSearch = e.target.value;
-      updateDialogueView();
-    });
-    document.getElementById("dlg-quote-input").addEventListener("input", (e) => {
-      state.dialogueFilter.quoteSearch = e.target.value;
-      updateDialogueView();
-    });
-
-    updateDialogueView();
+    update();
   }
 
   // VIEW 8: #items (Complete Item Compendium)
   function renderItemCard(it) {
     const linkedCount = ((XREF.item_to_chars && XREF.item_to_chars[it.id]) || []).length;
     return `
-      <article class="entity-card" data-inspect-item-id="${esc(it.id)}">
+      <button type="button" class="entity-card" aria-haspopup="dialog" data-inspect-item-id="${esc(it.id)}">
         <div>
           <div class="badge-row">
             ${renderDlcBadge(it.dlc)}
@@ -3119,7 +2959,7 @@
           <span>${esc(it.subcategory || it.source_table || it.category)}</span>
           <span style="color:var(--brass)">${linkedCount ? linkedCount + " Figures • " : ""}Inspect →</span>
         </div>
-      </article>
+      </button>
     `;
   }
 
@@ -3168,7 +3008,7 @@
           <option value="All">All Subcategories</option>
         </select>
 
-        <input type="search" class="filter-input" id="item-search-input" placeholder="Filter items by name, variant, effect, lore caption, or FMG ID..." value="${esc(state.itemFilter.q)}" />
+        <input type="search" class="filter-input" id="item-search-input" aria-label="Find items" placeholder="Name, variant or ID" value="${esc(state.itemFilter.q)}" />
         <span class="filter-count" id="item-count-label"></span>
       </div>
 
@@ -3205,7 +3045,7 @@
         gridEl.innerHTML = filteredLoad
           .map(
             (ls) => `
-          <article class="entity-card" data-inspect-loading-id="${esc(ls.id)}">
+          <button type="button" class="entity-card" aria-haspopup="dialog" data-inspect-loading-id="${esc(ls.id)}">
             <div>
               <div class="badge-row">
                 ${renderDlcBadge(ls.dlc)}
@@ -3220,7 +3060,7 @@
               <span>menu.msgbnd.dcx</span>
               <span style="color:var(--brass)">Inspect →</span>
             </div>
-          </article>`
+          </button>`
           )
           .join("");
         gridEl.querySelectorAll("[data-inspect-loading-id]").forEach((card) => {
@@ -3268,6 +3108,8 @@
     container.querySelectorAll("[data-item-scope]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.itemFilter.scope = btn.dataset.itemScope;
+        state.globalDlc = "All";
+        updateGlobalScopePill();
         state.itemFilter.limit = 60;
         renderItems(container, new URLSearchParams());
       });
@@ -3288,14 +3130,6 @@
       updateItemsGrid();
     });
 
-    const openId = params.get("id");
-    if (openId && idx.itemById.has(openId)) {
-      setTimeout(() => openItemDrawer(openId), 30);
-    }
-    const openLoading = params.get("loading");
-    if (openLoading && idx.loadingById.has(openLoading)) {
-      setTimeout(() => openLoadingOriginDrawer(openLoading), 30);
-    }
   }
 
   // VIEW 9: #world (Great Ones & Eldritch Forces, Factions & Orders, Regions & FMG Gazetteer)
@@ -3306,7 +3140,7 @@
     const regions = WORLD.regions || [];
     const npcs = WORLD.npcs || [];
     const places = WORLD.places || [];
-    const activeTab = state.worldFilter.tab || "gods";
+    const activeTab = ["gods","regions","factions","gazetteer"].includes(state.worldFilter.tab) ? state.worldFilter.tab : "gods";
     const effDlc = state.worldFilter.dlc !== "All" ? state.worldFilter.dlc : state.globalDlc;
 
     container.innerHTML = `
@@ -3329,7 +3163,7 @@
         <button type="button" class="pill-btn ${effDlc === "All" ? "active" : ""}" data-world-dlc="All">All</button>
         <button type="button" class="pill-btn ${effDlc === "Base Game" ? "active" : ""}" data-world-dlc="Base Game">Base Game</button>
         <button type="button" class="pill-btn ${effDlc === "The Old Hunters" ? "active-dlc" : ""}" data-world-dlc="The Old Hunters">The Old Hunters</button>
-        <input type="search" class="filter-input" id="world-search-input" placeholder="Filter Great Ones, factions, regions, or subregions..." value="${esc(state.worldFilter.q)}" />
+        <input type="search" class="filter-input" id="world-search-input" aria-label="Search the world archive" placeholder="Filter Great Ones, factions, regions, or subregions..." value="${esc(state.worldFilter.q)}" />
       </div>
 
       <div id="world-panel"></div>
@@ -3368,7 +3202,7 @@
                     ? `<div class="chip-group">
                         <span class="chip-group-label">Sacred Relics:</span>
                         ${g.sacred_relics
-                          .map((r) => `<button type="button" class="cite-chip" data-open-item="${esc(r)}"><span class="cite-chip-type">RELIC</span><span>${esc(r)}</span></button>`)
+                          .map((r) => `<button type="button" class="cite-chip" data-open-item="${esc(r)}" data-figure="${esc(g.id)}"><span class="cite-chip-type">RELIC</span><span>${esc(r)}</span></button>`)
                           .join("")}
                       </div>`
                     : ""
@@ -3475,17 +3309,21 @@
     container.querySelectorAll("[data-world-tab]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.worldFilter.tab = btn.dataset.worldTab;
+        writeParams({id:null});
         renderWorld(container, new URLSearchParams());
       });
     });
     container.querySelectorAll("[data-world-dlc]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.worldFilter.dlc = btn.dataset.worldDlc;
+        state.globalDlc = "All";
+        updateGlobalScopePill();
         renderWorld(container, new URLSearchParams());
       });
     });
     document.getElementById("world-search-input").addEventListener("input", (e) => {
       state.worldFilter.q = e.target.value;
+      writeParams({id:null});
       updateWorldPanel();
     });
 
@@ -3495,16 +3333,16 @@
     if (targetId) {
       setTimeout(() => {
         const el = document.getElementById(`world-${targetId}`);
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (el && !history.state?.bbTop && !document.body.classList.contains("bb-inspecting")) { el.tabIndex = -1; el.focus({ preventScroll:true }); el.scrollIntoView({ behavior: "instant", block: "start" }); }
       }, 40);
     }
   }
 
   // VIEW 10: #search (Global Sub-15ms Instant Search Console)
   function renderSearch(container, params) {
-    if (params.has("q")) {
-      state.searchFilter.q = params.get("q") || "";
-    }
+    const input = document.activeElement;
+    const focusAttr = ["data-srch-dlc","data-srch-type"].find(name=>input?.hasAttribute(name));
+
     const topInput = document.getElementById("global-search-input");
     if (topInput && topInput.value !== state.searchFilter.q) {
       topInput.value = state.searchFilter.q;
@@ -3516,7 +3354,7 @@
 
     // Collect subcategories within current matches
     const subSet = new Set();
-    for (const r of res.results) {
+    for (const r of (state.searchFilter.sub === "All" ? res : runGlobalSearch(state.searchFilter.q,{...state.searchFilter,sub:"All"})).results) {
       if (r.doc.category) subSet.add(r.doc.category);
     }
     const subOptions = Array.from(subSet).sort();
@@ -3527,14 +3365,14 @@
     container.innerHTML = `
       <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px">
         <div>
-          <div class="section-kicker">INSTANT ARCHIVE SEARCH ENGINE (${res.elapsedMs.toFixed(1)} MS ACROSS ${totalRecords.toLocaleString()} RECORDS)</div>
+          <div class="section-kicker">Search · ${totalRecords.toLocaleString()} records</div>
           <h1 class="page-title">${state.searchFilter.q ? `Results for “${esc(state.searchFilter.q)}”` : "Search The Paleblood Codex"}</h1>
         </div>
         <a href="${esc(state.lastNonSearchHash || "#overview")}" class="btn">Esc • Return to Reading</a>
       </div>
 
-      <div class="try-query-row">
-        <span class="chip-group-label">TRY QUERY:</span>
+      <div class="try-query-row" ${state.searchFilter.q ? "hidden" : ""}>
+        <span class="chip-group-label">Try a search</span>
         ${BENCHMARK_QUERIES.map((q) => `<button type="button" class="query-chip" data-try-query="${esc(q)}">${esc(q)}</button>`).join("")}
       </div>
 
@@ -3552,7 +3390,8 @@
           <button type="button" class="pill-btn ${effDlc === "Base Game" ? "active" : ""}" data-srch-dlc="Base Game">Base Game</button>
           <button type="button" class="pill-btn ${effDlc === "The Old Hunters" ? "active-dlc" : ""}" data-srch-dlc="The Old Hunters">The Old Hunters</button>
 
-          <select class="filter-select" id="srch-sub-select" aria-label="Filter Search Results by Subcategory">
+          ${statusMenu("srch-status",state.searchFilter.status)}
+          <select class="filter-select" id="srch-sub-select" aria-label="Filter by subcategory">
             <option value="All">All Categories &amp; Speakers (${subOptions.length})</option>
             ${subOptions.map((s) => `<option value="${esc(s)}" ${state.searchFilter.sub === s ? "selected" : ""}>${esc(s)}</option>`).join("")}
           </select>
@@ -3566,22 +3405,22 @@
       <div id="search-results-list">
         ${
           !state.searchFilter.q
-            ? `<div class="empty-state-card"><h3>Instant Offline Search Ready</h3><p>Search across ${totalRecords.toLocaleString()} indexed records spanning all 7 Chronological Eras, 10 Resolved Mysteries, ${(CHARS.characters || []).length} Character Dossiers, ${(ITEMS.items || []).length} Verbatim Items, and ${((DIALOGUE.meta && DIALOGUE.meta.total_lines) || 0).toLocaleString()} Dialogue &amp; World Lore Note lines.</p></div>`
+            ? `<div class="empty-state-card"><h3>Instant Offline Search Ready</h3><p>Search across ${totalRecords.toLocaleString()} indexed records spanning all 7 Chronological Eras, 10 Mysteries, ${(CHARS.characters || []).length} Character Dossiers, ${(ITEMS.items || []).length} Verbatim Items, and ${((DIALOGUE.meta && DIALOGUE.meta.total_lines) || 0).toLocaleString()} Dialogue &amp; World Lore Note lines.</p></div>`
             : shown.length === 0
             ? `<div class="empty-state-card"><h3>No Matches Found for “${esc(state.searchFilter.q)}”</h3><p>Try clearing content-type or expansion filters above.</p></div>`
             : shown
                 .map(({ doc }) => {
                   return `
-                    <article class="search-result-card" data-srch-href="${esc(doc.href)}" ${doc.isItem ? `data-srch-item="${esc(doc.id)}"` : ""}>
+                    <a class="search-result-card" href="${esc(doc.href)}">
                       <div class="badge-row">
                         <span class="badge">${esc(doc.docType)}</span>
-                        ${renderDlcBadge(doc.dlc)}
+                        ${renderDlcBadge(doc.dlc)}${statusBadge(doc)}
                         ${doc.fmgId !== null && doc.fmgId !== undefined ? `<span class="badge badge-fmg">FMG #${esc(doc.fmgId)}</span>` : ""}
                         <span style="font-size:12px; color:var(--brass)">${esc(doc.sub)}</span>
                       </div>
                       <h3 class="search-result-title">${buildHighlightedText(doc.title, res.tokens, 140)}</h3>
                       <div class="search-result-snippet">${buildHighlightedText(doc.body, res.tokens, 260)}</div>
-                    </article>`;
+                    </a>`;
                 })
                 .join("")
         }
@@ -3616,6 +3455,9 @@
     container.querySelectorAll("[data-srch-dlc]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.searchFilter.dlc = btn.dataset.srchDlc;
+        state.searchFilter.sub = "All";
+        state.globalDlc = "All";
+        updateGlobalScopePill();
         renderSearch(container, new URLSearchParams());
       });
     });
@@ -3625,15 +3467,15 @@
       renderSearch(container, new URLSearchParams());
     });
 
-    container.querySelectorAll("[data-srch-href]").forEach((card) => {
-      card.addEventListener("click", () => {
-        if (card.dataset.srchItem) {
-          openItemDrawer(card.dataset.srchItem);
-          return;
-        }
-        window.location.hash = card.dataset.srchHref;
-      });
-    });
+    document.getElementById("srch-status").onchange = event => {
+      state.searchFilter.status = event.target.value;
+      state.searchFilter.sub = "All";
+      renderSearch(container,new URLSearchParams());
+      document.getElementById("srch-status").focus({preventScroll:true});
+    };
+    syncFilters();
+    if (focusAttr) Array.from(container.querySelectorAll("[" + focusAttr + "]")).find(e=>e.getAttribute(focusAttr) === input.getAttribute(focusAttr))?.focus({preventScroll:true});
+    else if(input?.id === "srch-sub-select") document.getElementById(input.id).focus({preventScroll:true});
 
     const moreBtn = document.getElementById("srch-more-btn");
     if (moreBtn) {
@@ -3650,7 +3492,7 @@
   const ROUTE_TITLES = {
     overview: "Overview Dashboard",
     story: "The Complete Story",
-    mysteries: "Mysteries Resolved",
+    mysteries: "Mysteries",
     characters: "Character Encyclopedia",
     lineage: "Lineage Graph",
     endings: "All Possible Endings",
@@ -3665,24 +3507,159 @@
     if (el) el.textContent = text;
   }
 
+  // Filters are part of the address, including file:// visits. Keep a snapshot of
+  // defaults so returning to a direct link never reuses the previous results.
+  const filterKeys = {
+    characters: ["charFilter", {category:"cat", sort:"sort", q:"q", dlc:"dlc", limit:"limit"}],
+    dialogue: ["dialogueFilter", {speakerId:"speaker", line:"line", end:"end", scope:"scope", status:"status", speakerSearch:"name", quoteSearch:"q", sort:"sort"}],
+    items: ["itemFilter", {scope:"scope", category:"cat", subcategory:"sub", q:"q", limit:"limit"}],
+    world: ["worldFilter", {tab:"tab", q:"q", dlc:"dlc"}],
+    search: ["searchFilter", {q:"q", type:"type", dlc:"dlc", sub:"sub", status:"status", limit:"limit"}],
+  };
+  state.dialogueFilter.status = state.searchFilter.status = "all";
+  const defaults = JSON.parse(JSON.stringify(state));
+  const narrow = matchMedia("(max-width:880px)");
+  let restoringRecord = false;
+  let suppressOverlayReturn = false;
+
   function parseHash() {
-    const raw = (window.location.hash || "#overview").slice(1);
-    const [routePart, queryPart] = raw.split("?");
-    const route = ROUTE_TITLES[routePart] ? routePart : "overview";
-    const params = new URLSearchParams(queryPart || "");
-    return { route, params };
+    const raw = (location.hash || "#overview").slice(1);
+    const name = raw.split("?")[0];
+    const route = Object.hasOwn(ROUTE_TITLES,name) ? name : "overview";
+    return {route,params:new URLSearchParams(raw.slice(name.length + 1))};
+  }
+  function address(route,params) {
+    return "#" + route + (params.size ? "?" + params : "");
+  }
+  function replaceAddress(hash) {
+    if (hash !== location.hash) history.replaceState(history.state,"",hash);
+  }
+  function writeParams(values) {
+    const {route,params} = parseHash();
+    for (const [key,val] of Object.entries(values)) {
+      if (val === null || val === undefined || val === "") params.delete(key);
+      else params.set(key,val);
+    }
+    replaceAddress(address(route,params));
+    pageTitle(route,params);
+  }
+  function withoutRecord() {
+    const {route,params} = parseHash();
+    params.delete("inspect");
+    if (route === "items") {
+      params.delete("id");
+      params.delete("loading");
+    }
+    return address(route,params);
+  }
+  function rememberRecord(record) {
+    if (restoringRecord) return;
+    const {route,params} = parseHash();
+    if (route === "items") {
+      params.delete("id");
+      params.delete("loading");
+      for (const [key,value] of new URLSearchParams(record.split("?")[1])) params.set(key,value);
+    } else {
+      params.set("inspect",record.slice(1));
+    }
+    const next = address(route,params);
+    if (next === location.hash) return;
+    if (history.state?.bbOverlay || history.state?.bbDirect) replaceAddress(next);
+    else {
+      notePosition();
+      history.pushState({bbOverlay:true,bbTop:scrollY},"",next);
+    }
+  }
+  function restoreFilters(route,params) {
+    state.globalDlc = params.get("release") || "All";
+    state.lineageGroup = params.get("group") || "All";
+    if (filterKeys[route]) {
+      const [key,fields] = filterKeys[route];
+      state[key] = {...defaults[key]};
+      for (const [prop,name] of Object.entries(fields)) {
+        if (!params.has(name)) continue;
+        const value = params.get(name);
+        state[key][prop] = prop === "limit" ? Math.max(1,Math.min(10000, Number(value) || defaults[key].limit)) : value;
+      }
+    }
+    updateGlobalScopePill();
+  }
+  function syncFilters() {
+    const {route,params} = parseHash();
+    const values = {release:state.globalDlc === "All" ? null : state.globalDlc};
+    if (route === "lineage") values.group = state.lineageGroup === "All" ? null : state.lineageGroup;
+    if (filterKeys[route] && !(route === "characters" && params.has("id"))) {
+      const [key,fields] = filterKeys[route];
+      for (const [prop,name] of Object.entries(fields))
+        values[name] = state[key][prop] === defaults[key][prop] ? null : state[key][prop];
+    }
+    writeParams(values);
+  }
+  function pageTitle(route,params) {
+    const id = params.get("id");
+    const entity = {
+      characters:idx.charById.get(id)?.name, mysteries:idx.mysteryById.get(id)?.title,
+      endings:idx.endingById.get(id)?.name,
+      story:idx.chapterById.get(params.get("chapter"))?.title || idx.eraById.get(params.get("era"))?.title,
+      dialogue:idx.speakerById.get(params.get("speaker"))?.name,
+      items:idx.itemById.get(id)?.name,
+      world:(idx.godById.get(id) || idx.factionById.get(id) || idx.regionById.get(id))?.name
+    }[route];
+    const labels = [params.get("q"),entity || (route === "overview" ? "Bloodborne" : ROUTE_TITLES[route]),
+      params.get("tab"),params.get("type"),params.get("scope"),params.get("cat"),params.get("dlc"),params.get("release"),params.get("status"),"The Paleblood Codex"];
+    document.title = labels.filter(Boolean).join(" · ");
+  }
+  function notePosition() {
+    history.replaceState({...history.state,bbTop:scrollY},"",location.href);
+  }
+  function showMenu(open,restore = false) {
+    const menu = document.getElementById("sidebar");
+    const btn = document.getElementById("mobile-menu-btn");
+    menu.classList.toggle("mobile-open",open);
+    menu.inert = narrow.matches && !open;
+    btn.setAttribute("aria-expanded",String(open));
+    document.getElementById("bb-menu-shade").hidden = !open;
+    document.querySelector(".workspace").inert = open;
+    if (open) document.getElementById("bb-menu-close").focus();
+    if (restore) btn.focus({preventScroll:true});
+  }
+
+  function restoreOverlay(route,params) {
+    if (route !== "items" && !params.has("inspect")) return;
+    const record = params.get("inspect");
+    const p = record ? new URLSearchParams(record.split("?")[1]) : params;
+    if (!(p.has("id") || p.has("speaker") || p.has("loading"))) return;
+    restoringRecord = true;
+    if (!history.state?.bbOverlay) history.replaceState({...history.state,bbDirect:true},"",location.href);
+    if (p.has("speaker")) openSpeakerExcerptDrawer(idx.speakerById.get(p.get("speaker")), p.get("line"), p.get("end") || p.get("line"));
+    else if (p.has("loading")) openLoadingOriginDrawer(p.get("loading"));
+    else if (idx.loadingById.has(p.get("id"))) openLoadingOriginDrawer(p.get("id"));
+    else openItemDrawer(p.get("id"));
+    restoringRecord = false;
   }
 
   function navigate() {
-    const { route, params } = parseHash();
+    const {route,params} = parseHash();
+    if (suppressOverlayReturn && (location.hash || "#overview") === drawerOrigin) {
+      suppressOverlayReturn = false;
+      return;
+    }
+    suppressOverlayReturn = false;
+    if (document.getElementById("source-drawer").classList.contains("open")) {
+      closeDrawer(true);
+      if ((location.hash || "#overview") === drawerOrigin) return;
+    }
+    showMenu(false);
+    restoreFilters(route,params);
+    if (route !== "search") document.getElementById("global-search-input").value = "";
     if (route !== "search") {
       state.lastNonSearchHash = window.location.hash || "#overview";
     }
 
     document.querySelectorAll(".nav-item").forEach((a) => {
+      if (a.dataset.route === route) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
       a.classList.toggle("active", a.dataset.route === route);
     });
-    document.getElementById("sidebar").classList.remove("mobile-open");
 
     setBreadcrumb(ROUTE_TITLES[route] || "Overview Dashboard");
     const container = document.getElementById("app-view");
@@ -3721,6 +3698,18 @@
       default:
         renderOverview(container);
     }
+    if (state.globalDlc !== "All") {
+      container.querySelectorAll(".toc-link, a[href^='#mysteries?id='], a[href^='#endings?id=']").forEach(link => {
+        link.hash += "&release=" + encodeURIComponent(state.globalDlc);
+      });
+    }
+    pageTitle(route,params);
+    const savedTop = history.state?.bbTop;
+    if (typeof savedTop === "number") requestAnimationFrame(() => scrollTo(0,savedTop));
+    else if (route !== "search" || document.activeElement !== document.getElementById("global-search-input")) {
+      scrollTo(0,0);
+    }
+    restoreOverlay(route,params);
   }
 
   function populateSidebarCounts() {
@@ -3738,11 +3727,11 @@
       ((WORLD.factions_and_orders || []).length) +
       ((WORLD.regions || []).length);
     const dlgLines = (DIALOGUE.meta && DIALOGUE.meta.total_lines) || 0;
-    const itemTotal = ((ITEMS.items || []).length) + ((ITEMS.loading_screens || []).length);
+    const itemTotal = ITEMS.items.length;
 
     setBadge("badge-eras", `${erasCount} Eras`);
     setBadge("badge-mysteries", String(mystCount));
-    setBadge("badge-endings", String(endCount));
+    setBadge("badge-endings", endCount === 4 ? "3 + 1" : String(endCount));
     setBadge("badge-characters", charCount.toLocaleString());
     setBadge("badge-lineage", linCount.toLocaleString());
     setBadge("badge-world", worldCount.toLocaleString());
@@ -3768,7 +3757,43 @@
   }
 
   function initShellEvents() {
-    window.addEventListener("hashchange", navigate);
+    window.addEventListener("hashchange",navigate);
+    history.scrollRestoration = "manual";
+    new MutationObserver(setDrawerFocus).observe(document.getElementById("source-drawer"), {
+      attributes:true, attributeFilter:["class"]
+    });
+    document.addEventListener("click",event => {
+      if (event.target.closest('a[href^="#"],[data-era-select],[data-scroll-ending]')) notePosition();
+    },true);
+    document.addEventListener("click",event => {
+      if (event.target.closest("[data-char-dlc],[data-world-dlc],[data-world-tab],[data-item-scope],[data-lineage-grp],#item-load-more-btn,#char-show-all-btn")) {
+        syncFilters();
+      }
+    });
+    const main = document.getElementById("app-view");
+    main.addEventListener("input",event => {
+      if (event.target.matches("#char-search-input,#item-search-input,#world-search-input")) syncFilters();
+    });
+    main.addEventListener("change",event => {
+      if (event.target.matches("#char-cat-select,#char-sort-select,#item-cat-select,#item-subcat-select")) syncFilters();
+    });
+    document.getElementById("bb-menu-close").onclick = () => showMenu(false,true);
+    document.getElementById("bb-menu-shade").onclick = () => showMenu(false,true);
+    document.getElementById("sidebar").addEventListener("click",event => {
+      if (narrow.matches && event.target.closest("a,#brand-home-link")) showMenu(false,true);
+    });
+    const scopeControl = document.getElementById("global-scope-toggle");
+    function placeScope() {
+      const host = narrow.matches ? document.getElementById("bb-menu-scope") : document.querySelector(".topbar-right");
+      host.append(scopeControl);
+      showMenu(false);
+    }
+    document.getElementById("bb-skip").onclick = e => {
+      e.preventDefault();
+      document.getElementById("app-view").focus();
+    };
+    narrow.addEventListener("change",placeScope);
+    placeScope();
 
     document.getElementById("brand-home-link").addEventListener("click", () => {
       window.location.hash = "#overview";
@@ -3781,47 +3806,77 @@
     });
 
     document.getElementById("mobile-menu-btn").addEventListener("click", () => {
-      document.getElementById("sidebar").classList.toggle("mobile-open");
+      showMenu(true);
     });
 
-    document.getElementById("drawer-close-btn").addEventListener("click", closeDrawer);
-    document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
+    document.getElementById("drawer-close-btn").addEventListener("click", () => closeDrawer());
+    document.getElementById("drawer-backdrop").addEventListener("click", () => closeDrawer());
 
     // Global expansion scope cycler
     document.getElementById("global-scope-toggle").addEventListener("click", () => {
       const order = ["All", "Base Game", "The Old Hunters"];
       const next = order[(order.indexOf(state.globalDlc) + 1) % order.length];
       state.globalDlc = next;
-      updateGlobalScopePill();
+      const {route} = parseHash();
+      const reset = {release:next === "All" ? null : next,scope:null,dlc:null};
+      if (route === "story") {
+        reset.chapter = null;
+        reset.era = STORY.eras.find(e => e.id === state.storyEraId && dlcMatches(e.dlc,next))?.id;
+      }
+      if (route === "dialogue") Object.assign(reset,{line:null,end:null,speaker:null});
+      if (["mysteries","endings","world","characters"].includes(route)) reset.id = null;
+      writeParams(reset);
       navigate();
     });
 
     // Global topbar search input
     const searchInput = document.getElementById("global-search-input");
     searchInput.addEventListener("input", () => {
-      state.searchFilter.q = searchInput.value;
-      state.searchFilter.limit = 60;
-      const { route } = parseHash();
-      if (route !== "search") {
-        window.location.hash = `#search?q=${encodeURIComponent(searchInput.value)}`;
+      const q = searchInput.value;
+      if (parseHash().route !== "search") {
+        notePosition();
+        const params = new URLSearchParams({q});
+        if (state.globalDlc !== "All") params.set("release",state.globalDlc);
+        history.pushState(null,"",address("search",params));
+        navigate();
+        window.scrollTo(0,0);
       } else {
+        state.searchFilter.q = q;
+        state.searchFilter.limit = 60;
+        state.searchFilter.sub = "All";
         renderSearch(document.getElementById("app-view"), new URLSearchParams());
       }
     });
-    searchInput.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        state.searchFilter.q = searchInput.value;
-        window.location.hash = `#search?q=${encodeURIComponent(searchInput.value)}`;
-      } else if (e.key === "Escape") {
-        searchInput.blur();
-        if (parseHash().route === "search") {
-          window.location.hash = state.lastNonSearchHash || "#overview";
-        }
+    searchInput.addEventListener("keydown",event => {
+      if (event.key === "Enter" && !event.isComposing) {
+        event.preventDefault();
+        if (parseHash().route !== "search") searchInput.dispatchEvent(new Event("input"));
+        document.querySelector(".search-result-card")?.focus();
       }
     });
 
     // Global Ctrl+K / '/' / Escape shortcuts
     window.addEventListener("keydown", (e) => {
+      const drawer = document.getElementById("source-drawer");
+      const side = document.getElementById("sidebar");
+      if (document.querySelector("dialog[open]")) return;
+      const modal = document.body.classList.contains("bb-inspecting") ? drawer : side.classList.contains("mobile-open") ? side : null;
+      if (modal) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          if (modal === drawer) closeDrawer();
+          else showMenu(false,true);
+        }
+        if (e.key === "Tab") {
+          const controls = Array.from(modal.querySelectorAll('button:not(:disabled), a[href], [tabindex="0"], input, select')).filter(el=>el.getClientRects().length);
+          const first = controls[0], last = controls.at(-1);
+          if (document.activeElement === (e.shiftKey ? first : last)) {
+            e.preventDefault();
+            (e.shiftKey ? last : first)?.focus();
+          }
+        }
+        return;
+      }
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         searchInput.focus();
@@ -3839,11 +3894,7 @@
         return;
       }
       if (e.key === "Escape") {
-        const drawer = document.getElementById("source-drawer");
-        if (drawer && drawer.classList.contains("open")) {
-          closeDrawer();
-          return;
-        }
+        e.preventDefault();
         if (parseHash().route === "search") {
           window.location.hash = state.lastNonSearchHash || "#overview";
         }

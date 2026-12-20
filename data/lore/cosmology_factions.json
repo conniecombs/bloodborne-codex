@@ -19,22 +19,28 @@
         "Blood of Arianna",
         "Oedon Tomb Key"
       ],
-      "deep_lore": "Among all the Great Ones (*Jōisha* `上位者`) venerated or feared in Yharnam, **Formless Oedon** (`姿なきオドン` *Sugata-naki Odon*) represents the purest ontological transcendence of physical matter. Whereas lesser or left-behind deities such as Ebrietas, Amygdala, and Mother Kos retain tangible anatomical bodies anchored inside subterranean vaults or Nightmare coasts, Oedon has ascended entirely out of corporeal geometry. As Runesmith Caryll's transcription confirms, Oedon lacks physical form altogether and **exists solely in voice**—an omnipresent acoustic resonance vibrating across planes whenever thick, warm blood oozes and writhes.\n\nParadoxically, it is precisely Oedon's lack of flesh that binds him most intimately to Yharnam's bloodstream. Both *Formless Oedon* and *Oedon Writhe* reveal that oozing blood—especially blood suffused with viscous, mercury-like **Quicksilver** (`水銀`)—serves as an eldritch medium of the highest grade and the literal essence of Oedon himself. Every time a Healing Church minister performs blood transfusion, every time a hunter fires blood-fused *Quicksilver Bullets* or tears visceral warmth from a beast, they act as what Caryll pointedly calls Oedon's *\"inadvertent worshippers.\"* Cathedral Ward's central sanctuary, **Oedon Chapel**, bears his name even after the Church hierarchy shifted toward visible blood saints and Choir astralism.\n\nDespite transcending physicality, Oedon remains bound by the universal tragedy of his kind: *\"Every Great One loses its child, and then yearns for a surrogate, and Oedon, the formless Great One, is no different.\"* Across millennia, Oedon has impregnated royal and tainted bloodlines whenever the Red Moon blurs the boundary between planes—first siring the formless infant **Mergo** within **Queen Yharnam** of Pthumeru Ihyll, and on the Night of the Hunt blessing **Arianna's** forbidden Cainhurst blood inside Oedon's own chapel.",
+      "deep_lore": "Among all the Great Ones (*Jōisha* `上位者`) venerated or feared in Yharnam, **Formless Oedon** (`姿なきオドン` *Sugata-naki Odon*) represents the purest ontological transcendence of physical matter. Whereas lesser or left-behind deities such as Ebrietas, Amygdala, and Mother Kos retain tangible anatomical bodies anchored inside subterranean vaults or Nightmare coasts, Oedon has ascended entirely out of corporeal geometry. As Runesmith Caryll's transcription confirms, Oedon lacks physical form altogether and **exists solely in voice**—an omnipresent acoustic resonance vibrating across planes whenever thick, warm blood oozes and writhes.\n\nParadoxically, it is precisely Oedon's lack of flesh that binds him most intimately to Yharnam's bloodstream. Both *Formless Oedon* and *Oedon Writhe* reveal that oozing blood—especially blood suffused with viscous, mercury-like **Quicksilver** (`水銀`)—serves as an eldritch medium of the highest grade and the literal essence of Oedon himself. Every time a Healing Church minister performs blood transfusion, every time a hunter fires blood-fused *Quicksilver Bullets* or tears visceral warmth from a beast, they act as what Caryll pointedly calls Oedon's *\"inadvertent worshippers.\"* Cathedral Ward's central sanctuary, **Oedon Chapel**, bears his name even after the Church hierarchy shifted toward visible blood saints and Choir astralism.\n\nDespite transcending physicality, Oedon remains bound by the universal tragedy of his kind: *\"Every Great One loses its child, and then yearns for a surrogate, and Oedon, the formless Great One, is no different.\"* Across millennia, Oedon has impregnated royal and tainted bloodlines whenever the Red Moon blurs the boundary between planes—perhaps fathering the formless infant **Mergo** within **Queen Yharnam** of Pthumeru Ihyll, and on the Night of the Hunt blessing **Arianna's** forbidden Cainhurst blood inside Oedon's own chapel.",
       "citations": [
         {
           "type": "item",
           "source": "Formless Oedon",
-          "quote": "The Great One Oedon, lacking form, exists only in voice, and is symbolized by this rune."
+          "quote": "The Great One Oedon, lacking form, exists only in voice, and is symbolized by this rune.",
+          "item_id": "rune_11000026",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Oedon Writhe",
-          "quote": "Human or no, the oozing blood is a medium of the highest grade, and the essence of the formless Great One, Oedon."
+          "quote": "Human or no, the oozing blood is a medium of the highest grade, and the essence of the formless Great One, Oedon.",
+          "item_id": "rune_11000006",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "Every Great One loses its child, and then yearns for a surrogate, and Oedon, the formless Great One, is no different. To think, it was corrupted blood that began this eldritch liaison."
+          "quote": "Every Great One loses its child, and then yearns for a surrogate, and Oedon, the formless Great One, is no different. To think, it was corrupted blood that began this eldritch liaison.",
+          "item_id": "goods_4321",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -60,22 +66,36 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Lecture Building 2F)",
-          "quote": "The nameless moon presence\nbeckoned by Laurence and his associates.\nPaleblood."
+          "quote": "The nameless moon presence\nbeckoned by Laurence and his associates.\nPaleblood.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012009
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "O Flora, of the moon, of the dream."
+          "quote": "O Flora, of the moon, of the dream.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            401800
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "The Third Umbilical Cord precipitated the encounter with the pale moon, which beckoned the hunters and conceived the Hunter's Dream."
+          "quote": "The Third Umbilical Cord precipitated the encounter with the pale moon, which beckoned the hunters and conceived the Hunter's Dream.",
+          "item_id": "goods_4320",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Moon",
-          "quote": "The Great Ones that inhabit the nightmare are \nsympathetic in spirit, and often answer when called upon."
+          "quote": "The Great Ones that inhabit the nightmare are \nsympathetic in spirit, and often answer when called upon.",
+          "item_id": "rune_11000000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -102,17 +122,32 @@
         {
           "type": "dialogue",
           "source": "Micolash, Host of the Nightmare",
-          "quote": "Ahh, Kos, or some say Kosm... Do you hear our prayers? As you once did for the vacuous Rom, Grant us eyes, grant us eyes."
+          "quote": "Ahh, Kos, or some say Kosm... Do you hear our prayers? As you once did for the vacuous Rom, Grant us eyes, grant us eyes.",
+          "speaker_id": "micolash",
+          "line_ids": [
+            1100201,
+            1100202,
+            1100203,
+            1100204
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Kos Parasite",
-          "quote": "When the carcass of Kos washed up on the coast, its insides were teeming with tiny parasites, unlike any found in humans."
+          "quote": "When the carcass of Kos washed up on the coast, its insides were teeming with tiny parasites, unlike any found in humans.",
+          "item_id": "weapon_38000000",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Fishing Hamlet Priest",
-          "quote": "Atonement for the wretches...\nBy the wrath of Mother Kos..."
+          "quote": "Atonement for the wretches...\nBy the wrath of Mother Kos...",
+          "speaker_id": "fishing_hamlet_priest",
+          "line_ids": [
+            10700002
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -135,17 +170,33 @@
         {
           "type": "dialogue",
           "source": "Fishing Hamlet Priest",
-          "quote": "Mercy for the poor, wizened child..."
+          "quote": "Mercy for the poor, wizened child...",
+          "speaker_id": "fishing_hamlet_priest",
+          "line_ids": [
+            10700004
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
-          "source": "Fishing Hamlet Priest",
-          "quote": "...Ahh, sweet child of Kos, returned to the ocean..."
+          "source": "Closing Nightmare Benediction",
+          "quote": "...Ahh, sweet child of Kos, returned to the ocean...",
+          "speaker_id": "orphan_of_kos_closing_prayer",
+          "line_ids": [
+            10700600
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "On any other night, he'd be restless.\nBut on this night, he sounds so very calm.\n...Perhaps something has eased his suffering."
+          "quote": "On any other night, he'd be restless.\nBut on this night, he sounds so very calm.\n...Perhaps something has eased his suffering.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            402301,
+            402302
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -171,17 +222,23 @@
         {
           "type": "item",
           "source": "Augur of Ebrietas",
-          "quote": "The initial encounter marked the start of an inquiry into the cosmos from within the old labyrinth, and led to the establishment of the Choir."
+          "quote": "The initial encounter marked the start of an inquiry into the cosmos from within the old labyrinth, and led to the establishment of the Choir.",
+          "item_id": "goods_2000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Great Isz Chalice",
-          "quote": "It was also the first Great Chalice brought back to the\nsurface since the time of Byrgenwerth, and allowed\nthe Choir to have audience with Ebrietas."
+          "quote": "It was also the first Great Chalice brought back to the\nsurface since the time of Byrgenwerth, and allowed\nthe Choir to have audience with Ebrietas.",
+          "item_id": "goods_6539",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Choir Garb",
-          "quote": "Together with the left behind Great One,\nthey look to the skies, in search of astral signs,\nthat may lead them to the rediscovery of true greatness."
+          "quote": "Together with the left behind Great One,\nthey look to the skies, in search of astral signs,\nthat may lead them to the rediscovery of true greatness.",
+          "item_id": "protector_121000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -202,22 +259,34 @@
         "Yharnam Stone",
         "Red Jelly"
       ],
-      "deep_lore": "Never once seen with mortal eyes yet heard echoing across every skyline once Insight exceeds 60 or the Crimson Blood Moon descends, **Mergo** (`メルゴー`) is the ancient, formless infant child of **Yharnam, Pthumerian Queen** and **Formless Oedon**. Like his father Oedon, Mergo possesses no visible body inside his floating iron baby-carriage at the summit of Mergo's Loft—existing solely as a piercing newborn cry and a disembodied consciousness lingering in the Nightmare millennia after his catastrophic stillbirth in Pthumeru Ihyll.\n\nDeep within the royal capital of Pthumeru Ihyll, Queen Yharnam appears shackled at the wrists, her white bridal dress drenched in a ruptured abdominal stain while Mergo's cries trigger bloody telekinetic bursts—testifying alongside the calcified **Yharnam Stone** that Mergo died inside or was violently ripped from her womb in an ancient defilement that cursed Pthumeru. Ages later, **Micolash** and the **School of Mensis** recovered Mergo's **One Third of Umbilical Cord** (`FMG #4323`) and exploited the law that *\"Nightmarish rituals crave a newborn\"* (`EventText #10012013`), using Mergo's cry as bait in the Nightmare of Mensis to beckon Kos and the cosmos. Instead, their forcible audience annihilated their waking minds, drew down the Red Moon that accelerated Yharnam's beastly collapse, and provoked the Moon Presence to dispatch the Good Hunter to silence Mergo's harrowing cry.",
+      "deep_lore": "Never once seen with mortal eyes yet heard echoing across every skyline once Insight exceeds 60 or the Crimson Blood Moon descends, **Mergo** (`メルゴー`) is the ancient, formless infant child of **Yharnam, Pthumerian Queen** and, in one interpretation, **Formless Oedon**. Like Oedon, Mergo possesses no visible body inside his floating iron baby-carriage at the summit of Mergo's Loft—existing solely as a piercing newborn cry and a disembodied consciousness lingering in the Nightmare millennia after his catastrophic stillbirth in Pthumeru Ihyll.\n\nDeep within the royal capital of Pthumeru Ihyll, Queen Yharnam appears shackled at the wrists, her white bridal dress drenched in a ruptured abdominal stain while Mergo's cries trigger bloody telekinetic bursts—testifying alongside the calcified **Yharnam Stone** that Mergo died inside or was violently ripped from her womb in an ancient defilement that cursed Pthumeru. Ages later, **Micolash** and the **School of Mensis** recovered Mergo's **One Third of Umbilical Cord** (`FMG #4323`) and exploited the law that *\"Nightmarish rituals crave a newborn\"* (`EventText #10012013`), using Mergo's cry as bait in the Nightmare of Mensis to beckon Kos and the cosmos. Instead, their forcible audience annihilated their waking minds, drew down the Red Moon that accelerated Yharnam's beastly collapse, and provoked the Moon Presence to dispatch the Good Hunter to silence Mergo's harrowing cry.",
       "citations": [
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "This Cord granted Mensis audience with Mergo, but resulted in the stillbirth of their brains."
+          "quote": "This Cord granted Mensis audience with Mergo, but resulted in the stillbirth of their brains.",
+          "item_id": "goods_4323",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Yahar'gul, Unseen Village)",
-          "quote": "Nightmarish rituals crave a newborn.\nFind one, and silence its harrowing cry."
+          "quote": "Nightmarish rituals crave a newborn.\nFind one, and silence its harrowing cry.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012013
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Lecture Building 1F)",
-          "quote": "Ritual secret broken.\nSeek the nightmare newborn."
+          "quote": "Ritual secret broken.\nSeek the nightmare newborn.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012014
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -238,12 +307,19 @@
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "Every Great One loses its child, and then yearns for a surrogate. This Cord granted Mensis audience with Mergo, but resulted in the stillbirth of their brains."
+          "quote": "Every Great One loses its child, and then yearns for a surrogate. This Cord granted Mensis audience with Mergo, but resulted in the stillbirth of their brains.",
+          "item_id": "goods_4323",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Yahar'gul, Unseen Village)",
-          "quote": "Nightmarish rituals crave a newborn.\nFind one, and silence its harrowing cry."
+          "quote": "Nightmarish rituals crave a newborn.\nFind one, and silence its harrowing cry.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012013
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -267,12 +343,19 @@
         {
           "type": "item",
           "source": "Tonsil Stone",
-          "quote": "Step lightly round to the right of the great cathedral, and seek an ancient, shrouded church... The gift of the godhead will grant you strength..."
+          "quote": "Step lightly round to the right of the great cathedral, and seek an ancient, shrouded church... The gift of the godhead will grant you strength...",
+          "item_id": "goods_4310",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Event Prompt (Oedon Chapel)",
-          "quote": "The Eye of a Blood-drunk Hunter beckons hunters to the Hunter's Nightmare. A deformed creature will whisk you away outside Oedon Chapel."
+          "quote": "The Eye of a Blood-drunk Hunter beckons hunters to the Hunter's Nightmare. A deformed creature will whisk you away outside Oedon Chapel.",
+          "speaker_id": "world_lore_notes_dlc",
+          "line_ids": [
+            10011410
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -295,17 +378,29 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Byrgenwerth)",
-          "quote": "The spider hides all manner of rituals, certain to reveal\nnothing, for true enlightenment need not be shared."
+          "quote": "The spider hides all manner of rituals, certain to reveal\nnothing, for true enlightenment need not be shared.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012012
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Yahar'gul, Unseen Village)",
-          "quote": "The Byrgenwerth spider hides all manner of rituals,\nand keeps our lost master from us.\nA terrible shame. It makes my head shudder uncontrollably."
+          "quote": "The Byrgenwerth spider hides all manner of rituals,\nand keeps our lost master from us.\nA terrible shame. It makes my head shudder uncontrollably.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012004
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Lunarium Key",
-          "quote": "In his final years, Master Willem was fond of the lookout, and the rocking chair that he kept there for meditation.\n\nIn the end, it is said, he left his secret with the lake."
+          "quote": "In his final years, Master Willem was fond of the lookout, and the rocking chair that he kept there for meditation.\n\nIn the end, it is said, he left his secret with the lake.",
+          "item_id": "goods_4013",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -328,12 +423,16 @@
         {
           "type": "item",
           "source": "Living String",
-          "quote": "The immense brain that Mensis retrieved from the nightmare was indeed lined with eyes on the inside, but they were of an evil sort, and the brain itself was terribly rotten."
+          "quote": "The immense brain that Mensis retrieved from the nightmare was indeed lined with eyes on the inside, but they were of an evil sort, and the brain itself was terribly rotten.",
+          "item_id": "goods_7200",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Living String",
-          "quote": "But even still, it was a legitimate Great One, and left a relic. A living relic, at that, which is a precious thing indeed."
+          "quote": "But even still, it was a legitimate Great One, and left a relic. A living relic, at that, which is a precious thing indeed.",
+          "item_id": "goods_7200",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -356,12 +455,16 @@
         {
           "type": "item",
           "source": "Orphanage Key",
-          "quote": "The Orphanage, shadowed by the Grand Cathedral,\nwas a place of scholarship and experimentation,\nwhere young orphans became potent unseen thinkers\nfor the Healing Church."
+          "quote": "The Orphanage, shadowed by the Grand Cathedral,\nwas a place of scholarship and experimentation,\nwhere young orphans became potent unseen thinkers\nfor the Healing Church.",
+          "item_id": "goods_4006",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Kin Coldblood (10)",
-          "quote": "Coldblood of inhuman kin of the cosmos,\nbrethren of the Great Ones."
+          "quote": "Coldblood of inhuman kin of the cosmos,\nbrethren of the Great Ones.",
+          "item_id": "goods_1519",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -385,12 +488,16 @@
         {
           "type": "item",
           "source": "Brain Fluid",
-          "quote": "In the early days of the Healing Church, the Great Ones were linked to the ocean, and so the cerebral patients would imbibe water, and listen for the howl of the sea.\nBrain fluid writhed inside the head, the initial makings of internal eyes."
+          "quote": "In the early days of the Healing Church, the Great Ones were linked to the ocean, and so the cerebral patients would imbibe water, and listen for the howl of the sea.\nBrain fluid writhed inside the head, the initial makings of internal eyes.",
+          "item_id": "goods_4341",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Blacksky Eye",
-          "quote": "Deep within the eye lies a vast stretch of dark sky that rumbles with an endless meteor storm."
+          "quote": "Deep within the eye lies a vast stretch of dark sky that rumbles with an endless meteor storm.",
+          "item_id": "goods_2120",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -412,12 +519,16 @@
         {
           "type": "item",
           "source": "Doll Clothes",
-          "quote": "A deep love for the doll can be surmised by the fine\ncraftsmanship of this article, and the care with\nwhich it was kept."
+          "quote": "A deep love for the doll can be surmised by the fine\ncraftsmanship of this article, and the care with\nwhich it was kept.",
+          "item_id": "protector_221000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Sedative",
-          "quote": "Those who delve into the arcane fall all-too-easily\nto madness, and thick human blood serves to calm\nthe frayed nerves of these inquisitive minds."
+          "quote": "Those who delve into the arcane fall all-too-easily\nto madness, and thick human blood serves to calm\nthe frayed nerves of these inquisitive minds.",
+          "item_id": "goods_1101",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -447,22 +558,33 @@
         {
           "type": "item",
           "source": "Clawmark",
-          "quote": "Although the difference is subtle, Runesmith Caryll describes the \"Beast\" as a horrific and unwelcome instinct deep within the hearts of men, while \"Clawmark\" is an alluring invitation to accept this very nature."
+          "quote": "Although the difference is subtle, Runesmith Caryll describes the \"Beast\" as a horrific and unwelcome instinct deep within the hearts of men, while \"Clawmark\" is an alluring invitation to accept this very nature.",
+          "item_id": "rune_11000004",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Sword Hunter Badge",
-          "quote": "Ludwig was the first of many Healing Church hunters\nto come, many of whom were clerics. As it was,\nclerics transformed into the most hideous beasts."
+          "quote": "Ludwig was the first of many Healing Church hunters\nto come, many of whom were clerics. As it was,\nclerics transformed into the most hideous beasts.",
+          "item_id": "goods_4114",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Old Hunter Arm Bands",
-          "quote": "Of course, the idea that the scourge was infectious was pure hearsay."
+          "quote": "Of course, the idea that the scourge was infectious was pure hearsay.",
+          "item_id": "protector_402000",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Byrgenwerth)",
-          "quote": "When the red moon hangs low, the line between\nman and beast is blurred."
+          "quote": "When the red moon hangs low, the line between\nman and beast is blurred.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012011
+          ],
+          "game": "Bloodborne"
         }
       ]
     }
@@ -486,12 +608,16 @@
         {
           "type": "item",
           "source": "Central Pthumeru Chalice",
-          "quote": "The old labyrinth was carved out by the Pthumerians,\nsuperhuman beings that are said to have unlocked\nthe wisdom of the eldritch Truth."
+          "quote": "The old labyrinth was carved out by the Pthumerians,\nsuperhuman beings that are said to have unlocked\nthe wisdom of the eldritch Truth.",
+          "item_id": "goods_6209",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Great Pthumeru Ihyll Chalice",
-          "quote": "This reveals that while early Pthumerians were mere\nhumble guardians of the slumbering Great Ones, their\ndescendants felt entitled to name themselves a leader."
+          "quote": "This reveals that while early Pthumerians were mere\nhumble guardians of the slumbering Great Ones, their\ndescendants felt entitled to name themselves a leader.",
+          "item_id": "goods_6509",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -512,12 +638,16 @@
         {
           "type": "item",
           "source": "Ailing Loran Chalice",
-          "quote": "The tragedy that struck this ailing land of Loran\nis said to have its roots in the scourge of the beast.\n\nSome have made the dreaded extrapolation that\nYharnam may be next."
+          "quote": "The tragedy that struck this ailing land of Loran\nis said to have its roots in the scourge of the beast.\n\nSome have made the dreaded extrapolation that\nYharnam may be next.",
+          "item_id": "goods_6429",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Lower Loran Chalice",
-          "quote": "There are trace remains of medical procedures in\nparts of ailing Loran. Whether these were attempts to\ncontrol the scourge of the beast, or the cause of the\noutbreak, is unknown."
+          "quote": "There are trace remains of medical procedures in\nparts of ailing Loran. Whether these were attempts to\ncontrol the scourge of the beast, or the cause of the\noutbreak, is unknown.",
+          "item_id": "goods_6529",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -538,12 +668,16 @@
         {
           "type": "item",
           "source": "Isz Root Chalice",
-          "quote": "According to the Choir, the land of Isz lies in contact\nwith the cosmos, which allowed the Great Ones to\nfunction on transcendental planes of thought."
+          "quote": "According to the Choir, the land of Isz lies in contact\nwith the cosmos, which allowed the Great Ones to\nfunction on transcendental planes of thought.",
+          "item_id": "goods_6530",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Great Isz Chalice",
-          "quote": "The Great Isz Chalice became the cornerstone of the\nChoir, the elite delegation of the Healing Church."
+          "quote": "The Great Isz Chalice became the cornerstone of the\nChoir, the elite delegation of the Healing Church.",
+          "item_id": "goods_6539",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -566,17 +700,26 @@
         {
           "type": "item",
           "source": "Great One's Wisdom",
-          "quote": "At Byrgenwerth, Master Willem had an epiphany:\n\"We are thinking on the basest of planes.\nWhat we need, are more eyes.\""
+          "quote": "At Byrgenwerth, Master Willem had an epiphany:\n\"We are thinking on the basest of planes.\nWhat we need, are more eyes.\"",
+          "item_id": "goods_1501",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Alfred, Hunter of Vilebloods",
-          "quote": "Well, once a group of young Byrgenwerth scholars discovered a holy medium deep within the tomb."
+          "quote": "Well, once a group of young Byrgenwerth scholars discovered a holy medium deep within the tomb.",
+          "speaker_id": "alfred",
+          "line_ids": [
+            2400702
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Accursed Brew",
-          "quote": "Skull of a local from the violated fishing village. The inside of the skull was forcibly searched for eyes, as evidenced by innumerable scratches and indentations."
+          "quote": "Skull of a local from the violated fishing village. The inside of the skull was forcibly searched for eyes, as evidenced by innumerable scratches and indentations.",
+          "item_id": "goods_2130",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -597,17 +740,23 @@
         {
           "type": "item",
           "source": "Communion",
-          "quote": "This rune represents the Healing Church and its \nministers. Blood ministration is, of course, the pursuit \nof communion."
+          "quote": "This rune represents the Healing Church and its \nministers. Blood ministration is, of course, the pursuit \nof communion.",
+          "item_id": "rune_11000025",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "White Church Garb",
-          "quote": "They believe that medicine is not a means of treatment\nbut rather a method for research, and that some knowledge\ncan only be obtained by exposing oneself to sickness."
+          "quote": "They believe that medicine is not a means of treatment\nbut rather a method for research, and that some knowledge\ncan only be obtained by exposing oneself to sickness.",
+          "item_id": "protector_291000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Black Church Garb",
-          "quote": "Most Healing Church hunters are elementary doctors\nwho understand the importance of early prevention of\nthe scourge, achieved by disposing of victims, and even \npotential victims, before signs of sickness manifest\nthemselves."
+          "quote": "Most Healing Church hunters are elementary doctors\nwho understand the importance of early prevention of\nthe scourge, achieved by disposing of victims, and even \npotential victims, before signs of sickness manifest\nthemselves.",
+          "item_id": "protector_111000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -629,17 +778,23 @@
         {
           "type": "item",
           "source": "Burial Blade",
-          "quote": "A masterpiece that defined the entire array of weapons crafted at the workshop. Its blade is forged with siderite, said to have fallen from the heavens."
+          "quote": "A masterpiece that defined the entire array of weapons crafted at the workshop. Its blade is forged with siderite, said to have fallen from the heavens.",
+          "item_id": "weapon_5100000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Old Hunter Bone",
-          "quote": "It is said that he was an apprentice to old Gehrman,\nand a practitioner of the art of Quickening,\na technique particular to the first hunters."
+          "quote": "It is said that he was an apprentice to old Gehrman,\nand a practitioner of the art of Quickening,\na technique particular to the first hunters.",
+          "item_id": "goods_2060",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Saw Hunter Badge",
-          "quote": "The Workshop is gone, and no group recognizes\nthis meaningless badge, except the messengers\nin the bath, who understand its profundity."
+          "quote": "The Workshop is gone, and no group recognizes\nthis meaningless badge, except the messengers\nin the bath, who understand its profundity.",
+          "item_id": "goods_4110",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -660,17 +815,23 @@
         {
           "type": "item",
           "source": "Ludwig's Holy Blade",
-          "quote": "The Healing Church workshop began with Ludwig, and \ndeparted from old Gehrman's techniques to provide \nhunters with the means to hunt more terrifying beasts, \nand perhaps things still worse."
+          "quote": "The Healing Church workshop began with Ludwig, and \ndeparted from old Gehrman's techniques to provide \nhunters with the means to hunt more terrifying beasts, \nand perhaps things still worse.",
+          "item_id": "weapon_8100000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Radiant Sword Hunter Badge",
-          "quote": "These hunters, also known as Holy Blades, are what remains of an ancient line of heroes that date back to a very early age of honor and chivalry."
+          "quote": "These hunters, also known as Holy Blades, are what remains of an ancient line of heroes that date back to a very early age of honor and chivalry.",
+          "item_id": "goods_4115",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Yharnam Hunter Garb",
-          "quote": "Ludwig, the first hunter of the Healing Church,\nonce recruited Yharnamites to serve as hunters."
+          "quote": "Ludwig, the first hunter of the Healing Church,\nonce recruited Yharnamites to serve as hunters.",
+          "item_id": "protector_61000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -692,17 +853,26 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Upper Cathedral Ward)",
-          "quote": "The sky and the cosmos are one.\n- \"The Choir\""
+          "quote": "The sky and the cosmos are one.\n- \"The Choir\"",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012006
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Blindfold Cap",
-          "quote": "Members of the Choir are both the highest-ranking\nclerics of the Healing Church, and scholars who\ncontinue the work that began at Byrgenwerth."
+          "quote": "Members of the Choir are both the highest-ranking\nclerics of the Healing Church, and scholars who\ncontinue the work that began at Byrgenwerth.",
+          "item_id": "protector_120000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Cosmic Eye Watcher Badge",
-          "quote": "Here we stand, feet planted in\nthe earth, but might the cosmos be very near us, only\njust above our heads?"
+          "quote": "Here we stand, feet planted in\nthe earth, but might the cosmos be very near us, only\njust above our heads?",
+          "item_id": "goods_4119",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -723,17 +893,23 @@
         {
           "type": "item",
           "source": "Upper Cathedral Key",
-          "quote": "The upper echelons of the Healing Church are formed\nby the School of Mensis, based in the Unseen Village,\nand the Choir occupying the Upper Cathedral Ward."
+          "quote": "The upper echelons of the Healing Church are formed\nby the School of Mensis, based in the Unseen Village,\nand the Choir occupying the Upper Cathedral Ward.",
+          "item_id": "goods_4010",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Mensis Cage",
-          "quote": "The cage is a device that restrains the will of the self,\nallowing one to see the profane world for what it is.\n\nIt also serves as an antenna that facilitates contact\nwith the Great Ones of the dream."
+          "quote": "The cage is a device that restrains the will of the self,\nallowing one to see the profane world for what it is.\n\nIt also serves as an antenna that facilitates contact\nwith the Great Ones of the dream.",
+          "item_id": "protector_190000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Yahar'gul Black Garb",
-          "quote": "The hunters of Yahar'gul answer to the village's founders, the School of Mensis. Hunters in name only, these kidnappers blend into the night wearing this attire."
+          "quote": "The hunters of Yahar'gul answer to the village's founders, the School of Mensis. Hunters in name only, these kidnappers blend into the night wearing this attire.",
+          "item_id": "protector_21000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -754,17 +930,26 @@
         {
           "type": "dialogue",
           "source": "Alfred, Hunter of Vilebloods",
-          "quote": "Once, a scholar betrayed his fellows at Byrgenwerth..."
+          "quote": "Once, a scholar betrayed his fellows at Byrgenwerth...",
+          "speaker_id": "alfred",
+          "line_ids": [
+            2400902
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Blood Dreg",
-          "quote": "They often appear in the blood of echo fiends, that is to say, the blood of hunters. Queen Annalise partakes in these blood dregs offerings, so that she may one day bear the Child of Blood, the next Vileblood heir."
+          "quote": "They often appear in the blood of echo fiends, that is to say, the blood of hunters. Queen Annalise partakes in these blood dregs offerings, so that she may one day bear the Child of Blood, the next Vileblood heir.",
+          "item_id": "goods_704",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Corruption",
-          "quote": "Pledgers to this oath are Cainhurst Vilebloods, hunters of blood who find dregs for their Queen in coldblood, particularly in that of hunters."
+          "quote": "Pledgers to this oath are Cainhurst Vilebloods, hunters of blood who find dregs for their Queen in coldblood, particularly in that of hunters.",
+          "item_id": "rune_12000005",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -785,17 +970,23 @@
         {
           "type": "item",
           "source": "Wheel Hunter Badge",
-          "quote": "Their workshop was a secretive enclave of mystical beliefs and heady fanaticism which served as the backbone of the Executioners' unique brand of justice."
+          "quote": "Their workshop was a secretive enclave of mystical beliefs and heady fanaticism which served as the backbone of the Executioners' unique brand of justice.",
+          "item_id": "goods_4116",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Gold Ardeo",
-          "quote": "As the great Logarius once said, \"Acts of goodness are\nnot always wise, and acts of evil are not always foolish,\nbut regardless, we shall always strive to be good.\""
+          "quote": "As the great Logarius once said, \"Acts of goodness are\nnot always wise, and acts of evil are not always foolish,\nbut regardless, we shall always strive to be good.\"",
+          "item_id": "protector_150000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Crown of Illusions",
-          "quote": "And so Logarius donned the crown of his own volition,\ndetermined to prevent a single soul from stumbling\nupon the vile secret."
+          "quote": "And so Logarius donned the crown of his own volition,\ndetermined to prevent a single soul from stumbling\nupon the vile secret.",
+          "item_id": "protector_250000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -816,17 +1007,23 @@
         {
           "type": "item",
           "source": "Crowfeather Garb",
-          "quote": "The first Hunter of Hunters came from a foreign land, and gave the dead a virtuous native funeral ritual, rather than impose a blasphemous Yharnam burial service upon them, with the hope that former compatriots might be returned to the skies, and find rest in a hunter's dream."
+          "quote": "The first Hunter of Hunters came from a foreign land, and gave the dead a virtuous native funeral ritual, rather than impose a blasphemous Yharnam burial service upon them, with the hope that former compatriots might be returned to the skies, and find rest in a hunter's dream.",
+          "item_id": "protector_181000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Crow Hunter Badge",
-          "quote": "To be entrusted with this cursed badge, one must be strong, resilient to the seduction of blood, and gracious when taking a comrade's life."
+          "quote": "To be entrusted with this cursed badge, one must be strong, resilient to the seduction of blood, and gracious when taking a comrade's life.",
+          "item_id": "goods_4111",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Blade of Mercy",
-          "quote": "A special trick weapon passed down among\nhunters of hunters. One of the oldest weapons\nof the workshop."
+          "quote": "A special trick weapon passed down among\nhunters of hunters. One of the oldest weapons\nof the workshop.",
+          "item_id": "weapon_4000000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -846,12 +1043,16 @@
         {
           "type": "item",
           "source": "Firing Hammer Badge",
-          "quote": "Badge crafted by the Oto Workshop, precursor to the workshop of the heretical Powder Kegs."
+          "quote": "Badge crafted by the Oto Workshop, precursor to the workshop of the heretical Powder Kegs.",
+          "item_id": "goods_4120",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Piercing Rifle",
-          "quote": "A rifle engineered by the Oto Workshop, the precursor to the workshop of the heretical Powder Kegs."
+          "quote": "A rifle engineered by the Oto Workshop, the precursor to the workshop of the heretical Powder Kegs.",
+          "item_id": "weapon_36000000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -872,12 +1073,16 @@
         {
           "type": "item",
           "source": "Powder Keg Hunter Badge",
-          "quote": "The late Powder Kegs, bless their souls, had a motto:\n\"If a weapon ain't got kick, it just ain't worth it.\""
+          "quote": "The late Powder Kegs, bless their souls, had a motto:\n\"If a weapon ain't got kick, it just ain't worth it.\"",
+          "item_id": "goods_4112",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Boom Hammer",
-          "quote": "Crush the beasts, then burn them - the brute simplicity of the Boom Hammer was favored by hunters with an acute distaste for beasts."
+          "quote": "Crush the beasts, then burn them - the brute simplicity of the Boom Hammer was favored by hunters with an acute distaste for beasts.",
+          "item_id": "weapon_28000000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -897,12 +1102,19 @@
         {
           "type": "item",
           "source": "Gray Wolf Cap",
-          "quote": "Djura felt defeated by the state of Old Yharnam,\nand renounced his hunter's vows."
+          "quote": "Djura felt defeated by the state of Old Yharnam,\nand renounced his hunter's vows.",
+          "item_id": "protector_10000",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Retired Hunter Djura",
-          "quote": "The things you hunt, they're not beasts. They're people."
+          "quote": "The things you hunt, they're not beasts. They're people.",
+          "speaker_id": "djura",
+          "line_ids": [
+            2300504
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -923,12 +1135,16 @@
         {
           "type": "item",
           "source": "Tomb Prospector Garb",
-          "quote": "They contain much more than mere hunter trinkets, indeed, they hide the very secrets of the old Great Ones, sought after by those with the insight to imagine greatness."
+          "quote": "They contain much more than mere hunter trinkets, indeed, they hide the very secrets of the old Great Ones, sought after by those with the insight to imagine greatness.",
+          "item_id": "protector_141000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Madman Hood",
-          "quote": "Most tomb prospectors, members of the Healing Church\nchosen to explore the old labyrinth, are unable to\nwithstand the weight of the old knowledge, and go mad."
+          "quote": "Most tomb prospectors, members of the Healing Church\nchosen to explore the old labyrinth, are unable to\nwithstand the weight of the old knowledge, and go mad.",
+          "item_id": "protector_210000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -950,17 +1166,23 @@
         {
           "type": "item",
           "source": "Vermin",
-          "quote": "Vermin, found hidden within filth, are only seen by League confederates, and are the root of man's impurity. The League has assumed the task of finding and crushing all vermin."
+          "quote": "Vermin, found hidden within filth, are only seen by League confederates, and are the root of man's impurity. The League has assumed the task of finding and crushing all vermin.",
+          "item_id": "goods_1700",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Constable's Garb",
-          "quote": "The constables became victims of the beast, except for one survivor, who in turn devoured the creature whole, all by himself."
+          "quote": "The constables became victims of the beast, except for one survivor, who in turn devoured the creature whole, all by himself.",
+          "item_id": "protector_381000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Impurity",
-          "quote": "Confederates of the League cooperate with hunters from other worlds, and hunt to discover vermin."
+          "quote": "Confederates of the League cooperate with hunters from other worlds, and hunt to discover vermin.",
+          "item_id": "rune_12000007",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -981,17 +1203,23 @@
         {
           "type": "item",
           "source": "Eye Pendant",
-          "quote": "Only chosen members of the Healing Church, or their lamentable patients, can enter the research hall, using this eye."
+          "quote": "Only chosen members of the Healing Church, or their lamentable patients, can enter the research hall, using this eye.",
+          "item_id": "goods_4017",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Balcony Key",
-          "quote": "Lady Maria of the Astral Clocktower gave this to the patient, Adeline.\nMaria had hoped Adeline would find comfort in the faint breeze that carried the scent of flowers from the outside, but Adeline couldn't fathom her intentions."
+          "quote": "Lady Maria of the Astral Clocktower gave this to the patient, Adeline.\nMaria had hoped Adeline would find comfort in the faint breeze that carried the scent of flowers from the outside, but Adeline couldn't fathom her intentions.",
+          "item_id": "goods_4019",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Milkweed",
-          "quote": "Those who take this oath become a lumenwood that peers towards the sky, feeding phantasms in its luscious bed."
+          "quote": "Those who take this oath become a lumenwood that peers towards the sky, feeding phantasms in its luscious bed.",
+          "item_id": "rune_12000009",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1012,12 +1240,16 @@
         {
           "type": "item",
           "source": "Brador's Testimony",
-          "quote": "Afterward, he wore his ally's own scalp, and hid himself away, deep below in a cell. The Church provided him with a single, soundless bell of death, to ensure their secrets would be kept."
+          "quote": "Afterward, he wore his ally's own scalp, and hid himself away, deep below in a cell. The Church provided him with a single, soundless bell of death, to ensure their secrets would be kept.",
+          "item_id": "protector_390000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Harrowed Garb",
-          "quote": "Certain Church hunters obfuscate their identities and slip into the nooks and crannies of the city.\nThis is the garb that allows these harrowed individuals to go unnoticed."
+          "quote": "Certain Church hunters obfuscate their identities and slip into the nooks and crannies of the city.\nThis is the garb that allows these harrowed individuals to go unnoticed.",
+          "item_id": "protector_341000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1037,12 +1269,16 @@
         {
           "type": "item",
           "source": "Spark Hunter Badge",
-          "quote": "Archibald was fascinated by the blue sparks that emanate from the hides of the darkbeasts, and dedicated his life to its artificial reproduction, in a style of inquiry that, incidentally, closely followed the methodology of Byrgenwerth."
+          "quote": "Archibald was fascinated by the blue sparks that emanate from the hides of the darkbeasts, and dedicated his life to its artificial reproduction, in a style of inquiry that, incidentally, closely followed the methodology of Byrgenwerth.",
+          "item_id": "goods_4118",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Beast Claw",
-          "quote": "Crafted by chiseling the long bones of an undead darkbeast and fastening them to the weapon. The bones are still alive, and when unleashed, grant its wielder a spurt of beastly power."
+          "quote": "Crafted by chiseling the long bones of an undead darkbeast and fastening them to the weapon. The bones are still alive, and when unleashed, grant its wielder a spurt of beastly power.",
+          "item_id": "weapon_9000000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1062,12 +1298,16 @@
         {
           "type": "item",
           "source": "Bone Marrow Ash",
-          "quote": "According to the workshop, this is a special bone marrow ash collected from Hemwick Charnel Lane."
+          "quote": "According to the workshop, this is a special bone marrow ash collected from Hemwick Charnel Lane.",
+          "item_id": "goods_1330",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Bloodshot Eyeball",
-          "quote": "An exquisite eyeball removed quickly after death, or perhaps even before. Used to unlock the seal of the old labyrinth hintertombs."
+          "quote": "An exquisite eyeball removed quickly after death, or perhaps even before. Used to unlock the seal of the old labyrinth hintertombs.",
+          "item_id": "goods_7150",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1088,12 +1328,22 @@
         {
           "type": "dialogue",
           "source": "Fishing Hamlet Priest",
-          "quote": "Lay the curse of blood upon them,\nand their children, and their children's children, for evermore."
+          "quote": "Lay the curse of blood upon them,\nand their children, and their children's children, for evermore.",
+          "speaker_id": "fishing_hamlet_priest",
+          "line_ids": [
+            10700101
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
-          "source": "Fishing Hamlet Villager",
-          "quote": "Mother is dead, her baby, taken."
+          "source": "Fishing Hamlet mourners",
+          "quote": "Mother is dead, her baby, taken.",
+          "speaker_id": "cut_fishing_hamlet_mourners",
+          "line_ids": [
+            12000001
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1116,17 +1366,27 @@
         {
           "type": "item",
           "source": "Hunter's Mark",
-          "quote": "By focusing one's thoughts on this rune, a hunter\nloses all Blood Echoes, but awakens afresh,\nas if it were all just a bad dream."
+          "quote": "By focusing one's thoughts on this rune, a hunter\nloses all Blood Echoes, but awakens afresh,\nas if it were all just a bad dream.",
+          "item_id": "goods_100",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Notebook",
-          "quote": "Messengers are inhabitants of the dream who revere the brave hunters. Use them to send messages to other worlds."
+          "quote": "Messengers are inhabitants of the dream who revere the brave hunters. Use them to send messages to other worlds.",
+          "item_id": "goods_120",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "Over time, countless hunters have visited this dream. The graves here stand in their memory."
+          "quote": "Over time, countless hunters have visited this dream. The graves here stand in their memory.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            400700,
+            400701
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1147,12 +1407,16 @@
         {
           "type": "item",
           "source": "Blood of Adella",
-          "quote": "The Healing Church nuns are chosen for their merit\nas vessels for blood, and groomed as Blood Saints."
+          "quote": "The Healing Church nuns are chosen for their merit\nas vessels for blood, and groomed as Blood Saints.",
+          "item_id": "goods_702",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Blood of Arianna",
-          "quote": "A member of the old Healing Church would know\nthat her blood is similar indeed, to precisely what\nwas once forbidden."
+          "quote": "A member of the old Healing Church would know\nthat her blood is similar indeed, to precisely what\nwas once forbidden.",
+          "item_id": "goods_701",
+          "game": "Bloodborne"
         }
       ]
     }
@@ -1191,12 +1455,20 @@
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "The Third Umbilical Cord precipitated the encounter with the pale moon, which beckoned the hunters and conceived the Hunter's Dream."
+          "quote": "The Third Umbilical Cord precipitated the encounter with the pale moon, which beckoned the hunters and conceived the Hunter's Dream.",
+          "item_id": "goods_4320",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Gehrman, the First Hunter",
-          "quote": "This was once a safe haven for hunters. A workshop where hunters used blood to enhance their weapons and flesh."
+          "quote": "This was once a safe haven for hunters. A workshop where hunters used blood to enhance their weapons and flesh.",
+          "speaker_id": "gehrman",
+          "line_ids": [
+            500100,
+            500101
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1242,12 +1514,19 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Central Yharnam)",
-          "quote": "When the hunt began, the Healing Church left us,\nblocking the great bridge to Cathedral Ward, as \nOld Yharnam burned to the ground that moonlit night."
+          "quote": "When the hunt began, the Healing Church left us,\nblocking the great bridge to Cathedral Ward, as \nOld Yharnam burned to the ground that moonlit night.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012001
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Oedon Tomb Key",
-          "quote": "Beyond the tomb, Oedon Chapel can be found\nin the center of the Cathedral Ward."
+          "quote": "Beyond the tomb, Oedon Chapel can be found\nin the center of the Cathedral Ward.",
+          "item_id": "goods_4000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1287,12 +1566,19 @@
         {
           "type": "item",
           "source": "Hunter Chief Emblem",
-          "quote": "The main gate is shut tight on nights of the hunt,\nand could only be opened from the other side with\nthis emblem."
+          "quote": "The main gate is shut tight on nights of the hunt,\nand could only be opened from the other side with\nthis emblem.",
+          "item_id": "goods_4011",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Grand Cathedral)",
-          "quote": "Heir to the ritual of blood, purveyor of ministration.\nPlace your hand on the altar's sacred covering,\nand inscribe Master Laurence's adage upon your flesh."
+          "quote": "Heir to the ritual of blood, purveyor of ministration.\nPlace your hand on the altar's sacred covering,\nand inscribe Master Laurence's adage upon your flesh.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012005
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1323,12 +1609,16 @@
         {
           "type": "item",
           "source": "Radiant Sword Hunter Badge",
-          "quote": "The radiant sword indicates the heirs to the will of Ludwig."
+          "quote": "The radiant sword indicates the heirs to the will of Ludwig.",
+          "item_id": "goods_4115",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Doll Hat",
-          "quote": "A deep love for the doll can be surmised by the fine\ncraftsmanship of this article, and the care with\nwhich it was kept."
+          "quote": "A deep love for the doll can be surmised by the fine\ncraftsmanship of this article, and the care with\nwhich it was kept.",
+          "item_id": "protector_220000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1360,12 +1650,16 @@
         {
           "type": "item",
           "source": "Charred Hunter Garb",
-          "quote": "A product of the scourge of the beast that once plagued Old Yharnam and culminated in the town's fiery cleansing."
+          "quote": "A product of the scourge of the beast that once plagued Old Yharnam and culminated in the town's fiery cleansing.",
+          "item_id": "protector_11000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Pthumeru Chalice",
-          "quote": "Ritual chalice found in the Church of the Good Chalice."
+          "quote": "Ritual chalice found in the Church of the Good Chalice.",
+          "item_id": "goods_6109",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1395,12 +1689,16 @@
         {
           "type": "item",
           "source": "Bone Marrow Ash",
-          "quote": "According to the workshop, this is a special bone marrow ash collected from Hemwick Charnel Lane."
+          "quote": "According to the workshop, this is a special bone marrow ash collected from Hemwick Charnel Lane.",
+          "item_id": "goods_1330",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Cainhurst Summons",
-          "quote": "Do not hesitate; the stagecoach leaves from\nHemwick crossing."
+          "quote": "Do not hesitate; the stagecoach leaves from\nHemwick crossing.",
+          "item_id": "goods_4003",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1439,12 +1737,22 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Yahar'gul, Unseen Village)",
-          "quote": "Behold! A Paleblood sky!"
+          "quote": "Behold! A Paleblood sky!",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            2112
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Yahar'gul, Unseen Village)",
-          "quote": "Madmen toil surreptitiously in rituals to beckon the moon.\nUncover their secrets."
+          "quote": "Madmen toil surreptitiously in rituals to beckon the moon.\nUncover their secrets.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            2113
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1482,12 +1790,19 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Cathedral Ward)",
-          "quote": "A watchman of Byrgenwerth guards the gate with\na password, the sacred adage of the Grand Cathedral."
+          "quote": "A watchman of Byrgenwerth guards the gate with\na password, the sacred adage of the Grand Cathedral.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            2114
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Graveguard Mask",
-          "quote": "One became the \npassword gatekeeper, while Dores became a graveguard \nof the forest."
+          "quote": "One became the \npassword gatekeeper, while Dores became a graveguard \nof the forest.",
+          "item_id": "protector_30000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1523,12 +1838,16 @@
         {
           "type": "item",
           "source": "Cainhurst Armor",
-          "quote": "This paper-thin silver armor is said to deflect blood of ill-intent, and is what allows the royal guards to capture prey for their beloved Queen, so that one day, she may bear a Child of Blood."
+          "quote": "This paper-thin silver armor is said to deflect blood of ill-intent, and is what allows the royal guards to capture prey for their beloved Queen, so that one day, she may bear a Child of Blood.",
+          "item_id": "protector_101000",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Crown of Illusions",
-          "quote": "The old king's crown is said to reveal illusions,\nand expose a mirage that hides a secret."
+          "quote": "The old king's crown is said to reveal illusions,\nand expose a mirage that hides a secret.",
+          "item_id": "protector_250000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1561,12 +1880,19 @@
         {
           "type": "item",
           "source": "Lunarium Key",
-          "quote": "Key to the lunarium facing the lake on the second floor of Byrgenwerth College."
+          "quote": "Key to the lunarium facing the lake on the second floor of Byrgenwerth College.",
+          "item_id": "goods_4013",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Byrgenwerth)",
-          "quote": "When the red moon hangs low, the line between\nman and beast is blurred. And when the Great Ones\ndescend, a womb will be blessed with child."
+          "quote": "When the red moon hangs low, the line between\nman and beast is blurred. And when the Great Ones\ndescend, a womb will be blessed with child.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012011
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1597,12 +1923,19 @@
         {
           "type": "item",
           "source": "Orphanage Key",
-          "quote": "The Choir, that would later split the Healing Church, \nwas a creation of the Orphanage."
+          "quote": "The Choir, that would later split the Healing Church, \nwas a creation of the Orphanage.",
+          "item_id": "goods_4006",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Event Prompt (Altar of Despair)",
-          "quote": "Time flows in reverse for this scrap of flesh."
+          "quote": "Time flows in reverse for this scrap of flesh.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10010151
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1629,12 +1962,22 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Lecture Building 2F)",
-          "quote": "Master Willem was right.\nEvolution without courage will be the ruin of our race."
+          "quote": "Master Willem was right.\nEvolution without courage will be the ruin of our race.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012007
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Lecture Building 2F)",
-          "quote": "Three third cords."
+          "quote": "Three third cords.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012010
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1665,12 +2008,16 @@
         {
           "type": "item",
           "source": "Tonsil Stone",
-          "quote": "The gift of the godhead will grant you strength..."
+          "quote": "The gift of the godhead will grant you strength...",
+          "item_id": "goods_4310",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Ailing Loran Chalice",
-          "quote": "Loran is a tragic land that was devoured by the sands."
+          "quote": "Loran is a tragic land that was devoured by the sands.",
+          "item_id": "goods_6429",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1708,12 +2055,19 @@
         {
           "type": "dialogue",
           "source": "Micolash, Host of the Nightmare",
-          "quote": "Ooh! Majestic! A hunter is a hunter, even in a dream."
+          "quote": "Ooh! Majestic! A hunter is a hunter, even in a dream.",
+          "speaker_id": "micolash",
+          "line_ids": [
+            1100101
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Living String",
-          "quote": "The immense brain that Mensis retrieved from the nightmare was indeed lined with eyes on the inside, but they were of an evil sort, and the brain itself was terribly rotten."
+          "quote": "The immense brain that Mensis retrieved from the nightmare was indeed lined with eyes on the inside, but they were of an evil sort, and the brain itself was terribly rotten.",
+          "item_id": "goods_7200",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1751,12 +2105,16 @@
         {
           "type": "item",
           "source": "Eye of a Blood-drunk Hunter",
-          "quote": "The eye of a blood-drunk hunter. Its pupil is collapsed and turned to mush, indicating the onset of the scourge of beasts."
+          "quote": "The eye of a blood-drunk hunter. Its pupil is collapsed and turned to mush, indicating the onset of the scourge of beasts.",
+          "item_id": "goods_4311",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Eye Pendant",
-          "quote": "There are two cathedrals in the Hunter's Dream. One lies past the River of Blood, and another contains the private research hall of the Healing Church."
+          "quote": "There are two cathedrals in the Hunter's Dream. One lies past the River of Blood, and another contains the private research hall of the Healing Church.",
+          "item_id": "goods_4017",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1793,12 +2151,16 @@
         {
           "type": "item",
           "source": "Astral Clocktower Key",
-          "quote": "The caretaker of the tower's numerous patients, known to them only as Lady Maria, made her home behind the giant star-interpreting clock."
+          "quote": "The caretaker of the tower's numerous patients, known to them only as Lady Maria, made her home behind the giant star-interpreting clock.",
+          "item_id": "goods_4020",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Celestial Dial",
-          "quote": "When the dial is held up toward the Astral Clock, the clock will come to life, and reveal a secret to its curious interloper."
+          "quote": "When the dial is held up toward the Astral Clock, the clock will come to life, and reveal a secret to its curious interloper.",
+          "item_id": "goods_4021",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1836,12 +2198,20 @@
         {
           "type": "dialogue",
           "source": "Fishing Hamlet Priest",
-          "quote": "Byrgenwerth... Byrgenwerth... Blasphemous murderers... Blood-crazed fiends..."
+          "quote": "Byrgenwerth... Byrgenwerth... Blasphemous murderers... Blood-crazed fiends...",
+          "speaker_id": "fishing_hamlet_priest",
+          "line_ids": [
+            10700000,
+            10700001
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Rakuyo",
-          "quote": "But one day, she abandoned her beloved Rakuyo, casting it into a dark well when she could stomach its presence no longer."
+          "quote": "But one day, she abandoned her beloved Rakuyo, casting it into a dark well when she could stomach its presence no longer.",
+          "item_id": "weapon_27000000",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1876,12 +2246,16 @@
         {
           "type": "item",
           "source": "Defiled Chalice",
-          "quote": "Curses are caused by inciting the anger of the Great Ones, and used to hex others."
+          "quote": "Curses are caused by inciting the anger of the Great Ones, and used to hex others.",
+          "item_id": "goods_6409",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Pthumeru Ihyll Root Chalice",
-          "quote": "The Pthumerian monarch was traditionally a woman\nwho assumed a name with classical roots."
+          "quote": "The Pthumerian monarch was traditionally a woman\nwho assumed a name with classical roots.",
+          "item_id": "goods_6500",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1910,12 +2284,16 @@
         {
           "type": "item",
           "source": "Hintertomb Chalice",
-          "quote": "To this day, the Watchers continue to expand the\nhintertombs, unceremonious catacombs filled with\ngraves and death."
+          "quote": "To this day, the Watchers continue to expand the\nhintertombs, unceremonious catacombs filled with\ngraves and death.",
+          "item_id": "goods_6219",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Hintertomb Root Chalice",
-          "quote": "The hintertombs are unceremonious homes to graves\nand death, cesspools of noxious snakes and insects."
+          "quote": "The hintertombs are unceremonious homes to graves\nand death, cesspools of noxious snakes and insects.",
+          "item_id": "goods_6210",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -1949,12 +2327,16 @@
         {
           "type": "item",
           "source": "Ailing Loran Chalice",
-          "quote": "The tragedy that struck this ailing land of Loran\nis said to have its roots in the scourge of the beast."
+          "quote": "The tragedy that struck this ailing land of Loran\nis said to have its roots in the scourge of the beast.",
+          "item_id": "goods_6429",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Great Isz Chalice",
-          "quote": "It was also the first Great Chalice brought back to the\nsurface since the time of Byrgenwerth, and allowed\nthe Choir to have audience with Ebrietas."
+          "quote": "It was also the first Great Chalice brought back to the\nsurface since the time of Byrgenwerth, and allowed\nthe Choir to have audience with Ebrietas.",
+          "item_id": "goods_6539",
+          "game": "Bloodborne"
         }
       ]
     }
@@ -2218,7 +2600,8 @@
       {
         "from": "formless_oedon",
         "to": "queen_yharnam",
-        "relation": "Sired formless Mergo within her royal Pthumerian womb"
+        "relation": "Possible father of Queen Yharnam’s child",
+        "type": "Interpretation"
       },
       {
         "from": "queen_yharnam",
@@ -2228,7 +2611,8 @@
       {
         "from": "formless_oedon",
         "to": "mergo",
-        "relation": "Incorporeal Great One father"
+        "relation": "Possible father, inferred from their unseen voices",
+        "type": "Interpretation"
       },
       {
         "from": "mergos_wet_nurse",
@@ -2248,7 +2632,8 @@
       {
         "from": "mother_kos",
         "to": "rom_vacuous_spider",
-        "relation": "Granted internal eyes for Rom's Byrgenwerth ascension"
+        "relation": "Granted internal eyes for Rom's Byrgenwerth ascension",
+        "type": "Interpretation"
       },
       {
         "from": "mother_kos",
@@ -2258,12 +2643,14 @@
       {
         "from": "fishing_hamlet_priest",
         "to": "gehrman",
-        "relation": "Laid generational blood-curse upon Byrgenwerth's raiders"
+        "relation": "Laid generational blood-curse upon Byrgenwerth's raiders",
+        "type": "Interpretation"
       },
       {
         "from": "orphan_of_kos",
         "to": "gehrman",
-        "relation": "Nightmare trauma-link binding Gehrman's restless sleep"
+        "relation": "Nightmare trauma-link binding Gehrman's restless sleep",
+        "type": "Interpretation"
       },
       {
         "from": "master_willem",
@@ -2278,17 +2665,20 @@
       {
         "from": "master_willem",
         "to": "rom_vacuous_spider",
-        "relation": "Guarded Rom's ritual-veiling secret in Moonside Lake"
+        "relation": "Guarded Rom's ritual-veiling secret in Moonside Lake",
+        "type": "Interpretation"
       },
       {
         "from": "master_willem",
         "to": "micolash",
-        "relation": "Academic progenitor of Mensis's eye-obsessed heresy"
+        "relation": "Academic progenitor of Mensis's eye-obsessed heresy",
+        "type": "Interpretation"
       },
       {
         "from": "master_willem",
         "to": "gehrman",
-        "relation": "Commissioned the Fishing Hamlet skull-search expedition"
+        "relation": "Commissioned the Fishing Hamlet skull-search expedition",
+        "type": "Interpretation"
       },
       {
         "from": "gehrman",
@@ -2298,17 +2688,20 @@
       {
         "from": "gehrman",
         "to": "plain_doll",
-        "relation": "Crafted porcelain vessel in Lady Maria's likeness"
+        "relation": "Crafted porcelain vessel in Lady Maria's likeness",
+        "type": "Interpretation"
       },
       {
         "from": "lady_maria",
         "to": "plain_doll",
-        "relation": "Living archetype whose death unshackles the Doll within"
+        "relation": "Living archetype whose death unshackles the Doll within",
+        "type": "Interpretation"
       },
       {
         "from": "plain_doll",
         "to": "winter_lanterns",
-        "relation": "Warped Nightmare reflection of her garb and Messengers"
+        "relation": "Warped Nightmare reflection of her garb and Messengers",
+        "type": "Interpretation"
       },
       {
         "from": "laurence",
@@ -2323,12 +2716,14 @@
       {
         "from": "moon_presence",
         "to": "plain_doll",
-        "relation": "Animated the Doll to channel Blood Echoes for hunters"
+        "relation": "Animated the Doll to channel Blood Echoes for hunters",
+        "type": "Interpretation"
       },
       {
         "from": "moon_presence",
         "to": "good_hunter",
-        "relation": "Bound via Hunter's Mark contract to silence Mergo"
+        "relation": "Bound via Hunter's Mark contract to silence Mergo",
+        "type": "Interpretation"
       },
       {
         "from": "gehrman",
@@ -2363,7 +2758,8 @@
       {
         "from": "laurence",
         "to": "bloodletting_beast",
-        "relation": "Parallel Host of the Beast Blood & headless skull wound"
+        "relation": "Parallel Host of the Beast Blood & headless skull wound",
+        "type": "Interpretation"
       },
       {
         "from": "laurence",
@@ -2413,12 +2809,14 @@
       {
         "from": "ebrietas",
         "to": "impostor_iosefka",
-        "relation": "Cosmic patron of the Choir's covert clinic experiments"
+        "relation": "Cosmic patron of the Choir's covert clinic experiments",
+        "type": "Interpretation"
       },
       {
         "from": "master_willem",
         "to": "impostor_iosefka",
-        "relation": "Willem's Third Cord (#4322) inherited for cranial eye-gestation"
+        "relation": "Willem's Third Cord (#4322) inherited for cranial eye-gestation",
+        "type": "Interpretation"
       },
       {
         "from": "micolash",
@@ -2433,7 +2831,8 @@
       {
         "from": "brain_of_mensis",
         "to": "winter_lanterns",
-        "relation": "Shared Messenger-woven Frenzy ocular anatomy"
+        "relation": "Shared Messenger-woven Frenzy ocular anatomy",
+        "type": "Interpretation"
       },
       {
         "from": "amygdala",
@@ -2453,7 +2852,8 @@
       {
         "from": "queen_annalise",
         "to": "arianna",
-        "relation": "Shared forbidden Cainhurst noble bloodline"
+        "relation": "Shared forbidden Cainhurst noble bloodline",
+        "type": "Interpretation"
       },
       {
         "from": "adella",
@@ -2483,12 +2883,14 @@
       {
         "from": "moon_presence",
         "to": "djura",
-        "relation": "Former Dream patron before Djura severed his hunter's vows"
+        "relation": "Former Dream patron before Djura severed his hunter's vows",
+        "type": "Interpretation"
       },
       {
         "from": "moon_presence",
         "to": "eileen_the_crow",
-        "relation": "Former Dream patron before Eileen's final waking vigil"
+        "relation": "Former Dream patron before Eileen's final waking vigil",
+        "type": "Interpretation"
       },
       {
         "from": "eileen_the_crow",

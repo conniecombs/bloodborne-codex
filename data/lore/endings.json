@@ -49,27 +49,50 @@
         {
           "type": "dialogue",
           "source": "Gehrman, the First Hunter",
-          "quote": "You will die, forget the dream, and awake under the morning sun."
+          "quote": "You will die, forget the dream, and awake under the morning sun.",
+          "speaker_id": "gehrman",
+          "line_ids": [
+            501702
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "Farewell, good hunter. May you find your worth in the waking world."
+          "quote": "Farewell, good hunter. May you find your worth in the waking world.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            401300,
+            401301
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Burial Blade",
-          "quote": "Gehrman surely saw the hunt as a dirge of farewell, wishing only that his prey might rest in peace, never again to awaken to another harrowing nightmare."
+          "quote": "Gehrman surely saw the hunt as a dirge of farewell, wishing only that his prey might rest in peace, never again to awaken to another harrowing nightmare.",
+          "item_id": "weapon_5100000",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Blood Minister",
-          "quote": "Whatever happens... You may think it all a mere bad dream..."
+          "quote": "Whatever happens... You may think it all a mere bad dream...",
+          "speaker_id": "blood_minister",
+          "line_ids": [
+            900502
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Retired Hunter Djura",
-          "quote": "I no longer dream, but I was once a hunter, too."
+          "quote": "I no longer dream, but I was once a hunter, too.",
+          "speaker_id": "djura",
+          "line_ids": [
+            2300501
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -117,27 +140,49 @@
         {
           "type": "dialogue",
           "source": "Gehrman, the First Hunter",
-          "quote": "Tonight, Gehrman joins the hunt..."
+          "quote": "Tonight, Gehrman joins the hunt...",
+          "speaker_id": "gehrman",
+          "line_ids": [
+            501904
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "Gehrman, the First Hunter",
-          "quote": "The night, and the dream, were long..."
+          "quote": "The night, and the dream, were long...",
+          "speaker_id": "gehrman",
+          "line_ids": [
+            502304
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "O Flora, of the moon, of the dream."
+          "quote": "O Flora, of the moon, of the dream.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            401800
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Lecture Building 2F)",
-          "quote": "The nameless moon presence\nbeckoned by Laurence and his associates.\nPaleblood."
+          "quote": "The nameless moon presence\nbeckoned by Laurence and his associates.\nPaleblood.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012009
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Old Hunter Badge",
-          "quote": "It should be left in peace, unless one is truly\nprepared to assume the will of those gone before."
+          "quote": "It should be left in peace, unless one is truly\nprepared to assume the will of those gone before.",
+          "item_id": "goods_4113",
+          "game": "Bloodborne"
         }
       ]
     },
@@ -182,32 +227,53 @@
         {
           "type": "dialogue",
           "source": "World Lore Note (Iosefka's Clinic)",
-          "quote": "Handwritten scrawl:\n\nSeek Paleblood to transcend the hunt."
+          "quote": "Handwritten scrawl:\n\nSeek Paleblood to transcend the hunt.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012000
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "World Lore Note (Lecture Building 2F)",
-          "quote": "Three third cords."
+          "quote": "Three third cords.",
+          "speaker_id": "world_lore_notes_base",
+          "line_ids": [
+            10012010
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "Every Great One loses its child, and then yearns for a surrogate. The Third Umbilical Cord precipitated the encounter with the pale moon, which beckoned the hunters and conceived the Hunter's Dream."
+          "quote": "Every Great One loses its child, and then yearns for a surrogate. The Third Umbilical Cord precipitated the encounter with the pale moon, which beckoned the hunters and conceived the Hunter's Dream.",
+          "item_id": "goods_4320",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "Provost Willem sought the Cord in order to elevate his being and thoughts to those of a Great One, by lining his brain with eyes. The only choice, he knew, if man were to ever match Their greatness."
+          "quote": "Provost Willem sought the Cord in order to elevate his being and thoughts to those of a Great One, by lining his brain with eyes. The only choice, he knew, if man were to ever match Their greatness.",
+          "item_id": "goods_4322",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "One Third of Umbilical Cord",
-          "quote": "This Cord granted Mensis audience with Mergo, but resulted in the stillbirth of their brains."
+          "quote": "This Cord granted Mensis audience with Mergo, but resulted in the stillbirth of their brains.",
+          "item_id": "goods_4323",
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "Are you cold...?"
+          "quote": "Are you cold...?",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            401501
+          ],
+          "game": "Bloodborne"
         }
       ]
     },
@@ -256,33 +322,58 @@
       "citations": [
         {
           "type": "dialogue",
-          "source": "Fishing Hamlet Priest",
-          "quote": "...Ahh, sweet child of Kos, returned to the ocean..."
+          "source": "Closing Nightmare Benediction",
+          "quote": "...Ahh, sweet child of Kos, returned to the ocean...",
+          "speaker_id": "orphan_of_kos_closing_prayer",
+          "line_ids": [
+            10700600
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
-          "source": "Fishing Hamlet Priest",
-          "quote": "A bottomless curse, a bottomless sea.\nAccepting of all that there is and can be."
+          "source": "Closing Nightmare Benediction",
+          "quote": "A bottomless curse, a bottomless sea.\nAccepting of all that there is and can be.",
+          "speaker_id": "orphan_of_kos_closing_prayer",
+          "line_ids": [
+            10700601
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "Oh, good hunter. I can hear Gehrman sleeping. On any other night, he'd be restless. But on this night, he sounds so very calm."
+          "quote": "Oh, good hunter. I can hear Gehrman sleeping. On any other night, he'd be restless. But on this night, he sounds so very calm.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            402300,
+            402301
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "dialogue",
           "source": "The Plain Doll",
-          "quote": "Moments ago, from some place, perhaps deep within,\nI sensed a liberation from heavy shackles."
+          "quote": "Moments ago, from some place, perhaps deep within,\nI sensed a liberation from heavy shackles.",
+          "speaker_id": "plain_doll",
+          "line_ids": [
+            402202
+          ],
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Eye of a Blood-drunk Hunter",
-          "quote": "A hunter who goes drunk with blood is said to be taken by the Nightmare, destined to wander forever, engaged in an endless hunt. It is a fate that no hunter can escape."
+          "quote": "A hunter who goes drunk with blood is said to be taken by the Nightmare, destined to wander forever, engaged in an endless hunt. It is a fate that no hunter can escape.",
+          "item_id": "goods_4311",
+          "game": "Bloodborne"
         },
         {
           "type": "item",
           "source": "Kos Parasite",
-          "quote": "When the carcass of Kos washed up on the coast, its insides were teeming with tiny parasites, unlike any found in humans."
+          "quote": "When the carcass of Kos washed up on the coast, its insides were teeming with tiny parasites, unlike any found in humans.",
+          "item_id": "weapon_38000000",
+          "game": "Bloodborne"
         }
       ]
     }

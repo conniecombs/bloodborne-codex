@@ -2,17 +2,16 @@
 """
 The Paleblood Codex — Static Bundle & Cross-Reference Compiler
 ==============================================================
-Compiles canonical read-only JSON datasets in R:\\Bloodborne\\data\\ into
-100% offline-compatible JavaScript data bundles in R:\\Bloodborne\\assets\\data\\
-loaded directly via <script> tags (zero fetch() CORS barriers, zero CDNs,
-dual file:///R:/Bloodborne/index.html and http://localhost:8080 compatible).
-
-Usage:
-    python R:\\Bloodborne\\scripts\\build_site.py --strict
-    python R:\\Bloodborne\\scripts\\build_site.py --data-dir R:\\Temp\\bb_web\\data --out-dir R:\\Temp\\bb_web\\out --strict
+Compiles the local data directory to assets/data for offline use.
+Run python scripts/build_site.py --strict from the project root.
 """
 
 from __future__ import annotations
+
+if __package__:
+    from .evidence import prepare_evidence
+else:
+    from evidence import prepare_evidence
 
 import argparse
 import json
@@ -524,6 +523,11 @@ def normalize_story(raw_story: dict[str, Any], errors: list[str]) -> dict[str, A
             "id": mid,
             "number": idx,
             "title": str(m.get("title") or f"Mystery {idx}"),
+            "answer_short": str(m.get("answer_short") or ""),
+            "evidence": str(m.get("evidence") or ""),
+            "lead_citation": int(m.get("lead_citation") or 0),
+            "reason": str(m.get("reason") or ""),
+            "counterpoint": str(m.get("counterpoint") or ""),
             "question": str(m.get("question") or ""),
             "answer": str(m.get("answer") or m.get("body") or m.get("analysis") or ""),
             "dlc": normalize_dlc(m.get("dlc") or "Both"),
@@ -872,6 +876,7 @@ def normalize_world(
             "to": dst,
             "relation": rel,
             "type": str(e.get("type") or ""),
+            "evidence": str(e.get("evidence") or e.get("type") or ""),
         })
 
     # Normalize npcs_places.json
@@ -1402,6 +1407,8 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False) -> int:
     items_bundle = normalize_items(raw_items, errors)
     dialogue_bundle = normalize_dialogue(raw_dialogue, errors)
 
+    prepare_evidence(story_bundle, world_bundle, endings_bundle, items_bundle,
+                     dialogue_bundle, chars_bundle, errors)
     xref_bundle = build_xref(
         characters=chars_bundle["characters"],
         items=items_bundle["items"],

@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Paleblood Codex — Complete History of Bloodborne &amp; The Old Hunters</title>
-  <meta name="description" content="100% offline, verbatim primary-source historical chronicle, character encyclopedia, lineage graph, item compendium, and TalkMsg &amp; World Lore Note archive of Bloodborne and The Old Hunters." />
+  <meta name="description" content="Explore Bloodborne and The Old Hunters through a timeline, a character atlas, evidence-led essays, item descriptions, dialogue and handwritten notes." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308090d'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23cbb489' stroke-opacity='0.35' stroke-width='1.5'/%3E%3Cpath d='M32 7 L40 19 L32 28 L24 19 Z M32 26 L32 57 M23 31 L32 41 L41 31 M26 42 L32 49 L38 42 M28 20 L32 25 L36 20' fill='none' stroke='%23cbb489' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='18' r='2.2' fill='%23b83b48'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/reader.css">
 </head>
 <body>
   <!-- Inline Offline Vector Sprite Sheet: Bespoke Caryll Runes, Moon Presence Eclipse & Gothic Filigree -->
@@ -111,9 +112,12 @@
     </symbol>
   </svg>
 
+  <a href="#app-view" class="bb-skip" id="bb-skip">Skip to reading</a>
   <div class="app-shell">
+    <div id="bb-menu-shade" hidden></div>
     <!-- Left Victorian Gothic Navigation Rail -->
     <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <button type="button" class="btn" id="bb-menu-close">Close menu</button>
       <div class="sidebar-brand" id="brand-home-link" role="button" tabindex="0" title="Return to Overview Dashboard">
         <div class="brand-medallion" aria-hidden="true">
           <svg class="brand-rune-svg"><use href="#icon-hunters-mark"></use></svg>
@@ -130,6 +134,7 @@
       </div>
 
       <nav class="sidebar-nav">
+        <div id="bb-menu-scope"></div>
         <div class="nav-section-label">CHRONICLE &amp; LORE</div>
         <a href="#overview" class="nav-item active" data-route="overview">
           <span class="nav-item-left">
@@ -147,14 +152,14 @@
         <a href="#mysteries" class="nav-item" data-route="mysteries">
           <span class="nav-item-left">
             <svg class="nav-icon"><use href="#icon-mysteries"></use></svg>
-            <span>Mysteries Resolved</span>
+            <span>Mysteries</span>
           </span>
           <span class="nav-badge" id="badge-mysteries">10</span>
         </a>
         <a href="#endings" class="nav-item" data-route="endings">
           <span class="nav-item-left">
             <svg class="nav-icon"><use href="#icon-endings"></use></svg>
-            <span>All Endings</span>
+            <span>Endings and finale</span>
           </span>
           <span class="nav-badge" id="badge-endings">4</span>
         </a>
@@ -209,7 +214,7 @@
       <div class="sidebar-footer">
         <div class="offline-indicator">
           <span class="offline-dot" aria-hidden="true"></span>
-          <span>100% Offline Verbatim Codex</span>
+          <span>Available offline</span>
         </div>
         <div class="offline-sub" id="footer-corpus-stats">Base Game &amp; The Old Hunters</div>
       </div>
@@ -219,7 +224,8 @@
     <div class="workspace">
       <header class="topbar">
         <div class="topbar-left">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">☰</button>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+          <a class="bb-mini-brand" href="#overview">Paleblood</a>
           <div class="breadcrumbs" id="topbar-breadcrumbs">
             <span class="crumb-root">CODEX</span>
             <span class="crumb-sep">/</span>
@@ -233,7 +239,7 @@
             type="search"
             id="global-search-input"
             class="topbar-search-input"
-            placeholder="Search all items, verbatim dialogue, lore notes, characters, eras &amp; endings..."
+            placeholder="Search the codex"
             autocomplete="off"
             spellcheck="false"
             aria-label="Global Codex Search"
@@ -268,7 +274,7 @@
 
   <!-- Slide-Over Verbatim Primary-Source Inspection Drawer -->
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
-  <aside class="source-drawer" id="source-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+  <aside class="source-drawer" id="source-drawer" inert role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawer-title">
     <div class="drawer-header">
       <span class="drawer-kicker" id="drawer-kicker">VERBATIM PRIMARY RECORD</span>
       <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Inspection Drawer">
@@ -287,5 +293,7 @@
   <script src="assets/data/bb_dialogue.js"></script>
   <script src="assets/data/bb_xref.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/media.js"></script>
+  <script src="assets/reader.js"></script>
 </body>
 </html>

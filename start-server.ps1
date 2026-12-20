@@ -13,7 +13,7 @@ Write-Host "==================================================================" 
 Write-Host "  THE PALEBLOOD CODEX — Offline Bloodborne & Old Hunters Archive" -ForegroundColor Yellow
 Write-Host "  Serving root : $SiteRoot" -ForegroundColor Gray
 Write-Host "  Local URL    : $Url" -ForegroundColor Cyan
-Write-Host "  Direct file  : file:///R:/Bloodborne/index.html" -ForegroundColor DarkGray
+Write-Host "  Direct file  : $(Join-Path $SiteRoot 'index.html')" -ForegroundColor DarkGray
 Write-Host "  Press Ctrl+C to stop the server." -ForegroundColor Gray
 Write-Host "==================================================================" -ForegroundColor DarkYellow
 
