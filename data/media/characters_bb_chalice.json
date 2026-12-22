@@ -1,0 +1,783 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Chalice Sovereigns & Nightmare Bosses",
+    "policy": "Authentic in-game screenshots, official FromSoftware/Sony renders/concept art, and canonical in-game relics/runes for unseen lore-only figures only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "queen_yharnam": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/queen_yharnam_1.webp",
+          "alt": "Yharnam, Pthumerian Queen in bloodstained wedding dress within Pthumeru Ihyll",
+          "caption": "Yharnam, Pthumerian Queen — Great Pthumeru Ihyll",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/03/yharnam-pthumerian-queen-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO2Uj19buuQ-Hphxnozryec7_kqHdZTnDBTuyDLwo_IW-pdkOqQWks3iGX-Gl-3pBQAJ6NCwADBtW9HSKX3ACMZLg0Y8D978I325WLiRgIt0h3AaYdTdSeZXfMgRXahVzckQwHblvxb9B9PpxTilI529GojhyEACgWd7XTLmIIZjOK5hr-0Wi4mRxAjzXt/s1920/Screenshot%202023-08-07%2020-11-35.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 820,
+          "height": 461,
+          "label": "Pthumeru Ihyll"
+        },
+        {
+          "file": "assets/img/characters/cosmic/queen_yharnam_2.webp",
+          "alt": "Queen Yharnam invoking blood blades in the depths of the labyrinth",
+          "caption": "Yharnam, Pthumerian Queen — Blood Resonance",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/03/yharnam-pthumerian-queen-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDjRFxbbFNQZ8IUBYuNxnyM5cALP-3M0S1myGvgrpo243o-CWSxO86cF8wdxKZyABBGEiMwnLFAxVfGyCatxBvgB7Aun3brmiXDdGxKm4QN0HE7jlOydiSPOeD4I_JWvEG8bGrVc43Swm57xk85rEm5sDk3JQgQt6P-9OR9AD7kcYdbZm-YdzXoIX6HSE6/s1920/Screenshot%202023-12-26%2023-37-38.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Blood Resonance"
+        }
+      ]
+    },
+    "pthumerian_descendant": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/pthumerian_descendant.webp",
+          "alt": "Pthumerian Descendant advancing with twin curved shotels in the labyrinth",
+          "caption": "Pthumerian Descendant — Central Pthumeru & Pthumeru Ihyll",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/03/pthumerian-descendant-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhyg_PhkKb1GxFZ81j_NbICFXJ6Yf3Q_HyJyclIPtKxlz0HkfzG2IxZBmNH0kuqKMhMKVDIOBjCk21BtawhMwTi1lWIa2zlj_XZCbh_UwNJKmHG5e2RdW0eJ-yyzop_icXArtg4apBPqpoevOMSpTNVFowh18cIKiD0vq6vsGvQB2pJnJa0jzPgi8FGAZm/s1920/Screenshot%202023-08-07%2019-09-00.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "pthumerian_elder": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/pthumerian_elder_portrait_v2.webp",
+          "alt": "Pthumerian Elder in pale ceremonial vestments wielding his flaming staff",
+          "caption": "Pthumerian Elder — Ancient Archon of Pthumeru",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/pthumerian-elder.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-xBtvV803AYdo9fe61fxxkRr1tjudNsO_7Di2oatU86dMSZ2dtJg1VjZ9CZ5syxlUgCJxk_rtD5peWcAjp3FCJZDGWifRRG0RT2WMelDlPSZMuvUOZLJgByBXfHlcp6Ko6-OyT6faZUs/s1600/Elder.jpg",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252,
+          "label": "Pthumerian Elder"
+        },
+        {
+          "file": "assets/img/characters/cosmic/pthumerian_elder_flame_v2.webp",
+          "alt": "Pthumerian Elder sweeping a blazing lance of fire in the subterranean labyrinth",
+          "caption": "Pthumerian Elder — Living Flame-Staff",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/pthumerian-elder-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDEABQdS9klU6ht8AeSnP-3a-7kgiq0N0peKo67NXbW2PXxbYvwwLgvAD6CE44al8F6YQlPniJSi0zKl7BC8Jy1jeQzOf5CufvbQwZvYPU1jQy7ET7-auElBPQCopCPUB1bLkXecUjzbULfwbOArNg8IRKtYRYgPtcGsEI61N0rFb9j6pcFWAfL3_O0qKS/s1920/Screenshot%202023-12-23%2018-26-17.png",
+          "kind": "screenshot",
+          "position": "54% 44%",
+          "width": 820,
+          "height": 461,
+          "label": "Flame Sorcery"
+        }
+      ]
+    },
+    "keeper_of_the_old_lords": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/keeper_old_lords_portrait_v2.webp",
+          "alt": "Keeper of the Old Lords clad in tall-brimmed Bone Ash armor with curved blade",
+          "caption": "Keeper of the Old Lords — Bone Ash Sentinel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/keeper-of-old-lords.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-v_Ttl5JRvNhNP9SYWuJ7vy-uTJL-UufTVtIwqSi0N8yIsw3auNRN5387WWrzeUaDz_yRs_clkhW6h-EZ8UKIauLMSWaPniv0ghFWwxzV8QFdRKoMhHzPJ2P1gyO8ab1XoKm0bTk5Eak/s1600/Keeper.jpg",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252,
+          "label": "Bone Ash Warden"
+        },
+        {
+          "file": "assets/img/characters/cosmic/keeper_old_lords_flame_v2.webp",
+          "alt": "Keeper of the Old Lords wreathed in crimson fire inside the Pthumerian chalice",
+          "caption": "Keeper of the Old Lords — Ashen Pyromancy",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/08/keeper-of-old-lords-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgr-7Wrss16hxQxUADTMLeysYcVnRbyRbRK9IpE8yhYQ27n94L_XFwDe1mAI8Q8o4cE2Ts_rPtFEOEQvhYpF-KnnngP1bAFva5goYG2qShAhDr_hyphenhyphenQU61tu-Lj86h5QTlGcbJMKdw86C_EgtOJq7TNfI01XIaETvo3qhNYVF1p0rs_RFuj5hrDRXxvpr9T0/s1920/Screenshot%202023-12-19%2022-23-58.png",
+          "kind": "screenshot",
+          "position": "56% 36%",
+          "width": 820,
+          "height": 461,
+          "label": "Ashen Pyromancy"
+        }
+      ]
+    },
+    "watchdog_of_the_old_lords": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/watchdog_of_the_old_lords.webp",
+          "alt": "Watchdog of the Old Lords blazing with volcanic embers in the Pthumerian depths",
+          "caption": "Watchdog of the Old Lords — Pthumeru & Defiled Chalice",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/09/watchdog-of-old-lords-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkrzArYydPxfOfhNbtfOdqNikqJTQB-MSb6Ey83wkwWVR_1vpGJz4c15sZcN6FuGX09qrTDym5fx8rz4eIrS1alj_J-KwkpGlIj5wLsjT_uqz0PqeNLudANFrC7gOHzpIkk9A0NyXMoVHdXS0KvbwH-hKk4Gquawuy0yHz_peFB4VeX-9KSKFuBjYLwsmZ/s1920/Screenshot%202023-08-07%2016-56-52.png",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "bloodletting_beast": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/bloodletting_beast_headed.webp",
+          "alt": "The headed Bloodletting Beast towering in Lower Pthumeru with a crimson cranial wound",
+          "caption": "Bloodletting Beast — Lower Pthumerian Labyrinth (Layer 4)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Bloodletting_Beast",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/74/Bloodborne%E2%84%A2_20150529004036_-_1.jpg/revision/latest?cb=20151013073328",
+          "kind": "screenshot",
+          "position": "50% 34%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "abhorrent_beast_labyrinth": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/abhorrent_beast_labyrinth.webp",
+          "alt": "Abhorrent Beast crackling with storm-blue lightning inside Ailing Loran",
+          "caption": "Abhorrent Beast — Ailing Loran & Lower Loran",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/03/abhorrent-beast-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixLqMGQxkcO8JPm2zU5lLxD3jShPVNfurV8x0hyphenhyphenUuV7Co8XhlWPzXDQdlCMYfHhwSBcg7UeZuwbSzKQ1Y3XbFTg5igG4lhjtxcyeHGrGU6uZKxdYLvy1erMcvqa2r2Tjojkd-9U899fPYUDjh2MDhK4UCHpHnunOgr9PFoJ9WOOA-QrN1T0uTVrknu1iw0/s1920/Screenshot%202023-12-23%2019-40-43.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "loran_darkbeast": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/loran_darkbeast.webp",
+          "alt": "Loran Darkbeast wreathed in blinding blue sparks within the Lower Loran stone arena",
+          "caption": "Loran Darkbeast — Lower Ailing Loran (Layer 3)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Darkbeast",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/cc/Darkbeast_%E2%84%961.png/revision/latest?cb=20180408083427",
+          "kind": "screenshot",
+          "position": "46% 38%",
+          "width": 820,
+          "height": 511
+        }
+      ]
+    },
+    "darkbeast_paarl": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/darkbeast_paarl.webp",
+          "alt": "Darkbeast Paarl unleashing violent azure electricity in the Graveyard of the Darkbeast",
+          "caption": "Darkbeast Paarl — Graveyard of the Darkbeast (Yahar'gul)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Darkbeast",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/ea/Darkbeast_%E2%84%9610.png/revision/latest?cb=20180408083720",
+          "kind": "screenshot",
+          "position": "58% 35%",
+          "width": 820,
+          "height": 679
+        }
+      ]
+    },
+    "cleric_beast": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/cleric_beast.webp",
+          "alt": "Cleric Beast looming across the Great Bridge of Central Yharnam",
+          "caption": "Cleric Beast — Great Bridge (Central Yharnam)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/cleric-beast-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkzgC91jwTJaDYOcqk9Tgxe6x1QqEFInsOcjoyvl__cITb66GD6wsz4Zh4M_n7GyVvfOFIePMGbmLgTGsvvzB5_NFLVtgEbZTCI8B5_zstZ8gQHk1oIaqNTo05AlM-7ilooiQ7xbdJFtkUIAwv3mI5JPDQfAKYXtPTPaDaugrYYMnrW0kFW4Vpw0xpFfzl/s1920/Screenshot%202023-12-17%2016-29-37.png",
+          "kind": "screenshot",
+          "position": "50% 32%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "blood_starved_beast": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/blood_starved_beast.webp",
+          "alt": "Blood-starved Beast lunging through the ruined nave of Old Yharnam",
+          "caption": "Blood-starved Beast — Church of the Good Chalice (Old Yharnam)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/blood-starved-beast-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfKq3O86culFG1GRhQ069hu8ib_0GQ6wQdWLwAKrFq0Ihz78oWWBk43ZGikMUNsG5MuijrmqLLKq7SM6KWLyMCCquQkR10OqCayz_pTZdIGk7g5nujoqGyXP-VhV88E6SpF9g_sJwGuMWovRrEAU00UhFFeSGo6Kx2DXewWT3zicu-F2V0d3xFxNSbpttY/s1920/Screenshot%202023-12-16%2017-45-39.png",
+          "kind": "screenshot",
+          "position": "50% 38%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "witch_of_hemwick": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/witch_hemwick_portrait_v2.webp",
+          "alt": "The Witch of Hemwick hunched beneath a grotesque cloak encrusted with harvested eyeballs",
+          "caption": "The Witch of Hemwick — Eyeball-Harvester of Witch's Abode",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/hemwick-witch.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjb6AIa3WYmbwELfxyVvAsWCV3DQdQCu2CizHuivscNoV-lvoAWQ1qJAFUZI1nUp_iUipnNyKTvIZtTZq_A7GZO73Yq-0mn2WvRk8Sa68ir3eOXKFeTvleBA4911yzZzdKtr7IMS-bAaiU/s1600/Witch_of_Hemwick.jpg",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 252,
+          "height": 252,
+          "label": "The Witch"
+        },
+        {
+          "file": "assets/img/characters/cosmic/witch_hemwick_abode_v2.webp",
+          "alt": "The Witch of Hemwick channeling arcane light inside Witch's Abode",
+          "caption": "The Witch of Hemwick — Witch's Abode",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/the-witch-of-hemwick-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcvQ5lhKzHblFJ8PKxC4vu7QocXBgZZX5430_8vgX7ZWTkXYuRYq5Pex4OaTIcSD3sbxE3gGQeVry29UcRdeHhf1xccIeZ3J55eeBT89fGVh-0eIzF-uC56nB_fIdkx9JIwtRJqF3UeIbybHrBOJsrsSVJPGP0eE1bZJgBCpAJlQFZKXrnY0NjDLFdaopR/s1920/Screenshot%202023-12-17%2017-21-41.png",
+          "kind": "screenshot",
+          "position": "54% 48%",
+          "width": 820,
+          "height": 461,
+          "label": "Witch's Abode"
+        }
+      ]
+    },
+    "shadow_of_yharnam": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/shadow_yharnam_trio_v2.webp",
+          "alt": "The three hooded Shadows of Yharnam advancing together through the Forbidden Grave",
+          "caption": "Shadow of Yharnam — Forbidden Grave",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/08/shadow-of-yharnam-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOECk4vs8nixW19QMAN52Yk8Svi8z7ahKb2DwheV_gSgm_xzvzBzn9usJVabqjKajzIzHnkIl2Fyp3_c3hNWvh6WlJXdrP_42iMUlHL5D_oaPY5L2IR0efl95ajhgO_je3q8UH7FV4TJzN70I2mlT1SjGje9uP8PAP46hXUqMKFs5nDZ9ftZlUch0x0zGc/s1920/Screenshot%202023-05-13%2022-08-21.png",
+          "kind": "screenshot",
+          "position": "46% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "The Three Shadows"
+        },
+        {
+          "file": "assets/img/characters/cosmic/shadow_of_yharnam_serpent.webp",
+          "alt": "A Shadow of Yharnam erupting with writhing abyssal serpents from beneath its hood",
+          "caption": "Shadow of Yharnam — Serpent Phase",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Shadow_of_Yharnam",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/ec/Bloodborne%E2%84%A2_20151014075720.png/revision/latest?cb=20151014064655",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 807,
+          "height": 820,
+          "label": "Serpent Phase"
+        }
+      ]
+    },
+    "the_one_reborn": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/the_one_reborn_v2.webp",
+          "alt": "The One Reborn raising its towering necrotic torso beneath the Blood Moon of Advent Plaza",
+          "caption": "The One Reborn — Advent Plaza (Yahar'gul, Unseen Village)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/the-one-reborn-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkw4knUz-R0-4WW_oCEtsibwGYttrhgjX1wMnmrY7nDvMwxPxSAKfVosYp91a2leAKmGw0TxD0AR3C70mMpnNWrjRf4rJlgqd4z5k8GQRbJmEZLkZAEl90X_EXtKDiF-1ZTqVcJ40jjfOgErNRxy04qdoYVxLhvPTVhxnIXB3EyP4MlhOF60Rv3-CSS0si/s1920/Screenshot%202023-12-21%2016-25-40.png",
+          "kind": "screenshot",
+          "position": "52% 40%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "undead_giant": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/undead_giant_blades.webp",
+          "alt": "Undead Giant grafted with twin curved blades in the Pthumerian Labyrinth",
+          "caption": "Undead Giant — Twin Curved Blades Variant",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/10/undead-giant-twin-curved-blades-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJKuMie3NPgSfY2KbGGhVzXecosykZtmOgFCiaGofqIeODJGz3NXAhfga7S7LfnFQNvyA0mc1IGgGjjOA3w-hNRRYzVcOAbi4qtqWpTfqYN57HdDlFlAmN5MqAFaXhvATwqJHE1A0rsybEflXLtbmQ-GDT1Lz1DG1vuqrSgHud3QjBH3jZeJ9q0pa_8dpy/s1920/Screenshot%202023-12-22%2019-27-50.png",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "Curved Blades"
+        },
+        {
+          "file": "assets/img/characters/cosmic/undead_giant_club.webp",
+          "alt": "Undead Giant dragging chains, iron club, and hook across Lower Pthumeru",
+          "caption": "Undead Giant — Club & Hook Variant",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/11/undead-giant-club-and-hook-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiilMQqT0ok_ev6CrgSTDgSaCy8c0I9Tza2dvphx0lOcf0nr5PuancoPMVde1l6Vagsv51p1y9_jgeNNnF8wmmlB-ePFTfkaV02vm6ZghCUEh_OALeCS-vGBHn_rD09Rs3Nh7_Tp4eSZLrF4wO_-HM8m8N-t9lzrM-qJwuvvsJbbUo1GIRVobOaIdD8Qf7R/s1920/Screenshot%202023-12-23%2014-46-51.png",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "Club & Hook"
+        }
+      ]
+    },
+    "merciless_watchers": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/merciless_watchers_trio.webp",
+          "alt": "The Merciless Watchers guarding the seals of the Pthumerian Labyrinth",
+          "caption": "Merciless Watchers — Custodians of the Old Labyrinth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/10/merciless-watchers-watcher-chieftain.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcCbITpVW-KeSM7ujBMzkruxih05kFMMwtwE1QnD1H6Uv8e0NQ98P6l2TuaCSGncxfvdinwsP-5_X8Htkb0vTwN97HKImdIakXtnSs18RQ0PhQIJzIfe687j_JRmD9ujFptPHKdH-g8uh0/s1600/merciless_watchers.png",
+          "kind": "screenshot",
+          "position": "50% 34%",
+          "width": 252,
+          "height": 252,
+          "label": "Merciless Watchers"
+        },
+        {
+          "file": "assets/img/characters/cosmic/watcher_chieftain.webp",
+          "alt": "Watcher Chieftain hefting a massive club and brass lantern in the labyrinth",
+          "caption": "Watcher Chieftain — Pthumeru & Hintertomb",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/watcher-chieftain-club-lantern.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUPlS5Rcz1yrhxlfymEKsi2AUBXJaOpZKPqOHySac91BKrcgKxk3NuQbvGguID0OLITjhPvOkAAZ6e_dK0YX8amSslb0semOGTjFndT4aO8v6_LORjv9myJNjcq3VYyfzrUmdyHIX_ayQ/s1600/Watcher+Chieftain+%2528Club+%2526+Lantern%2529.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 300,
+          "height": 300,
+          "label": "Watcher Chieftain"
+        }
+      ]
+    },
+    "forgotten_madman": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/forgotten_madman_lhb.webp",
+          "alt": "Forgotten Madman sweeping his arcane-infused Ludwig's Holy Blade in Lower Hintertomb",
+          "caption": "Forgotten Madman — Lower Hintertomb Labyrinth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/08/forgotten-madman-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcr89YiCAJ7tfmztKy3RuMHtsKpXt7G-YyqoR3QVQBFy7IPLnqXK2Pcy6i_P11c0b6vaRebFZv9CR_XBXiYWoLj4TQB_c3j8TIK0yKUDUsnhM7tVOkZnbEvFDD-X9VyEAOz7YU8mgv-bKQJsS_AKOqIb9h1kqnuig8V0Msq2s4hh7XwjarH5n2TlBa1dt9/s1920/Screenshot%202023-12-23%2016-33-38.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Forgotten Madman"
+        },
+        {
+          "file": "assets/img/characters/cosmic/forgotten_madman_portrait.webp",
+          "alt": "Close view of the Forgotten Madman in tentacle-wrapped Madman Garb",
+          "caption": "Forgotten Madman — Lost Tomb Prospector",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Forgotten_Madman",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/79/Forgotten_Madman_%E2%84%961.png/revision/latest?cb=20170910154046",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 810,
+          "label": "Madman Garb"
+        }
+      ]
+    },
+    "beast_possessed_soul": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/beast_possessed_soul.webp",
+          "alt": "The horned pyrokinetic Beast-possessed Soul lurking in the workshop shaft and Pthumeru",
+          "caption": "Beast-possessed Soul — Central Pthumeru & Lower Cathedral Ward",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/beast-possessed-soul.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ5wW3qXwIDjrKNq1Z8gTRytA_0Zp-EnMXZnUK5V7Gkrly9PbWEyma7KBxdxDBq-OyRtC5tFlQvaUWBwd_3vA1PSzzCx9FwBgXBe_tOmL7_S6NJ7Sx0OpVXYqSFQzenvGzOO_rJCQzmJ8/s1600/Beast-possessed+Soul.png",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "brainsucker": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/brainsucker.webp",
+          "alt": "A Brainsucker clad in tattered Choir robes lurking in Upper Cathedral Ward and Isz",
+          "caption": "Brainsucker — Upper Cathedral Ward & Great Isz",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/brainsucker.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjZvJyO1WEnCkruz8s_bOSJskk285Rg5Hn8brup5wtmZMo6O8LYL-dkl7-7bJqyVWU2LtJ1QGp1dXB8IGrxd0AvLIhWchOtW6wOY-EHQq7Z-EK-_v2QKS_LiN_BFAOw6FqvNzga7nEpRo/s1600/Brainsucker+01.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "snatchers_kidnappers": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/snatcher_render_v2.webp",
+          "alt": "A towering Yahar'gul Snatcher hefting a bloodstained sack over its shoulder",
+          "caption": "Snatcher (Kidnapper) — Hypogean Gaol & Yahar'gul",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/kidnapper.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqvjQNnbiZgylkUrekGC4mh3P_IB6rnHpgSwB5pImZ5BFNynmj8RnpmhfRwxOC6-P6yR50_DWs1KeM-UERU5XPUD16efvgi4L8f8f_ScNAEtNJNFhyi_rWCoVXyJvefLfRkO8V1jHHfQ4/s1600/Kidnapper.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 300,
+          "height": 300,
+          "label": "Snatcher"
+        },
+        {
+          "file": "assets/img/characters/cosmic/snatcher_alley_v2.webp",
+          "alt": "A Yahar'gul Snatcher silhouetted beneath the sunset skyline of Cathedral Ward",
+          "caption": "Snatcher — Cathedral Ward Prowl",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/kidnapper.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5L-DxYv6Uwt3FHH0YuCldYmbzTJG0Z1YEF6IwY3R65VwfOq9yr8lhZpsjmtNRzu7Mr-nDI7HqZiZ-lvLSBpnLv3AHI9SP4WLGGOwniL7OcEWBOw3m_IM5CXFh7J_x9bMQjppJkvET7zSa/s1600/04.png",
+          "kind": "screenshot",
+          "position": "50% 36%",
+          "width": 820,
+          "height": 461,
+          "label": "Cathedral Ward"
+        }
+      ]
+    },
+    "chime_maidens": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/chime_maidens.webp",
+          "alt": "A Bell-Ringing Woman (Chime Maiden) tolling her Sinister Bell in Yahar'gul",
+          "caption": "Bell-Ringing Woman (Chime Maiden) — Yahar'gul & Nightmare Realms",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/chime-maiden.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_Yu79uAXH6eUkhDpuXPkrftHgsmjUCxYumdL-VJjzVmGl3hdpcFU8HfBWBTo6u8R3GPwdMa-MddfFuiCUXu4EKQ9YaYUeLtjau9I8lbHWnO9SF_ZTRCOx47DnfS2mUT0oPaG6fRG_6hA/s1600/Bell+Ringer+01.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "silverbeasts_of_loran": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/loran_silverbeast_v2.webp",
+          "alt": "A torch-bearing Loran Silverbeast hunching forward with silver fur and claws",
+          "caption": "Loran Silverbeast — Nightmare Frontier & Ailing Loran",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/loran-silverbeast.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcGHyUe1M6TZtJzWy40EXxdyWeaaMPbWlt0Jxyinm02qgdD5Mb2yHwCO5Zv7MWdGJJ8y7e9dG9dYESWrYLRAl7rqpWvGMSJcIGYNW5GGS18Y70OBMfHBmSBwxkXFMQpkkXM-loIuTMKmA/s1600/Loran_Silverbeast.jpg",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "labyrinth_warriors": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/labyrinth_madman_corpse.webp",
+          "alt": "A shrieking Labyrinth Madman swinging a wrapped corpse in deep Pthumeru",
+          "caption": "Labyrinth Madman — Corpse-Wielding Shrieker",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/labyrinth-madman-corpse.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHsZXkzTunMGbV6f6zxnPJOUM9rAVakjuUaKKHEcK2Shw6Z_xJ2KCHiijY-vfvJXYCPyncWE-1X0yXWG66mlug8QuxvbA6vs4t1cB1ZVt1h78AXiozZz1oTBDxjpOHCTQizlBplJJ4iPU/s1600/Labyrinth+Madman+%2528Corpse%2529.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 300,
+          "height": 300,
+          "label": "Labyrinth Madman"
+        },
+        {
+          "file": "assets/img/characters/cosmic/labyrinth_sage_sickles.webp",
+          "alt": "A frenzied Labyrinth Sage charging with twin curved sickles",
+          "caption": "Labyrinth Sage — Twin Sickles",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/labyrinth-madman-twin-sickles.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjajTP1oIoK-bJCrAsQ2rdkupcfdnYOEzEwaZOh8QBjNWyGKxCZQ6AAW0OBE1qEP-moCENDXHzXwYwUND7MJmb6gGDHN1uDum6lVbyib2NxlPwcdH8En3S6SzKv8yObGs9mOcviDVceUXc/s1600/Labyrinth+Madman+%2528Twin+Sickles%2529.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 300,
+          "height": 300,
+          "label": "Labyrinth Sage"
+        }
+      ]
+    },
+    "maneater_boar_boss": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/maneater_boar_render_v2.webp",
+          "alt": "A bloated, tusked Maneater Boar covered in dark bristles",
+          "caption": "Maneater Boar — Great Aqueduct & Pthumeru Chalices",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/maneater-boar.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSzLw6znDIdnZc-cbdqi_E7ZQ0S4spm-p0PwOzC2OwsQv__pZ9KndNlKlFmB5em1FnDnpL47Pq4HWioI7jB9ALzopUHUQMVnPRK_21kpo-wRRseXrWUPsF74tEsKHsv3M2Er5PrMvRR7Q/s1600/Maneater+Boar.png",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 300,
+          "height": 300,
+          "label": "Maneater Boar"
+        },
+        {
+          "file": "assets/img/characters/cosmic/maneater_boar_eyes_v2.webp",
+          "alt": "A grotesque multi-eyed Maneater Boar prowling Mergo's Loft",
+          "caption": "Maneater Boar — Nightmare Multi-Eyed Variant",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/maneater-boar.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdardGivLDf7Lv8JpdzkJHogCNRTI-FthN2KsXg5qwCDehxt6jCy9zEXJFs7_WBOQ3Y2ZLmUVYvqTzr3ls69xIBob4z-tXavehDfLmyqdjM4uk3ng02wvfdVC166H5AxzO5LchlxKtSfM/s1600/Maneater+Boar+02.png",
+          "kind": "screenshot",
+          "position": "58% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Nightmare Variant"
+        }
+      ]
+    },
+    "hemwick_mad_ones": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/hemwick_mad_one_v2.webp",
+          "alt": "A gaunt, sickle-wielding Mad One conjured in Hemwick Charnel Lane and Chalice rites",
+          "caption": "Mad One — Witch's Abode & High-Insight Hemwick",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/mad-one.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtg7nyHQeO1n2uZWYQwTveqyNVrimg2aQn2guMnN1gWvmnoSDlBZTG1WUNJTCm8W_M8hjhx6eivB9WGujwe7hawMuKiQR6Jn0k6BmbaScDAjnri3c4u6c4O5CMS3-T5Lj9cUolx796Tps/s1600/Mad+One.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "pthumeru_ihyll_royal_guards": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/pthumeru_ihyll_royal_guards.webp",
+          "alt": "A silver-mailed Pthumeru Ihyll Royal Guard (Labyrinth Warrior) wielding a greatsword",
+          "caption": "Royal Guard of Pthumeru Ihyll — Great Pthumeru Ihyll",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/labyrinth-warrior-greatsword.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSJIg9UOhgboJ7gCFMxHIg91yKMAQJDZIDYctai0TwFg6vXhsinYevtykNnA1xHzt1IMq5gmvJ15mo_LJ0CO_pw0M4OBmPgLthBUW_INjTWGPz0YrUcWTCqxdmI5fkng1aVZeepnyebyA/s1600/Labyrinth+Warrior+%2528Greatsword%2529.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "labyrinth_ritekeepers": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/labyrinth_ritekeeper_v2.webp",
+          "alt": "A Pthumerian Labyrinth Ritekeeper draped in skulls and ceremonial shrouds",
+          "caption": "Labyrinth Ritekeeper — Deep Pthumeru & Loran Chalices",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/labyrinth-ritekeeper.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiE-d5_QDwks_swrSpIEkedgfvQ6yi4q_DaUlTd2VHcsWpvq33D8FUztW5QzAhWKaQk1j3hxVeNVhlSpXuuVxw2SJrBVLi8h9p-aOw-2sMoDKkn7xrBWr_dl9pGPFaHSnr8iVFWi1_-jI/s1600/Labyrinth+Ritekeeper.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "degenerate_beast_cut": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/degenerate_beast_cut.webp",
+          "alt": "The Beast Caryll Rune symbolizing latent human degeneracy (NpcName #101000)",
+          "caption": "Represented by the Beast Caryll Rune (Archived FMG #101000)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/beast.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCx-c9X14OR3W45Myyt3FPd_r8CnLF2Cb_cggeFWfd081k8_tqD8IulCuFsZmWk4of94MuGl_wscnt34Sv-ac3u5dkvABXcVW3yImdpgZx6GKFXyzIDU1NdMXGrsGovRIVGZOg6HQhLp8/s1600/Beast_big.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "headless_bloodletting_beast": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/headless_bloodletting_beast.webp",
+          "alt": "The decapitated Headless Bloodletting Beast with a monstrous centipede parasite erupting from its neck",
+          "caption": "Headless Bloodletting Beast — Great Pthumeru Ihyll (Layer 2)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Bloodletting_Beast",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/d/db/Bloodborne%E2%84%A2_20151022093234-2.jpg/revision/latest?cb=20151022153629",
+          "kind": "screenshot",
+          "position": "52% 40%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "madmans_escort": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/madmans_escort_v2.webp",
+          "alt": "Madman's Escort aiming his rifle amidst the candlelit stones of Lower Hintertomb",
+          "caption": "Madman's Escort — Lower Hintertomb Labyrinth (Layer 2)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/08/forgotten-madman-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnCDqXAu1GzxS99YWXzyy-2bZ8P9zksm2M4FgtzKd4345mHJAYKX9F7bfrtGqsnvB3SqZVWqccks6qJY1uoQ5N-Oy_qo6cl56IgzefTQ-2P4y8kXLL3MJMEAtewP-E3P-jWLMCSU4MDU3MpVFl1iZUyU7nCT3sw-nh6gtVTNVfc8NARyci8kzdUNL-r5AD/s1920/Screenshot%202023-12-23%2016-38-46.png",
+          "kind": "screenshot",
+          "position": "48% 36%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "loran_cleric_beastmen": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/loran_cleric_beastmen.webp",
+          "alt": "A towering horned Loran Cleric clutching a blazing ceremonial staff in Ailing Loran",
+          "caption": "Loran Cleric — Ailing Loran & Lower Loran",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/loran-cleric.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBVwaI_nZVeE915fjNYgHwxXHW0XEO2KdQjmFRnE-P3JW-RnXmZzYd_dgLv6n86G4d8r3ZidxvAcatryzBTqIuLAYbQqDRDls3GfJ9l8lmU0OWiXFJW7r4YquZn8Mdfzyopv3-FQLh5FI/s1600/Loran+Cleric.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "evil_labyrinth_spirit": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/evil_labyrinth_spirit_v2.webp",
+          "alt": "A pale, translucent Evil Labyrinth Spirit brandishing a jagged knife",
+          "caption": "Evil Labyrinth Spirit — Vengeful Pthumerian Phantom",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/evil-labyrinth-spirit.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwuwfdExs6SOdm6NMwy9y2cy0bGFDoXPUFJfSSIQShIc2j_g-ekm-Hk3JrFzK9VnRFFQPo787lju_d88behW2xlc08mhQ5VSV9TXD1NDi6oO4rIUJoqZl57vQMQnN6KSXnOIpTjXsGkys/s1600/Evil+Labyrinth+Spirit.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "labyrinth_mole": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/labyrinth_mole.webp",
+          "alt": "The pallid, eyeless Labyrinth Mole burrowing through Lower Hintertomb trenches",
+          "caption": "Labyrinth Mole — Lower Hintertomb Subterranean Organism",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/10/labyrinth-mole.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvf5GvRO2cPrGwP-6zUd1YO0jbLtNwUnoP249XsfITqdGL0w7RaDgtJy0dlYGSWwE9vSjJlQXLo6InotzCaAsHYQbx5FTHpPlG2fRuhiiG-o_bE4OW-pjR5BvmH_J39LLJGvdeI23wfT4/s1600/Hole+Digger.png",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "giant_lost_child_boulder_thrower": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/giant_lost_child.webp",
+          "alt": "A towering Giant Lost Child hoisting a boulder in the Nightmare Frontier",
+          "caption": "Giant Lost Child — Nightmare Frontier & Mergo's Loft",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/giant-lost-child.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNQatpA9HLAnXFSIgJsMc5J03qvxlMR9-E11i6gn8zzsZ-dKKR0CQpJolvKflYw3amboGWd_a9ZgOtCXM-rIgtS-erMeYUjhWHYFru0EYEtM9Z7_OHv6lprxSwCFtpDy9DuDVXjl51GCA/s1600/Giant+Lost+Child.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "keepers_hunting_dogs_and_scorpions": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/keepers_hunting_dog.webp",
+          "alt": "A horned, ember-breathing Keeper's Hunting Dog stalking the Pthumerian Labyrinth",
+          "caption": "Keeper's Hunting Dog — Pthumeru & Defiled Chalices",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/keepers-hunting-dog.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGhA31Vjxhm1Zgusc0gNJ6UIb8QZzxq7T1crn8q56aUC8TBLnuHPJ5-BL-lzaEzbMxYNlgKzswmPqho3OP98t-OYPQJ8Cm0GMo863HGe1DOVo3k6lwv8TVIXZ9Uw-kzX2d9VnrEifyeps/s1600/Keeper%2527s+Hunting+Dog.png",
+          "kind": "screenshot",
+          "position": "50% 44%",
+          "width": 300,
+          "height": 300,
+          "label": "Keeper's Hunting Dog"
+        },
+        {
+          "file": "assets/img/characters/cosmic/gravekeeper_scorpion.webp",
+          "alt": "A glossy black Gravekeeper Scorpion lurking in Hintertomb and Pthumeru oil pools",
+          "caption": "Labyrinth Scorpion (Gravekeeper Scorpion) — Deep Chalices",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/gravekeeper-scorpion.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgv3tNF4v6VZ8zWGBA7iLoCNsVZw8gnasuZBkClGEN3WJLdI4IYowuFLUFLC9X76QjkYcxzz3LD0qekvkxjmo2JqLLpGClQHwxbEs2wTk24vLasDcK-IZGtrBa7naEEXsAOdI5nvYSZ6JQ/s1600/Gravekeeper+Scorpion.png",
+          "kind": "screenshot",
+          "position": "50% 48%",
+          "width": 300,
+          "height": 300,
+          "label": "Labyrinth Scorpion"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Bloodborne Regions Media Catalog",
+    "policy": "Authentic Bloodborne and The Old Hunters in-game screenshots only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "hunters_dream": {
+      "images": [
+        {
+          "file": "assets/img/places/hunters_dream_workshop.webp",
+          "alt": "Moonlit cobblestone courtyard and wooden Workshop of the Hunter's Dream beneath a towering pale moon and silver mist in Bloodborne",
+          "caption": "The Hunter's Dream Workshop nestled among moss-grown Awakening Headstones beneath the watchful Pale Moon.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Hunter%27s_Dream",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/6/65/Image-bloodborne-screen-36d.jpg/revision/latest?cb=20150320151427",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Dream Workshop",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/hunters_dream_meadow.webp",
+          "alt": "Field of white flowers and hunter graves spreading beneath the colossal gnarled Great Tree of the Hunter's Dream in Bloodborne",
+          "caption": "The tranquil white-flower meadow and colossal Great Tree behind the Workshop's iron gate, where Gehrman awaits the Hunt's end.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Hunter%27s_Dream",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/35/Bloodborne_2015080201ehshx.jpg/revision/latest?cb=20180314041143",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Lumenflower Meadow",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "central_yharnam": {
+      "images": [
+        {
+          "file": "assets/img/places/central_yharnam_spires.webp",
+          "alt": "Silhouetted Victorian Gothic spires and wrought-iron railings of Central Yharnam against a golden-amber setting sun in Bloodborne",
+          "caption": "Central Yharnam's jagged Gothic skyline and iron-fenced plazas silhouetted against the dying twilight of the Night of the Hunt.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Central_Yharnam",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/b/bf/Bloodborne%E2%84%A2_20151011165419.jpg/revision/latest?cb=20151013083231",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Gothic Spires at Dusk",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/central_yharnam_great_bridge.webp",
+          "alt": "Statue-lined stone viaduct of the Great Bridge spanning misty Yharnam toward the sealed towers of Cathedral Ward in Bloodborne",
+          "caption": "The monumental Great Bridge linking Central Yharnam to Cathedral Ward—sealed by the Healing Church when the Hunt begins.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Great_Bridge",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/5/5c/CmrpRmXUsAYxis6.jpg/revision/latest?cb=20180702023408",
+          "kind": "screenshot",
+          "width": 1200,
+          "height": 674,
+          "label": "The Great Bridge",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "cathedral_ward": {
+      "images": [
+        {
+          "file": "assets/img/places/cathedral_ward_plaza.webp",
+          "alt": "Moonlit circular limestone plaza, ornate central monument, and wrought-iron gates of Cathedral Ward in Bloodborne",
+          "caption": "The circular limestone plaza and wrought-iron precincts of Cathedral Ward ascending from Oedon Chapel toward the Church's seat.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Cathedral_Ward",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/8/8f/Bloodborne%E2%84%A2_20151010140057.jpg/revision/latest?cb=20151013084104",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Cathedral Plaza",
+          "position": "50% 44%"
+        },
+        {
+          "file": "assets/img/places/cathedral_ward_grand_cathedral.webp",
+          "alt": "Soaring vaulted nave and candlelit gilded altar inside the Grand Cathedral of Cathedral Ward in Bloodborne",
+          "caption": "The Grand Cathedral's vaulted nave and sacred altar, where Vicar Amelia prays before First Vicar Laurence's fractured skull.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Grand_Cathedral",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/1/19/Bloodborne%E2%84%A2_20151013010910.jpg/revision/latest?cb=20151013164245",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Grand Cathedral",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "healing_church_workshop_and_old_workshop": {
+      "images": [
+        {
+          "file": "assets/img/places/healing_church_workshop_tower.webp",
+          "alt": "Soaring stone keep and steep Gothic spire of the Healing Church Workshop rising above misty rooftops in Bloodborne",
+          "caption": "The vertical stone keep of the Healing Church Workshop rising above Oedon Chapel toward the sealed gate of Upper Cathedral Ward.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Healing_Church_Workshop",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/a/af/Healing_Church_Workshop_%E2%84%964.png/revision/latest?cb=20180403054645",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Healing Church Workshop",
+          "position": "50% 44%"
+        },
+        {
+          "file": "assets/img/places/abandoned_old_workshop.webp",
+          "alt": "Silent, mist-shrouded stone courtyard of the Abandoned Old Workshop hidden beneath Cathedral Ward in Bloodborne",
+          "caption": "The silent, dust-mantled Abandoned Old Workshop suspended below Cathedral Ward—the waking-world original mirrored by the Hunter's Dream.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Abandoned_Old_Workshop",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/e5/Image_bloodborne-57b.jpg/revision/latest?cb=20151213101526",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Abandoned Old Workshop",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "old_yharnam": {
+      "images": [
+        {
+          "file": "assets/img/places/old_yharnam_gorge.webp",
+          "alt": "Djura's towering stone clocktower rising above smoldering ash fires and ruined rooftops in Old Yharnam in Bloodborne",
+          "caption": "Smoldering pyres and ash-drifted rooftops in the valley gorge of Old Yharnam beneath Retired Hunter Djura's watchful clocktower.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Old_Yharnam",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/e3/Old_Yharnam_%E2%84%961.png/revision/latest?cb=20180403050527",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Scorched Gorge & Tower",
+          "position": "50% 44%"
+        },
+        {
+          "file": "assets/img/places/old_yharnam_crucifixion_nave.webp",
+          "alt": "Shafts of pale light piercing smoke inside Old Yharnam's ruined nave around a suspended beast carcass in Bloodborne",
+          "caption": "Smoke-filtered shafts of light illuminating the ruined church nave where hooded beasts gather beneath a crucified carcass.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Old_Yharnam",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/0a/Thirsty_beast_chained.jpg/revision/latest?cb=20140926160217",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Crucifixion Nave",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "hemwick_charnel_lane": {
+      "images": [
+        {
+          "file": "assets/img/places/hemwick_charnel_ridge.webp",
+          "alt": "Misty rural cemetery slopes, gnarled trees, and crooked wooden barns of Hemwick Charnel Lane in Bloodborne",
+          "caption": "Crooked charnel barns, bone-ash kilns, and windswept graves climbing the misty ridges west of Cathedral Ward.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Hemwick_Charnel_Lane",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/6/69/Fields_2.jpg/revision/latest?cb=20140815161814",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Ossuary Ridge",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/hemwick_witch_abode.webp",
+          "alt": "Cold moonlit cellar of the Witch's Abode showing hanging chains and a bound hunter beside stone beams in Bloodborne",
+          "caption": "The subterranean cellar beneath the Witch's Abode, where Caryll's Rune Workshop Tool rests in the grasp of a bound hunter.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Witch%27s_Abode",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/b/b3/Witch%27s_Abode_%E2%84%961.png/revision/latest?cb=20180402153148",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Witch's Abode",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "yahargul_unseen_village": {
+      "images": [
+        {
+          "file": "assets/img/places/yahargul_paleblood_sky.webp",
+          "alt": "Stone viaduct bridge and Gothic spires of Yahar'gul silhouetted against a livid violet and crimson Paleblood sky in Bloodborne",
+          "caption": "Yahar'gul's stone arches and cathedral towers unveiled beneath the livid Paleblood sky after Rom's arcane veil shatters.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Yahar%27gul,_Unseen_Village",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/f/f1/Bloodborne%E2%84%A2_20151009214830.jpg/revision/latest?cb=20151013083439",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Paleblood Sky",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/yahargul_hypogean_gaol.webp",
+          "alt": "Blue moonlit avenue, wrought-iron carriage, and towering cathedral facade of Hypogean Gaol in Bloodborne",
+          "caption": "The shadowed streets and prison cathedral of Hypogean Gaol as seen by abducted hunters prior to the Crimson Blood Moon.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Hypogean_Gaol",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/5/5d/Hypogean_Gaol_%E2%84%9610.png/revision/latest?cb=20180403211818",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Hypogean Gaol",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "forbidden_woods": {
+      "images": [
+        {
+          "file": "assets/img/places/forbidden_woods_windmill.webp",
+          "alt": "Timber-framed windmill tower and trap-rigged woodland shanties shrouded in nocturnal fog in the Forbidden Woods in Bloodborne",
+          "caption": "The gear-grinding windmill observatory and fog-bound village rising from the wooded gorge along the secret descent to Byrgenwerth.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Forbidden_Woods",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/75/Forbidden_Woods_%E2%84%9616.png/revision/latest?cb=20180408051438",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Windmill Settlement",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/forbidden_woods_grave.webp",
+          "alt": "Misty sunken stone ruins of the Forbidden Grave as the three cloaked Shadows of Yharnam emerge from the fog in Bloodborne",
+          "caption": "The mist-choked sunken graveyard at the bottom of the Serpent Morass, patrolled by the three cloaked Shadows of Yharnam.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Forbidden_Grave",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/08/Bloodborne%E2%84%A2_20151013230535.jpg/revision/latest?cb=20151013213934",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Forbidden Grave",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "forsaken_castle_cainhurst": {
+      "images": [
+        {
+          "file": "assets/img/places/cainhurst_courtyard.webp",
+          "alt": "Snow-draped Gothic courtyard, frozen statues, and towering keep of Forsaken Castle Cainhurst by night in Bloodborne",
+          "caption": "The snow-locked outer courtyard and iron gates of Forsaken Castle Cainhurst, frozen in mourning since the Executioners' raid.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Forsaken_Cainhurst_Castle",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/f/ff/Image_bloodborne-60d.jpg/revision/latest?cb=20151218070409",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Frozen Courtyard",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/cainhurst_grand_hall.webp",
+          "alt": "Candlelit crimson-carpeted grand staircase, marble statues, and hanging chandeliers inside Forsaken Castle Cainhurst in Bloodborne",
+          "caption": "Opulent candlelit galleries and marble-flanked staircases inside the Vileblood aristocracy's abandoned island fortress.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Forsaken_Cainhurst_Castle",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/4b/Image_bloodborne-46b.jpg/revision/latest?cb=20150622051836",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Grand Staircase",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "byrgenwerth": {
+      "images": [
+        {
+          "file": "assets/img/places/byrgenwerth_observatory.webp",
+          "alt": "Domed stone Observatory Rotunda and classical statue of Byrgenwerth College framed against a cold midnight sky in Bloodborne",
+          "caption": "The domed Observatory Rotunda of Byrgenwerth College overlooking the lakeside grounds where Master Willem pondered internal eyes.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Byrgenwerth",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/31/Bloodborne%E2%84%A2_20151017214118.jpg/revision/latest?cb=20151017204047",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Byrgenwerth",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/byrgenwerth_moonside_lake.webp",
+          "alt": "Infinite mirror-flat silver surface of Moonside Lake with the veiled apparition of Queen Yharnam in Bloodborne",
+          "caption": "The endless, horizonless mirror of Moonside Lake—an arcane bulwark of water veiling Yharnam's rituals until Rom is slain.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Moonside_Lake",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/c7/Yharnam%2C_Pthumerian_Queen_%E2%84%964.png/revision/latest?cb=20170927130504",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Moonside Lake",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "upper_cathedral_ward": {
+      "images": [
+        {
+          "file": "assets/img/places/upper_cathedral_ward_orphanage.webp",
+          "alt": "Fog-shrouded stone facade of the Orphanage in Upper Cathedral Ward lit by warm lanterns under a violet night sky in Bloodborne",
+          "caption": "The fog-drenched Orphanage of Upper Cathedral Ward, secluded acropolis where the Choir bred unseen cosmic thinkers.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Upper_Cathedral_Ward",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/b/b3/Bloodborne%E2%84%A2_20151011103100.jpg/revision/latest?cb=20151013083828",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Orphanage",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/upper_cathedral_ward_altar.webp",
+          "alt": "Flooded subterranean cavern of the Altar of Despair illuminated by a vertical shaft of pale light over the glowing altar in Bloodborne",
+          "caption": "The flooded subterranean grotto beneath the Grand Cathedral where Ebrietas kneels before the time-reversing Altar of Despair.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/altar-of-despair.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMduEU6zHvP_vX_sqyXNBrkl0JFnRyy9NYKt15xD4f5LrO1teIzk9Cs3O4oX6GP7I8urj2VTC9XkkkzzdbxTJHbNNbFs3tT4c-i2AslHHOVUMhiCeeu1yKj9m20trk4N7PG0701iUuqO4/s1600/Altar+of+Despair.png",
+          "kind": "screenshot",
+          "width": 1024,
+          "height": 576,
+          "label": "Altar of Despair",
+          "position": "50% 56%"
+        }
+      ]
+    },
+    "lecture_building": {
+      "images": [
+        {
+          "file": "assets/img/places/lecture_building_amphitheater.webp",
+          "alt": "Wrought-iron chandelier suspended over tiered wooden lecture seating bathed in pale Nightmare mist inside the Lecture Building in Bloodborne",
+          "caption": "An academic amphitheater torn from Byrgenwerth and set adrift within the Nightmare's swirling grey void.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Lecture_Building",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/09/Lecture_Building_2nd_Floor_%E2%84%961.png/revision/latest?cb=20171007132818",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Lecture Amphitheater",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/lecture_building_2f_study.webp",
+          "alt": "Amber-lit wooden bookshelves and glass specimen jars lining the upper study hall of the Lecture Building in Bloodborne",
+          "caption": "Specimen-lined research tables on the Lecture Building's second floor preserving primary notes on Paleblood and the Three Third Cords.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Lecture_Building_2nd_Floor",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/f/fe/Bloodborne%E2%84%A2_20150622132626_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg/revision/latest?cb=20151013163854",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "2nd Floor Study",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "nightmare_frontier": {
+      "images": [
+        {
+          "file": "assets/img/places/nightmare_frontier_tower.webp",
+          "alt": "Jagged basalt crags and collapsed circular stone tower of the Nightmare Frontier rising above a pale sea of clouds in Bloodborne",
+          "caption": "Amygdala's collapsed circular sanctuary crowning the basalt crags above the Nightmare Frontier's sea of white clouds.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Nightmare_Frontier",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/04/16761987267_050563be7c_o.png/revision/latest?cb=20180314042956",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 632,
+          "label": "Amygdala's Tower",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/nightmare_frontier_crags.webp",
+          "alt": "Crooked stone gravestones, dead branches, and shattered cliffside arches across the Nightmare Frontier in Bloodborne",
+          "caption": "Wind-scoured ridges of tilted headstones and jagged basalt bridges spanning the toxic canyons of the Nightmare Frontier.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Nightmare_Frontier",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/7f/Bloodborne%E2%84%A2_20150622125539_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg/revision/latest?cb=20151013163720",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Silverbeast Crags",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "nightmare_of_mensis": {
+      "images": [
+        {
+          "file": "assets/img/places/nightmare_of_mensis_fortress.webp",
+          "alt": "Jagged Gothic towers and soaring stonework of the Nightmare of Mensis castle beneath storm-torn clouds in Bloodborne",
+          "caption": "The towering Gothic citadel conjured in the Nightmare by Micolash and the School of Mensis to force audience with Mergo.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Nightmare_of_Mensis",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/1/1f/Bloodborne%E2%84%A2_20151009210248.jpg/revision/latest?cb=20151013082859",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Mensis Fortress",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/nightmare_of_mensis_loft.webp",
+          "alt": "Queen Yharnam in white bridal robes standing amid misty Gothic battlements at Mergo's Loft in Bloodborne",
+          "caption": "The upper moonlit battlements of Mergo's Loft, where Queen Yharnam keeps silent vigil beneath her newborn's summit lunarium.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Nightmare_of_Mensis",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/e6/Image_bloodborne-boss_26.jpg/revision/latest?cb=20150505113537",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Mergo's Loft",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "hunters_nightmare": {
+      "images": [
+        {
+          "file": "assets/img/places/hunters_nightmare_ward.webp",
+          "alt": "Warped Gothic spires of Twisted Cathedral Ward tilting beneath the glowing collapsed-pupil sun of the Hunter's Nightmare in Bloodborne: The Old Hunters",
+          "caption": "Warped spires of Nightmare Cathedral Ward tilted beneath the collapsed-pupil sun forged by Mother Kos's blood-drunk curse.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Hunter%27s_Nightmare",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/f/fa/Bloo12.jpg/revision/latest?cb=20151221133547",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Twisted Cathedral Ward",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/hunters_nightmare_river_of_blood.webp",
+          "alt": "Crimson River of Blood winding beneath broken stone aqueducts and rocky ravines in the Hunter's Nightmare in Bloodborne: The Old Hunters",
+          "caption": "The sluggish arterial River of Blood carving through ruined aqueduct ravines toward the Underground Corpse Pile.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Nightmare_Church",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/4c/Nightmare_Church_%28blood_pool%29.jpg/revision/latest?cb=20170602231132",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "River of Blood",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "research_hall": {
+      "images": [
+        {
+          "file": "assets/img/places/research_hall_wards.webp",
+          "alt": "Shafts of pale daylight streaming through tall Gothic windows across the timber tiers and patient wards of the Research Hall in Bloodborne: The Old Hunters",
+          "caption": "Towering timber galleries and tall-windowed patient wards inside the Healing Church's proto-Choir Research Hall.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Research_Hall",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/8/87/Great_window_of_the_Research_Hall.jpg/revision/latest?cb=20170602230542",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Research Hall",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/research_hall_astral_clocktower.webp",
+          "alt": "Colossal backlit circular star-interpreting clockface rising above the lamp inside the Astral Clocktower in Bloodborne: The Old Hunters",
+          "caption": "The vast circular belfry and star-interpreting clockface where Lady Maria guards the secret of the Fishing Hamlet.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Astral_Clocktower",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/9/98/Astral_Clocktower_%28Lamp%29.jpg/revision/latest?cb=20170521095504",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Astral Clocktower",
+          "position": "50% 46%"
+        }
+      ]
+    },
+    "fishing_hamlet": {
+      "images": [
+        {
+          "file": "assets/img/places/fishing_hamlet_village.webp",
+          "alt": "Rain-swept timber shanties and dark coastal rooftops shrouded in sea fog in the Fishing Hamlet in Bloodborne: The Old Hunters",
+          "caption": "Rain-lashed boardwalks and fog-drowned shanties of the coastal village desecrated by Byrgenwerth's expedition.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Fishing_Hamlet",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/b/b0/Fishing_Hamlet_%28plaza%29.jpg/revision/latest?cb=20170519102553",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Fishing Hamlet",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/fishing_hamlet_coast_kos.webp",
+          "alt": "Bleached, rain-swept shoal where the pale cetacean carcass of Mother Kos lies washed ashore beside the tide in Bloodborne: The Old Hunters",
+          "caption": "The bleached coastal shoal beneath the cliffs where the pale carcass of Mother Kos washed ashore beside the surf.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Coast",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/39/The_corpse_of_Kos.jpg/revision/latest?cb=20170602232312",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Coast of Mother Kos",
+          "position": "50% 54%"
+        }
+      ]
+    },
+    "pthumeru_and_ihyll_labyrinth": {
+      "images": [
+        {
+          "file": "assets/img/places/pthumeru_labyrinth_vault.webp",
+          "alt": "Soaring arched stone vault illuminated by pale subterranean mist inside the ancient Pthumerian Labyrinth in Bloodborne",
+          "caption": "Monumental vaulted stone halls of the ancient Pthumerian Labyrinth carved deep beneath Yharnam to tend slumbering Great Ones.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Chalice_Dungeons",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/d/d5/Bloodborne%E2%84%A2_20151014142726.jpg/revision/latest?cb=20151014133840",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Pthumerian Labyrinth",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/pthumeru_ihyll_capital.webp",
+          "alt": "Candlelit carved-relief stonework and royal crypt archway inside Pthumeru Ihyll in Bloodborne",
+          "caption": "Gilded carved-relief archways and funerary vaults inside the cursed royal capital of Great Pthumeru Ihyll.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Pthumeru_Ihyll",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/5/5d/Pthumeru_Ihyll_3.jpg/revision/latest?cb=20180714103335",
+          "kind": "screenshot",
+          "width": 960,
+          "height": 540,
+          "label": "Pthumeru Ihyll",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "hintertomb_catacombs": {
+      "images": [
+        {
+          "file": "assets/img/places/hintertomb_ossuary.webp",
+          "alt": "Torchlit vaulted brick-and-stone burial corridor stretching deep into the Hintertomb catacombs in Bloodborne",
+          "caption": "Rough-hewn brick arches and torchlit burial tunnels endlessly excavated along the outer fringe of the Pthumerian labyrinth.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Lower_Hintertomb",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/03/Lower_Hintertomb_4.jpg/revision/latest?cb=20181123162247",
+          "kind": "screenshot",
+          "width": 960,
+          "height": 540,
+          "label": "Hintertomb Ossuary",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/hintertomb_burial_trenches.webp",
+          "alt": "Damp subterranean burial chamber filled with wooden coffins, carts, and grave-digging Watchers in Hintertomb in Bloodborne",
+          "caption": "Unceremonious peripheral burial chambers crowded with coffins, mine carts, and grave-tending Watchers.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Hintertomb",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/e7/Hintertomb_4.jpg/revision/latest?cb=20181123162703",
+          "kind": "screenshot",
+          "width": 960,
+          "height": 540,
+          "label": "Peripheral Graves",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ailing_loran_and_isz_gravestone": {
+      "images": [
+        {
+          "file": "assets/img/places/ailing_loran_chasm.webp",
+          "alt": "Sand-eroded stone columns and amber-hazed subterranean chasm inside the Ailing Loran Chalice labyrinth in Bloodborne",
+          "caption": "Dust-choked stone pillars and wind-scoured subterranean ruins of Ailing Loran, devoured long ago by the Scourge of the Beast.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Ailing_Loran",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/2/25/Ailing_Loran_main.jpg/revision/latest?cb=20180712101246",
+          "kind": "screenshot",
+          "width": 960,
+          "height": 540,
+          "label": "Ailing Loran",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/great_isz_sanctum.webp",
+          "alt": "Radiant blue cosmic mist and drifting star-motes illuminating colossal stone statues inside the Great Isz Labyrinth in Bloodborne",
+          "caption": "Nebula-misted stone vaults of Great Isz shimmering with drifting cosmic spores where the Choir first communed with Ebrietas.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Isz_Gravestone",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/43/Isz_Gravestone_%E2%84%964.png/revision/latest?cb=20180410041525",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Great Isz",
+          "position": "50% 48%"
+        }
+      ]
+    }
+  }
+}

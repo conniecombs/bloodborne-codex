@@ -1373,7 +1373,7 @@ def write_js_bundle(out_path: Path, global_var: str, payload: Any) -> int:
     return out_path.stat().st_size
 
 
-def compile_site(data_dir: Path, out_dir: Path, strict: bool = False) -> int:
+def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: bool = False) -> int:
     errors: list[str] = []
 
     p_story = data_dir / "lore" / "story_chronicle.json"
@@ -1419,6 +1419,77 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False) -> int:
         strict_items=strict,
     )
 
+    repo_root = data_dir.parent
+    media_dir = data_dir / "media"
+    media_valid_ids = {
+        "places": {r["id"] for r in world_bundle["regions"]},
+        "characters": {c["id"] for c in chars_bundle["characters"]},
+        "items": {i["id"] for i in items_bundle["items"]} | {l["id"] for l in items_bundle.get("loading_screens", [])},
+    }
+    media_bundle = {
+        "places": {},
+        "characters": {},
+        "items": {},
+        "meta": {"places": 0, "characters": 0, "items": 0, "total_images": 0},
+    }
+    for section, valid_set in media_valid_ids.items():
+        manifest_paths = sorted(media_dir.glob(f"{section}*.json")) if media_dir.exists() else []
+        compiled_section = {}
+        for manifest_path in manifest_paths:
+            raw_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            entries = raw_manifest.get("entries", {})
+            if not isinstance(entries, dict):
+                errors.append(f"media/{manifest_path.name}: 'entries' must be an object")
+                continue
+            for entity_id, rec in entries.items():
+                if entity_id not in valid_set:
+                    errors.append(f"media/{manifest_path.name}: unknown entity id '{entity_id}'")
+                    continue
+                raw_imgs = rec.get("images", []) if isinstance(rec, dict) else rec
+                if not isinstance(raw_imgs, list) or not raw_imgs:
+                    continue
+                norm_imgs = []
+                for idx_img, img in enumerate(raw_imgs):
+                    rel_file = str(img.get("file", "")).replace("\\", "/").strip()
+                    alt = str(img.get("alt", "")).strip()
+                    source_url = str(img.get("source_url", "")).strip()
+                    if not rel_file:
+                        errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'file'")
+                        continue
+                    disk_path = repo_root / rel_file
+                    if not disk_path.exists() or disk_path.stat().st_size == 0:
+                        errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing/empty file '{rel_file}'")
+                        continue
+                    if not alt:
+                        errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'alt'")
+                    if not source_url:
+                        errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'source_url'")
+                    entry_obj = {
+                        "file": rel_file,
+                        "alt": alt,
+                        "caption": str(img.get("caption", "")).strip(),
+                        "game": str(img.get("game", "Bloodborne")).strip(),
+                        "source_name": str(img.get("source_name", "")).strip(),
+                        "source_url": source_url,
+                        "kind": str(img.get("kind", "screenshot")).strip(),
+                    }
+                    if img.get("label"):
+                        entry_obj["label"] = str(img["label"]).strip()
+                    if img.get("position"):
+                        entry_obj["position"] = str(img["position"]).strip()
+                    if img.get("width") and img.get("height"):
+                        entry_obj["width"] = int(img["width"])
+                        entry_obj["height"] = int(img["height"])
+                    norm_imgs.append(entry_obj)
+                if norm_imgs:
+                    if entity_id in compiled_section:
+                        errors.append(f"media/{manifest_path.name}: duplicate entity id '{entity_id}'")
+                        continue
+                    compiled_section[entity_id] = norm_imgs
+                    media_bundle["meta"]["total_images"] += len(norm_imgs)
+        media_bundle[section] = compiled_section
+        media_bundle["meta"][section] = len(compiled_section)
+
     if strict and errors:
         print(f"[STRICT FAIL] {len(errors)} validation error(s):", file=sys.stderr)
         for err in errors:
@@ -1428,7 +1499,17 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False) -> int:
         for err in errors:
             print(f"[WARN] {err}", file=sys.stderr)
 
+    if dry_run:
+        print(
+            f"[DRY-RUN OK] {chars_bundle['meta']['total_characters']} Characters | "
+            f"{items_bundle['meta']['total_items']} Items | "
+            f"{len(world_bundle['regions'])} Regions | "
+            f"Media: {media_bundle['meta']}"
+        )
+        return 0
+
     bundles = [
+        ("bb_media.js", "BB_MEDIA", media_bundle),
         ("bb_story.js", "BB_STORY", story_bundle),
         ("bb_characters.js", "BB_CHARACTERS", chars_bundle),
         ("bb_endings.js", "BB_ENDINGS", endings_bundle),
@@ -1468,8 +1549,9 @@ def main() -> int:
     parser.add_argument("--data-dir", type=Path, default=root_dir / "data", help="Input data directory")
     parser.add_argument("--out-dir", type=Path, default=root_dir / "assets" / "data", help="Output JS bundle directory")
     parser.add_argument("--strict", action="store_true", help="Fail on any broken reference or schema violation")
+    parser.add_argument("--dry-run", action="store_true", help="Validate without writing output JS bundles")
     args = parser.parse_args()
-    return compile_site(args.data_dir, args.out_dir, strict=args.strict)
+    return compile_site(args.data_dir, args.out_dir, strict=args.strict, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":

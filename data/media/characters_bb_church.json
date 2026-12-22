@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Byrgenwerth & Healing Church Leaders",
+    "policy": "Authentic in-game screenshots, official FromSoftware/Sony renders/concept art, and canonical in-game relics/runes for unseen lore-only figures only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "master_willem": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/master_willem.webp",
+          "alt": "Provost Master Willem seated in his rocking chair atop Byrgenwerth's Lunarium",
+          "caption": "Provost Master Willem — Moonside Lake Lunarium",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/master-willem.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWd57nVwXppfTK9KrqOZ3NfA8iXdimzJJGQVVb9fDlgSUjlcwg10c_Lb-1eA_ChbaYHTyk0muipG5BoKQ8l5Ffmb9ahJQ7urdub8kZ6SWiaUJ62ncHAkTrSpeLWkxZcqZTRX_WVZtPJbA/s1600/Willem.jpg",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "laurence": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/laurence_vicar.webp",
+          "alt": "Laurence, the First Vicar wreathed in blinding fire inside the Nightmare Grand Cathedral",
+          "caption": "Laurence, the First Vicar — Nightmare Grand Cathedral",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Laurence,_the_First_Vicar",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/b/b4/Image_bloodborne-25941.jpg/revision/latest?cb=20151125140009",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "First Vicar"
+        },
+        {
+          "file": "assets/img/characters/cosmic/laurence_phase3.webp",
+          "alt": "Laurence crawling across molten flame in his final phase",
+          "caption": "Laurence — Crawling Flame (Final Phase)",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Laurence,_the_First_Vicar",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/f/f0/Laurence_Phase_3.jpg/revision/latest?cb=20171030130428",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Crawling Flame"
+        },
+        {
+          "file": "assets/img/characters/cosmic/laurence_skull_v2.webp",
+          "alt": "Laurence's bestial skull relic resting beneath the Nightmare Surgery Altar",
+          "caption": "Laurence's Skull — Nightmare Relic",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/laurences-skull_22.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFRJVlV6zWjVlmO70X0zMW5oDYdy76BvYmPUoufZ425CMEOaAjU4UIbMZ2G8kHy6iSJnWbrE5L7dh7G7F6_QWrOL8RBLhWEW5Z3QAWkvqUqXfkrmjHArWtpKkLrofZ_ORtXbubtqtXq6E/s1600/menu_knowledge_00097.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Laurence's Skull"
+        }
+      ]
+    },
+    "gehrman": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/gehrman_mentor.webp",
+          "alt": "Old Gehrman seated in his wheelchair inside the Hunter's Dream workshop",
+          "caption": "Gehrman — Wheelchair Mentor of the Hunter's Dream",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/gehrman.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEj-gG4lz4pKAOQwHqEF2NYzIW7V2YHNSKzzEn-maD0Rq4NlMqHQyOJmmEBDOQcaENuTOSG1CsqV7EwTEc9pTmmC2VKPLEcd5s9lA32a57v0tqeltI9xhPSqWf2_7l91shCo1Tn5a6OGQ/s1600/Gehrman.jpg",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252,
+          "label": "Workshop Mentor"
+        },
+        {
+          "file": "assets/img/characters/cosmic/gehrman_boss.webp",
+          "alt": "Gehrman, the First Hunter sweeping his Burial Blade across the white flower field",
+          "caption": "Gehrman, the First Hunter — Burial Blade Duel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/gehrman-first-hunter-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkSDaW2k5iyMTWUy2fPdyTm-uESSYazHVZ5uzwtP9plNDSVB_Y3h8bf78WDyDWhyphenhyphenXNNM-dS5WadPXMuQupQNtClmbS5q4l559G9TiQY14ggjNaMKrxtnL6ozQJpxpyDkLD_O5VmzYsry0Ib2xp3iKvLf0nXbReqISzPvNHsmm7DdGe2Y1f0HGCy3X8NzI2/s1920/Screenshot%202023-12-22%2016-51-34.png",
+          "kind": "screenshot",
+          "position": "48% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "The First Hunter"
+        }
+      ]
+    },
+    "plain_doll": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/plain_doll_v2.webp",
+          "alt": "The Plain Doll standing serenely beside the Hunter's Dream workshop",
+          "caption": "The Plain Doll — Caretaker of the Hunter's Dream",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/The_Doll",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/8/80/Image-bloodborne-doll-01.jpg/revision/latest?cb=20150329104848",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 694,
+          "height": 820
+        }
+      ]
+    },
+    "runesmith_caryll": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/runesmith_caryll_tool.webp",
+          "alt": "The Rune Workshop Tool crafted by Byrgenwerth Runesmith Caryll",
+          "caption": "Represented by the Rune Workshop Tool",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Rune_Workshop_Tool",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/d/d9/Rune_Workshop_Tool.jpg/revision/latest?cb=20171027153648",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407
+        }
+      ]
+    },
+    "micolash": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/micolash_portrait_v2.webp",
+          "alt": "Micolash, Host of the Nightmare raising his arms in his iron Mensis Cage",
+          "caption": "Micolash, Host of the Nightmare — Mensis Cage",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/micolash-host-of-nightmare.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSmT7CeW0GEK3l1GE82PDr3t2RXcSgWvr1mby-PcoTkOHyhw1nuXh7zlh2KD5Lp6vc-bfcIiL46PRBL8igi19p0_6FHPrPlDNLmlBeSpLYCyIRKWqxoeWT1bf9NusXzaop6GFlfEL_MbE/s1600/Micolash.jpg",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252,
+          "label": "Host of the Nightmare"
+        },
+        {
+          "file": "assets/img/characters/cosmic/micolash_call_beyond_v2.webp",
+          "alt": "Micolash unleashing A Call Beyond starbursts within Mergo's Loft",
+          "caption": "Micolash — Calling the Cosmos",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/08/micolash-host-of-nightmare-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7WGlWWIiXSZ5lBM2GB_mVwFJliVz_kt-XeRC6xFjKsjgmzSgrvNukkuEsNZ8_aTM8aA2f1QaLyPCsKB5aCkLhpoXXcy4o-K5yuUWeEIPhli2JKhRo_zt1vt81rOEDOVMGRl-g4PHqpiI57DeUzuCSVELRGUqgpXOwS8at-Q_oEluhAeDFclRYWsNnZ5is/s1920/Screenshot%202023-12-21%2018-00-31.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "A Call Beyond"
+        }
+      ]
+    },
+    "vicar_amelia": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/vicar_amelia_praying.webp",
+          "alt": "Vicar Amelia in human vestments kneeling in prayer by candlelight before her beastly transformation",
+          "caption": "Vicar Amelia — Praying at the Grand Cathedral Altar",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Vicar_Amelia",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/41/Image-Vicar_Amelia02.jpg/revision/latest?cb=20150323043000",
+          "kind": "screenshot",
+          "position": "66% 42%",
+          "width": 820,
+          "height": 441,
+          "label": "Praying"
+        },
+        {
+          "file": "assets/img/characters/cosmic/vicar_amelia_beast.webp",
+          "alt": "Close portrait of Vicar Amelia transformed into a horned clerical beast",
+          "caption": "Vicar Amelia — Clerical Beast Transformation",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Vicar_Amelia",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/1/18/Amelia_%E2%84%962.png/revision/latest?cb=20170918133125",
+          "kind": "screenshot",
+          "position": "48% 30%",
+          "width": 820,
+          "height": 698,
+          "label": "Clerical Beast"
+        }
+      ]
+    },
+    "archibald": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/archibald_tonitrus.webp",
+          "alt": "The Tonitrus trick weapon devised by Healing Church eccentric Archibald",
+          "caption": "Represented by Archibald's Tonitrus",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Tonitrus",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/0e/Tonitrus.jpg/revision/latest?cb=20170606124829",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407,
+          "label": "Tonitrus"
+        },
+        {
+          "file": "assets/img/characters/cosmic/archibald_tiny.webp",
+          "alt": "Tiny Tonitrus hunter tool mimicking Darkbeast azure lightning",
+          "caption": "Represented by the Tiny Tonitrus",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Archibald",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/3b/Tiny_Tonitrus.png/revision/latest?cb=20150806150424",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 410,
+          "height": 410,
+          "label": "Tiny Tonitrus"
+        }
+      ]
+    },
+    "irreverent_izzy": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/irreverent_izzy_claw.webp",
+          "alt": "Official concept art of the living Darkbeast-bone Beast Claw crafted by Irreverent Izzy",
+          "caption": "Represented by Izzy's Beast Claw (Official Concept Art)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Beast_Claw",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/73/Beast_Claw_concept_Art.png/revision/latest?cb=20170603022153",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 670,
+          "height": 471,
+          "label": "Beast Claw"
+        },
+        {
+          "file": "assets/img/characters/cosmic/irreverent_izzy_roar_v2.webp",
+          "alt": "The Beast Roar hunter tool forged from undead Darkbeast vocal bones",
+          "caption": "Represented by the Beast Roar Relic",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Beast_Roar",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/1/11/Beast_Roar.jpg/revision/latest?cb=20190928203044",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407,
+          "label": "Beast Roar"
+        }
+      ]
+    },
+    "yurie_last_scholar": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/yurie_last_scholar.webp",
+          "alt": "Yurie, the Last Scholar in Choir vestments guarding Byrgenwerth manor",
+          "caption": "Yurie, the Last Scholar — Byrgenwerth Observatory",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/08/yurie-last-scholar.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixPafnQwDczQfYYhxyZ4D4QHvFXCAydKv62WnVohXcp10iiFn71b86ZyasSbpf1T2t0BSIiSk1rWB8sHHzMT9kiziaCCM2hgNhKhT73E9b-ckXmFXDMnpsSoS_tVZTxaIOuun0069JQQ8/s252/Yurie%252C+the+Last+Scholar.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "edgar_choir_intelligencer": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/edgar_choir_intelligencer.webp",
+          "alt": "Choir Intelligencer Edgar patrolling the bridge of Mergo's Loft in Student Uniform",
+          "caption": "Choir Intelligencer Edgar — Mergo's Loft Base Bridge",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/08/choir-intelligencer-edgar.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgobJV5em7MB5RdEGXxEz2i8eH7T3gn4R1GKj97xiY0TnY0HDvKVLXJqdd_2EevIA9-zpqE3nG2-kv5vWp1QH2ZURoiiPCk3Lgr1nVL5idCwxQ5qwDLAllpVAkOrtKP_9ziAvCA9NRiDPI/s252/Choir+Intelligencer+Edgar.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "dores_graveguard": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/dores_graveguard_set.webp",
+          "alt": "Graveguard Dores's pale mask and weathered Forbidden Woods robes",
+          "caption": "Represented by Graveguard Dores's Attire & Mask",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Graveguard_Set",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/9/98/Graveguard_Set.jpg/revision/latest?cb=20170510165630",
+          "kind": "emblem",
+          "position": "50% 22%",
+          "width": 411,
+          "height": 820,
+          "label": "In-Game Attire"
+        },
+        {
+          "file": "assets/img/characters/cosmic/dores_graveguard_art.webp",
+          "alt": "Official FromSoftware concept art of the Graveguard Set",
+          "caption": "Represented by Graveguard Set (Official Concept Art)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Graveguard_Set",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/f/f4/Graveguard_set_Concept_Art.png/revision/latest?cb=20180315030521",
+          "kind": "emblem",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 597,
+          "label": "Concept Art"
+        }
+      ]
+    },
+    "abandoned_workshop_doll": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/abandoned_workshop_doll_v2.webp",
+          "alt": "The lifeless, dormant Plain Doll slumped silently in the waking world",
+          "caption": "Lifeless Doll — Slumped Vessel of the Abandoned Old Workshop",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/The_Doll",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/2/21/Image-bloodborne-doll-10.jpg/revision/latest?cb=20150320150623",
+          "kind": "screenshot",
+          "position": "66% 32%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "slime_scholars": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/slime_scholars.webp",
+          "alt": "Mutated Slime Scholar of the Lecture Building clad in Byrgenwerth robes",
+          "caption": "Slime Scholar — Lecture Building",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/scholar-flask.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWRoDB84RFiaTN4Gv660wHbEhf-QdSWVf1z645OjBpyeYhOQ8kOofdwpAJkJnibkjxgfkwn94KWbQwSrzT5LoAqxQhz4Z9bwfowSVV8t8PrVcpjN5HWzL7m8YXlqskA-nq-GSzKhoA9fP3UB2qXMe_GovrQElaHlQaaw22zrzQ-EtoueOb8Q0ggtqcWQ/s1600/Scholar%20Flask.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "orphanage_choir_founders": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/orphanage_choir_hunter.webp",
+          "alt": "Choir vestments and Blindfold Cap worn by the elevated thinkers of the Orphanage",
+          "caption": "Represented by Choir Vestments & Blindfold Cap",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/The_Choir",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/e9/Bloodborne%E2%84%A2_20151014090358.jpg/revision/latest?cb=20151014065106",
+          "kind": "emblem",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Choir Vestments"
+        },
+        {
+          "file": "assets/img/characters/cosmic/orphanage_choir_badge.webp",
+          "alt": "The Cosmic Eye Watcher Badge signifying senior members of the Choir",
+          "caption": "Represented by the Cosmic Eye Watcher Badge",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/The_Choir",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/3a/Cosmic_Eye_Watcher_Badge.png/revision/latest?cb=20150811133542",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 410,
+          "height": 410,
+          "label": "Cosmic Eye Badge"
+        }
+      ]
+    },
+    "mensis_nightmare_apostles": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/mensis_great_spider.webp",
+          "alt": "The colossal Great Nightmare Apostle hanging from the rafters of Mergo's Loft",
+          "caption": "Great Spider of Mensis — Mergo's Loft Foyer",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/large-nightmare-apostle.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz_HvkvOKCtF6PFBR36_W5rlYcd923LlRSMy2BAHIDDvjdhgMsj0N9oOHET31AgT6Goeoq8FQpfGqSufxGFVvJSxRhjkLAErMrUZ9CUVD9GTv0Cf_WuoCIKAD3KLWh-s0i_5FheJOFk1g/s1600/Large+Nightmare+Apostle.png",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 300,
+          "height": 300,
+          "label": "Great Spider"
+        },
+        {
+          "file": "assets/img/characters/cosmic/mensis_apostle.webp",
+          "alt": "A Nightmare Apostle arachnid stalking Mergo's Loft and deep labyrinths",
+          "caption": "Nightmare Apostle — Nightmare of Mensis",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/nightmare-apostle.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNizAlob0njJ26208ffjPRpJAj_7ae6zWk8BiHwSIYF9hTIA4KXT00ql0427LLSpLWwukrAHSQz6L4tFX4xng96VD4gmwZIQhW7I_DLwTObhPKwNKXbhB63Mj2PGuYYt9rISBn_BOa2Ws/s1600/Nightmare+Apostle.png",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Nightmare Apostle"
+        }
+      ]
+    },
+    "mergos_attendants": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/mergos_chief_attendant.webp",
+          "alt": "Mergo's Chief Attendant shrouded in black rags atop Mergo's Loft",
+          "caption": "Mergo's Chief Attendant — Mergo's Loft",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/mergos-chief-attendant.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZJVRCF9i9aMB1kOKBvSupvLjPTEgKl2IDX22jpCNO8EgJg-XJDHxNHzum6XEVJTEGrdx-Xy4F9EAV3O0zg73i1BaIBaTPLkYfSVTTZQYJJkvoPeMu2N1n6G3tn85YJ2qH9cmCAUXl7tg/s1600/Mergo%2527s+Chief+Attendant.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 300,
+          "height": 300,
+          "label": "Chief Attendant"
+        },
+        {
+          "file": "assets/img/characters/cosmic/mergos_attendant_flail.webp",
+          "alt": "A diminutive Mergo's Attendant bearing a jagged iron flail",
+          "caption": "Mergo's Attendant — Nightmare of Mensis",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/mergos-attendant-flail.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW_x8OCHQkksN6GWojH8GliC472I4v4vrjURfG5gZUeKZbq6ijBP5XNzmxCM1apBT69VQhqcdGnaToqX3dcwoLPYBkJoUR1aDZH_WXKDuKbsYQytx6_jPEedhLdG0hKxJchJgIH-00eXW_tSydtsvLkE150M1UId_hoHmBzII8tQuw-LAbEM2vosEHtg/s1600/Mergos_Attendant%20Flail.png",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 300,
+          "height": 300,
+          "label": "Attendant"
+        }
+      ]
+    },
+    "altar_of_despair_rom_husk": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/altar_of_despair_rom_husk.webp",
+          "alt": "The petrified arachnid husk resembling Rom enshrined at the Altar of Despair",
+          "caption": "Petrified Spider Husk — Altar of Despair",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Altar_of_Despair",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/4f/Altar_of_Despair.png/revision/latest?cb=20150811134439",
+          "kind": "screenshot",
+          "position": "50% 48%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "first_nameless_apprentice_quickening": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/nameless_apprentice_bone_v2.webp",
+          "alt": "The Old Hunter Bone relic left beside the flower-ringed grave of Gehrman's nameless apprentice",
+          "caption": "Represented by the Old Hunter Bone",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Old_Hunter_Bone",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/7e/Old_Hunter_Bone.jpg/revision/latest?cb=20190928203258",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407,
+          "label": "Old Hunter Bone"
+        },
+        {
+          "file": "assets/img/characters/cosmic/nameless_apprentice_grave.webp",
+          "alt": "The Abandoned Old Workshop courtyard holding the apprentice's flower-ringed grave",
+          "caption": "Represented by the Abandoned Old Workshop Sanctuary",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Abandoned_Old_Workshop",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/e5/Image_bloodborne-57b.jpg/revision/latest?cb=20151213101526",
+          "kind": "emblem",
+          "position": "50% 48%",
+          "width": 820,
+          "height": 461,
+          "label": "Old Workshop"
+        }
+      ]
+    },
+    "byrgenwerth_bug_eyed_watcher": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/byrgenwerth_eye_rune.webp",
+          "alt": "The Eye Caryll Rune transcribed at Byrgenwerth College",
+          "caption": "Represented by the Eye Caryll Rune of Byrgenwerth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/eye.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHeHo_fjHEEs5ZVNMrhfmNmB6TkT9oCDJweVCmCMjfzYHYdQfPB4_lMdA1uBzfxkzvU80fEHtFzrIFd73WhoJlABlJwVcc6O_axke0oPEXJMXomILun1B5sWGnfQwnicS-nhCf8WMSQY/s1600/Eye_big.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 200,
+          "height": 200,
+          "label": "Eye Rune"
+        },
+        {
+          "file": "assets/img/characters/cosmic/byrgenwerth_art_v2.webp",
+          "alt": "Official FromSoftware concept art of moonlit Byrgenwerth College",
+          "caption": "Represented by Byrgenwerth College (Official Concept Art)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Byrgenwerth",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/a/a1/Byrgenwerth_concept_art_1.jpg/revision/latest?cb=20180727122600",
+          "kind": "emblem",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 444,
+          "label": "Byrgenwerth"
+        }
+      ]
+    }
+  }
+}

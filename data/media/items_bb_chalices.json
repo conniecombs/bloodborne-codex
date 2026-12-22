@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Holy Chalices",
+    "policy": "Authentic Bloodborne and The Old Hunters in-game menu icons sourced from Bloodborne-Wiki (datamined game assets). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_4105": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/short_ritual_root_chalice.webp",
+          "alt": "Short Ritual Root Chalice in-game icon (Bloodborne)",
+          "caption": "Short Ritual Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2nbaT3QUQ5sL7v5427lm9hBHvJpzPgMcWkuJk60Rd39d08fQAoetDLQuT6h-S_GwiYxlVFAiNXqvOUeTeUd8e0kBfMd_-SzFOus87pkeDg-KDRIwhO1w6J-W4Oa0tQa9U8_u0PMoF4YI/s1600/menu_knowledge_00008.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6100": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/pthumeru_root_chalice.webp",
+          "alt": "Pthumeru Root Chalice in-game icon (Bloodborne)",
+          "caption": "Pthumeru Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGZGRrMqTJKxbHHFSYN-liw28UgekVQy6uJ2PJIzCGOB9mB6W8hKhSP48HqGdKJASE7uEwDjr2BNNOtfHHgvzf9WPEXLCJvSQdNrjx5xoXFtLMMPwH6pFcUf8VWt_ASpuanGbEPa2ckkU/s1600/menu_knowledge_00202.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6109": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/pthumeru_chalice.webp",
+          "alt": "Pthumeru Chalice in-game icon (Bloodborne)",
+          "caption": "Pthumeru Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzgqrgjnlPFL4kGSJ9hLXoh_CfjA1XVKCdokqFRrFaIBHhVcYGO9pbaTUqKTd5dGGKit9k_pMksS1y2udY_0BKVzaDs8FR7Tfms5kBTAlQIMMhzljFyU5oTFigmDCjPP4MU9go-8wZn9Y/s1600/menu_knowledge_00192.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6200": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/central_pthumeru_root_chalice.webp",
+          "alt": "Central Pthumeru Root Chalice in-game icon (Bloodborne)",
+          "caption": "Central Pthumeru Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyo7a6bzGn4RgRLoJF-tj5Pnv328tFwXfM0mOlbBbnFVTgitnBi_U_WA1DqZ7h2yY9EpTULzXBcFAU5tjHeNcN9FkFnVby2CYEYRfGTF61y6b4QRXX8O9RGpXhG5tpSV4Bw18ZA2aq8ek/s1600/menu_knowledge_00203.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6209": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/central_pthumeru_chalice.webp",
+          "alt": "Central Pthumeru Chalice in-game icon (Bloodborne)",
+          "caption": "Central Pthumeru Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWQcGCY07aGJXqzqOBKpcdO0bqjogNAebATN9WF7DfMR-XKgJdizBGsFpAdtqMCawosqd9Idyb_F1FhfkbtzoremorwKZq7S8fkrTSdavj4XNa2BbE904yIuLr3_wayMqufqbPzQbXLCw/s1600/menu_knowledge_00193.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6210": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/hintertomb_root_chalice.webp",
+          "alt": "Hintertomb Root Chalice in-game icon (Bloodborne)",
+          "caption": "Hintertomb Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx-kahMGaT-Vja_VeNBhiwO-1nrf7MCRed4pGJuL3e06UbetkajSMeuis9sTkTsztyP_0eV4uspT0calkQUUNnYGA8r7roC4mjfKc6tBKZJmzeIAftOe1HIOZoRGbplDQJ0DY26WgVK60/s1600/menu_knowledge_00204.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6219": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/hintertomb_chalice.webp",
+          "alt": "Hintertomb Chalice in-game icon (Bloodborne)",
+          "caption": "Hintertomb Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4kEoBJDbiM6WQSdNNsVKomvM66_lnQc-zoi2DmxYRRgGIfzPlbbRhmbcmtpL5j5apNWpUwrmU0V5UidBEVcXiI8QBjf8enJM4aAtDXhIi1wTeGMwNxB9H-DcmYgtFM6zcR7CAA47A0Qk/s1600/menu_knowledge_00194.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6300": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lower_pthumeru_root_chalice.webp",
+          "alt": "Lower Pthumeru Root Chalice in-game icon (Bloodborne)",
+          "caption": "Lower Pthumeru Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijLYfa26rmmFcXAY4qnSBzQ5D-wDY7w4CuGg6t1mImofKM0ZDYzq23TTVDfIvJARXaj1ExaAkkCzRZwiA6DZ4iHn423qotVR1IXl7g4YQ3CFkVtxexZqwnzEwIwE6JRuoN4VLnX5n3GEE/s1600/menu_knowledge_00205.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6302": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sinister_lower_pthumeru_root_chalice.webp",
+          "alt": "Sinister Lower Pthumeru Root Chalice in-game icon (Bloodborne)",
+          "caption": "Sinister Lower Pthumeru Root Chalice (Chalice Dungeon — Sinister Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvSKyGpza7BoC5QX1zvSTcqGlxOfm9-BnSS7absjCEaul_jbYtYnHG4_0iI0eyyWinO0kfr8rd5D5-DUkPTuNBPbR9xpVn9JKM1dksSTjw_5obAIoabCr4wNnWUv-z0ftRzH3-qTtaaao/s1600/menu_knowledge_00206.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6309": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lower_pthumeru_chalice.webp",
+          "alt": "Lower Pthumeru Chalice in-game icon (Bloodborne)",
+          "caption": "Lower Pthumeru Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAdmEeQKQ4oT9otzUAl2RSWQqqqpT9QfH2OmQLXNmubI9htQmp1lye5xhrkx2pQx-sA-rG6MOJLeFKwec2FEZuTGsr-8esJr4BjUb3ZIWoVYxOLpm8wrycRinruL-xbJ8QhHEagTT5vM8/s1600/menu_knowledge_00195.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6310": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lower_hintertomb_root_chalice.webp",
+          "alt": "Lower Hintertomb Root Chalice in-game icon (Bloodborne)",
+          "caption": "Lower Hintertomb Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgThsI8UeOf-V90lulfdZ1DwkBEnsTrTBv2UrNUS-LcS81d138u8leFntQ4-01RGwqlpkhj_e2RCefRvpp80k-YP_WhnhwJxfOSNDlhsqfoZSvGwb4TyCqHUZjLeq6HCYblwtOENK1epyI/s1600/menu_knowledge_00207.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6312": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sinister_hintertomb_root_chalice.webp",
+          "alt": "Sinister Hintertomb Root Chalice in-game icon (Bloodborne)",
+          "caption": "Sinister Hintertomb Root Chalice (Chalice Dungeon — Sinister Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkPSp1U-1rksykG7sNfSvL4pmjkqPv9-LoCriCQn8z5g0hcxvBpeo_DDYjJ1JwNtgn5IVP54xS_IIKmhcwU-C47aPhavLPpXm5byoUfgR9UtwJOc6Y0US2QCZKc3y7vBJiVWHNlXgpXOo/s1600/menu_knowledge_00208.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6319": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lower_hintertomb_chalice.webp",
+          "alt": "Lower Hintertomb Chalice in-game icon (Bloodborne)",
+          "caption": "Lower Hintertomb Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNs_5vUnV5YAQxdUKJoXDJN6Gbk2bDWh6cufKq-mzrwdLSbCMo3VuX-48C02fti8HQeUtck8QXCgO057Clzl2MVlNk2NvykO7y8QeDOyqxUWeXoj7ekTLUpUSOSo1p5gP29zUtvy23tbg/s1600/menu_knowledge_00196.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6401": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/cursed_and_defiled_root_chalice.webp",
+          "alt": "Cursed and Defiled Root Chalice in-game icon (Bloodborne)",
+          "caption": "Cursed and Defiled Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirmRgXt_9JOyI-bGeaBERUF9MFmFlr9N-y7ca-rQcF_kAnTLDOeON3LwKIAnl25mOcHA9XI_1YViTfDYfHZ7clks7L6dKeOdr7juV1cI1X4iDjDSNjBxfou7h1PK5sbSxEn6oP4_JEKSg/s1600/menu_knowledge_00209.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6409": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/defiled_chalice.webp",
+          "alt": "Defiled Chalice in-game icon (Bloodborne)",
+          "caption": "Defiled Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS_hBe8htl-yXdNhHrcQckSWFMyW2RBSJfqErWEwD6iolSwtyZR90wJoG9OdqNeq7DcsFjyLF96mcGiLKD9jX3lkqO6ZJrOwRYwq9yVtvjliM1nlYOMZ6t62cAJVm4pFo4iQ2SnXwSPs8/s1600/menu_knowledge_00197.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6420": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/ailing_loran_root_chalice.webp",
+          "alt": "Ailing Loran Root Chalice in-game icon (Bloodborne)",
+          "caption": "Ailing Loran Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUiWfj2zScOk2qos8JlgdHxN-pmQJSJvPOU794kAHX_3gF4rhyphenhyphenasvZbBaFY4P9i7yGNhReUkmBIYZaxo6sC3I9FDE5U1euoVq9dZ89NP3gAKQ4PPKdEE5aeSujHrd-j6ejOMFZkWhIkR4/s1600/menu_knowledge_00210.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6429": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/ailing_loran_chalice.webp",
+          "alt": "Ailing Loran Chalice in-game icon (Bloodborne)",
+          "caption": "Ailing Loran Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-Oz1ybb6xEfWUu6exS5hfSW5dqwE0SQhtfoWF-lZCFbNWVXyvxNkxIu3U1mB3hogrDEXpiKAXsDqhWUz_JqxL6gkcrw-QL04IiVk7-kwwyqp1m24Pzcle9_wEYOiyz6J1Yxf0I836Yco/s1600/menu_knowledge_00198.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6500": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/pthumeru_ihyll_root_chalice.webp",
+          "alt": "Pthumeru Ihyll Root Chalice in-game icon (Bloodborne)",
+          "caption": "Pthumeru Ihyll Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmqhcaYpDvVolbM8Yjbk7KUveUt-Y_-ZNfF2z8Y-gKVXkiJXQVl_F-llZMStxT0DgC2uM9xuC8eCguYv_JFN-5hFpEeXOm_-YHFIeXt1B1E1qfH4WMTm5PKqXn49-PavqdtUOZtouMTRU/s1600/menu_knowledge_00211.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6502": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sinister_pthumeru_ihyll_root_chalice.webp",
+          "alt": "Sinister Pthumeru Ihyll Root Chalice in-game icon (Bloodborne)",
+          "caption": "Sinister Pthumeru Ihyll Root Chalice (Chalice Dungeon — Sinister Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0EKdWVCLGespoI7HZZoVmdN3ZMAV2Lkon2DP7wLFwKJcSb3G_kaFGeWUSMW5MqPkv-ZMqXNhze1zRM8qjgxZw-SiXW28dT1MherP074oQz2aLmndnh1lfhzRn4XL43ftXcWIIPCDFTnM/s1600/menu_knowledge_00212.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6509": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/great_pthumeru_ihyll_chalice.webp",
+          "alt": "Great Pthumeru Ihyll Chalice in-game icon (Bloodborne)",
+          "caption": "Great Pthumeru Ihyll Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWdZQRVbg47feealoTbJBQ1RrU-cjjyXotfLZkNlzZj9ABcAi2GXe0oNDtpZi137AomY7DyywjacFNxxp-j2VTHuvPlWqC7qBUOEdoArKD-F5Bvau2vDE4dPFKIYu3VJx-CnSKSchptfw/s1600/menu_knowledge_00199.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6520": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lower_ailing_loran_root_chalice.webp",
+          "alt": "Lower Ailing Loran Root Chalice in-game icon (Bloodborne)",
+          "caption": "Lower Ailing Loran Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_fpsu35FTg1FEtrjWj9kTQN0aE-n86N_MM-DlxbF0X_MngOjiMkB-sgIe3XNIYRYSM-Qgp8MDlPBMuPRuuVpik1Dzys8PsrNsff3twWAeCka_kd6HEpsxwMwHe6NWL6eqNZDellpjnGY/s1600/menu_knowledge_00213.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6522": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sinister_lower_loran_root_chalice.webp",
+          "alt": "Sinister Lower Loran Root Chalice in-game icon (Bloodborne)",
+          "caption": "Sinister Lower Loran Root Chalice (Chalice Dungeon — Sinister Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3GUT8B_qThIskeuCyFwlv3PlfF3rA2WWd3XYziOvwNHtbaUwyFRSkfqaPRKCdOwbf7Z06rXGAogkut2IPG_Xo8poEOgsPCOJ79d7t16k_5kltNJuUvqxMkHL4-rcw9BcPCI5JMR_uU/s1600/menu_knowledge_00214.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6529": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lower_loran_chalice.webp",
+          "alt": "Lower Loran Chalice in-game icon (Bloodborne)",
+          "caption": "Lower Loran Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkzsGcY2roQ3_vCY-Z5tvQv2dIhpaGFz-bgGWc80GoGNyBPpW27_qDw1B1UL-QYtAelalEDevEqmXbjCEzC130arGb7tAnsMrpNXepeGGpeXncNKt2GeAVuWORYdBVhKFgY7p7lhhRe7Y/s1600/menu_knowledge_00200.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6530": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/isz_root_chalice.webp",
+          "alt": "Isz Root Chalice in-game icon (Bloodborne)",
+          "caption": "Isz Root Chalice (Chalice Dungeon — Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgubMJpqEDYn5jHNKPCNS5I_F30d7TcLKz1b2t1zL2Zic7MsmHUwP4Cm-fDrUaArKQqESSzJNyou5KlZCIrdqhD60VkbF0IzIaf50FcoMeDykDeXDSc0iy5R89tT3G2XwPGvquaUe-byVM/s1600/menu_knowledge_00215.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6532": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sinister_isz_root_chalice.webp",
+          "alt": "Sinister Isz Root Chalice in-game icon (Bloodborne)",
+          "caption": "Sinister Isz Root Chalice (Chalice Dungeon — Sinister Root Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLTgyEV4M1P5MUSl8GT2L83V-bC-fvAJSYz8Ve6jyvqr-FKLOAVCib7dSw5OR4h_1cXVRIkTtMgomrx9GoO1MJBv7Vo4o1M9I3Z1vOADrHlSkuEkNCe0-WH8U-GPPr6yZ7Wv37dAZD7IU/s1600/menu_knowledge_00216.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_6539": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/great_isz_chalice.webp",
+          "alt": "Great Isz Chalice in-game icon (Bloodborne)",
+          "caption": "Great Isz Chalice (Chalice Dungeon — Story Holy Chalice) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-chalices-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7rIK6vexKBjWB315hTaXl_s-ByNjLfA9cCZ_Elo74pyjXg8spCm8fgD9d_gTDOmWCBBrTaHb8jS-_O8Ytr-4uOJ6KShT_FaqD0QDLRlMZLieNgACoXAkidiSB8FuRM7Bv9VG4m9JevjU/s1600/menu_knowledge_00201.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

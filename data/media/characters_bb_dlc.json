@@ -1,0 +1,681 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — The Old Hunters (DLC)",
+    "policy": "Authentic in-game screenshots, official FromSoftware/Sony renders/concept art, and canonical in-game relics/runes for unseen lore-only figures only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "lady_maria": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/lady_maria_seated.webp",
+          "alt": "Lady Maria seated silently in the Astral Clocktower",
+          "caption": "Lady Maria of the Astral Clocktower — Seated Vigil",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Lady_Maria_of_the_Astral_Clocktower",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/40/Bloodborne%E2%84%A2_20151125212446.jpg/revision/latest?cb=20151126073241",
+          "kind": "screenshot",
+          "position": "55% 26%",
+          "width": 820,
+          "height": 461,
+          "label": "Astral Clocktower"
+        },
+        {
+          "file": "assets/img/characters/cosmic/lady_maria_blood.webp",
+          "alt": "Lady Maria erupting with forbidden crimson blood-arts in her later phase",
+          "caption": "Lady Maria — Blood & Flame Unleashed",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Lady_Maria_of_the_Astral_Clocktower",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/6/6e/Bloodborne%E2%84%A2_20151207224701.png/revision/latest?cb=20151207210733",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 766,
+          "label": "Blood-Art Phase"
+        }
+      ]
+    },
+    "ludwig": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/ludwig_accursed_v2.webp",
+          "alt": "Ludwig, the Accursed shrieking amidst the Underground Corpse Pile",
+          "caption": "Ludwig, the Accursed — Underground Corpse Pile",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/ludwig-accursed-holy-blade-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBLZA97ldtR-HRuAHWG6J-b5Dd7_EQx4vE2dtRboXIzEW6h6JPUTZjd-krhF2Idtgr0JOUlFWKfE8WAAndpyvcU5z2gJXBV9ryhL4JkD-hbHwln-x9gjgf5oJnt9do70A5IbuYMi-zKJ5C79gr-wK6KgP5Ux6yiHHGzfOBAYbkH45xrpuKmUrXTJhcfeSs/s1920/Screenshot%202023-12-23%2011-34-22.png",
+          "kind": "screenshot",
+          "position": "56% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "The Accursed"
+        },
+        {
+          "file": "assets/img/characters/cosmic/ludwig_holy_blade.webp",
+          "alt": "Ludwig, the Holy Blade unleashing the radiant emerald-cyan Holy Moonlight Sword",
+          "caption": "Ludwig, the Holy Blade — Moonlight Unleashed",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/ludwig-accursed-holy-blade-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjvQAaeWWbhK3RvayktYJET8y_erGlMXp9e7sHpnyBWCn7T_k0ytuI0OUobELf0XR66tSfvluSJkkJ6NXkFDrNV2rT8RxiM6Ubn9TDYPVKKL0KXtMIdIp30bcWc8JRV03voq3YVv7fffjftRuDH_4xtGlZlJjrad-2-L8S-NQINPnZ4nxHvQfB8z4vnTF6/s1920/Screenshot%202023-12-23%2011-45-28.png",
+          "kind": "screenshot",
+          "position": "45% 38%",
+          "width": 820,
+          "height": 461,
+          "label": "The Holy Blade"
+        }
+      ]
+    },
+    "simon_the_harrowed": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/simon_the_harrowed.webp",
+          "alt": "Simon the Harrowed clad in tattered hunter wraps inside the Hunter's Nightmare",
+          "caption": "Simon the Harrowed — Seeker of Secrets",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/simon.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0tX7NTH4RrT7bYI70Vp1h5BWAbj8MFMpD8M9ELYBkGDFjnFIJWBkayk6LCGSDqVr6w-IXk3qF_tAQLEcMJYcXLMAvQYOwiwVmMP6L3M4Q-4VQDXlmTZ-tgUe-LJytRZ0kyI4uFvc4N-4/s1600/Simon.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "brador": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/brador_assassin.webp",
+          "alt": "Brador, Healing Church Assassin draped in the horned scalp of his slain cleric beast friend",
+          "caption": "Brador, Healing Church Assassin — Underground Cells",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/brador.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKO5LWYZK3Tz6gQ4bmLFzYqEUxg_i1RFvhYIEWWYqzzMXihkpMRPKZLTDnFF_OvjhE0I_4TPtvaQoktdBo_42rXd8Wf4bsnF4hT65WMeBTvNontOnx0oMdSqdxEyr3JKmfGEsKLvuESJk/s1600/Brador.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "saint_adeline": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/saint_adeline.webp",
+          "alt": "Saint Adeline bound to her chair inside the Research Hall patient ward",
+          "caption": "Saint Adeline — Blood Saint of the Research Hall",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/blood-saint-adeline.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDXoIl_fxuixGq3rIRBhQQLVWqVATW2yZ8PIESSRzZQdjf9oSjig-NlO-F31jXpPGRtfjeZUfuWZWWyk-oHRCIQQ87zanrZrk1k7qlqNoVPcjSo20R1z0S-Ge982xs7X2m0frq3zI0ehw/s1600/Adeline.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "fishing_hamlet_priest": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/fishing_hamlet_priest.webp",
+          "alt": "The accursed Fishing Hamlet Priest wandering the rain-soaked village lane",
+          "caption": "Fishing Hamlet Priest — Speaker of Mother Kos's Curse",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/12/fishing-hamlet-priest.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNJRK-6XZQIxiLv5NM2rYn63HZXdfB_SnDCzQ3X7M_MbSlnjmpqtd3-nMjBJwFcdE4iq7jVr5K4qdK_JGK9hWCfwAC2QZsEuthPVb2XmTUj439ShloHllyShfCLDLZPzRZJVuw_ji4et4/s1600/Priest.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "yamamura": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/yamamura.webp",
+          "alt": "Old Hunter Yamamura the Wanderer in his eastern khaki haori inside the Underground Cells",
+          "caption": "Old Hunter Yamamura the Wanderer — Underground Cells",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/yamamura-wanderer.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFIKyItOATOygboh79zgxM_awabWKcVQUHa9sPFeOff0kv62nJ919RGwAokLtdDFLgFb0zgvs4qXC-Edpvz77vPOzBnq5S7YDtb4mwGfotKHVevG11V3Jz3xDH5qG8rhMkTL0k6feSrkc/s1600/Yamamura.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "gratia": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/gratia_corpse.webp",
+          "alt": "Simple Gratia's hulking corpse locked inside the Underground Cells",
+          "caption": "Simple Gratia — Fallen Old Hunter in the Underground Cells",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Simple_Gratia",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/a/a9/Gratia_%E2%84%961.png/revision/latest?cb=20170927125107",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 820,
+          "height": 661
+        }
+      ]
+    },
+    "ludwigs_corpse_pile_survivor": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/ludwigs_corpse_pile_survivor.webp",
+          "alt": "The flayed, talking corpse fused outside Ludwig's Underground Corpse Pile",
+          "caption": "Talking Corpse of the Underground Corpse Pile",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Underground_Corpse_Pile",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/0d/Underground_Corpse_Pile%2C_Corpse_NPC.jpg/revision/latest?cb=20190503130732",
+          "kind": "screenshot",
+          "position": "62% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "research_hall_patients": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/research_hall_patient_fists.webp",
+          "alt": "An enlarged-head Research Hall Patient lashing out in frenzy",
+          "caption": "Research Hall Patient — Enlarged Head Subject",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/clocktower-patient-fists.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiASq2djOwpR-sVhyPInqZZqepenQzDN8PpVLlu_CYs6SPYwnwMZxrnYCfNoIj8JdayQs2XKEM0sP8NsHSqa7atOofGlpZEzXrQ3hFvLP5RqGKqlBLyzDpD59ef1YnFXAunBbIYPzuFqUw/s1600/Clocktower+Patient+Fists+01.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 820,
+          "height": 461,
+          "label": "Enlarged Head"
+        },
+        {
+          "file": "assets/img/characters/cosmic/research_hall_patient_stand.webp",
+          "alt": "A Research Hall Patient wielding an iron blood-transfusion stand",
+          "caption": "Research Hall Patient — Transfusion Stand Inmate",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/clocktower-patient-transfusion-stand.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaGguzj2AYpm_ZdRl0SLuC73Xg8OUdrFkIpsvV3ZHupSnr866WBTLuv-dpWyVXL7hRBsa6pa5tx-n9W1PbI5zF-XjRf9OKccvfXeMcHb5qXcpfML3EdNuIpbOKJMkY5_oxQTKGrSVcvz0/s1600/Clocktower+Patient+Stand.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 252,
+          "height": 252,
+          "label": "Transfusion Stand"
+        }
+      ]
+    },
+    "gatling_gun_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/gatling_gun_hunter.webp",
+          "alt": "The Blood-Drunk Gatling Gun Hunter lurking inside the Hunter's Nightmare blood cavern",
+          "caption": "Blood-Drunk Gatling Gun Hunter — Djura's Youngest Companion",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/djuras-disciple.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGAA0kaV6Dh90Q-PlSCcsOqP8i-TmLo6UDNT4yScKK2KWdfmX-HJ3DWMqNOxoAqWYPD2QpekqVOn8KmI9W6FtqsZ8TI2kI0t2tDDyc5q199GjPC1I_UIbrkCpQev-TRKbfd96s2745BZU/s252/Djuras+Disciple.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "yahargul_blacksky_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/yahargul_blacksky_hunter.webp",
+          "alt": "Iron-helmed Yahar'gul Hunter of the Hunter's Nightmare Surgery Precinct",
+          "caption": "Blacksky Eye Collector — Yahar'gul Hunter of the Nightmare",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/yahargul-hunter-church-pick-repeating.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLcUHrVSCYkK6ql7e8FdUMvBhTeAMSDPYksjktNRmK7Xqov2czoVeNYj2eLteTKrQd6cyg40NfMO5nMyIJLX-HHFH8m90GvFGvn_9O0vO26J6mKu78Oj64ONOBZxVhGr9K_KpmkaKHbYw/s252/Yahargul+Hunter+Church+Pick.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "holy_blade_church_doctors": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/nightmare_executioner.webp",
+          "alt": "Hulking tentacle-faced Nightmare Executioner guarding the Nightmare Grand Cathedral",
+          "caption": "Nightmare Executioner — Tentacle-Faced Cathedral Guardian",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/12/nightmare-executioner-axe.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeRukemMtHrvKR-wH4OvbJudJJoc7imvS9Z6TAUzdFYA7MQnVdfryJTKNrwojVvvWPmnIUP-qnFWA3jt73QZqc69ka9HH1lf_7UvpJ0t0DG4vzsRSqNiXBBA8so9XUGOeupUxO7ZPa8XI/s1600/Nightmare+Executioner.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 252,
+          "height": 252,
+          "label": "Nightmare Executioner"
+        },
+        {
+          "file": "assets/img/characters/cosmic/nightmare_church_doctor.webp",
+          "alt": "Holy Blade Church Doctor defending the Nightmare Cathedral precinct",
+          "caption": "Nightmare Church Doctor — Holy Blade Sentinel",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/church-doctor-ludwigs-holy-blade.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiphB7ex8V3CLOuLlLKDSHgmiJE8Lt_YR_iqlx_J0Bq35qpess6crVMLZ5kJU_QiMm0CQ1c0Lby4MeOP2znw5SeMhMHq5L2y2Gl7CElh-DHxr3bsFSu83ZS3od-wDp5TnP7YmqGkBvuotI/s252/Church+Doctor+RPistol+LHB.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252,
+          "label": "Church Doctor"
+        }
+      ]
+    },
+    "shark_giants": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/shark_giants_anchor.webp",
+          "alt": "Massive anchor-wielding Giant Fishman prowling the Fishing Hamlet",
+          "caption": "Giant Fishman (Shark-Giant) — Fishing Hamlet",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/giant-fishman-anchor.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpSuzSLbHVOgz2PTCbYwYD1vRebyvUj9gvJl3fXacYGcfjiva3RAVFjg1lzjFeTJGAbEFLcit9o_9-e87EER6uvNcHJ8GXJ3uxppidrrPrf0koF5SVDDzuCYz5dOycR5DHeq9yXPcwHLdpU8LsXXzdTcLeir7GmotiPN_oYBYEAt7onPQ8iJha2kAKjQ/s1600/2.png",
+          "kind": "screenshot",
+          "position": "50% 34%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "bradors_cleric_beast_compatriot": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/bradors_testimony_emblem.webp",
+          "alt": "Brador's Testimony: the blood-soaked horned scalp of his slain Cleric Beast compatriot",
+          "caption": "Represented by Brador's Testimony (Flayed Cleric Beast Scalp)",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Brador%27s_Testimony",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/c7/Brador%27s_Testimony.jpg/revision/latest?cb=20170510181518",
+          "kind": "emblem",
+          "position": "50% 45%",
+          "width": 402,
+          "height": 409
+        }
+      ]
+    },
+    "adelines_doctor_brother": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/adelines_brother_fluid.webp",
+          "alt": "Brain Fluid extracted from Saint Adeline during her brother's Research Hall experiments",
+          "caption": "Represented by Research Hall Brain Fluid",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Brain_Fluid",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/ca/Brain_Fluid.png/revision/latest?cb=20161227204915",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 401,
+          "height": 401
+        }
+      ]
+    },
+    "robin_egg_patient_of_maria": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/robin_egg_patient.webp",
+          "alt": "The swollen-headed Research Hall patient pleading to Lady Maria about becoming a robin egg",
+          "caption": "Robin-Egg Petitioner — Research Hall 4-5F Platform",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/06/non-hostile-clocktower-patients.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiU-lTc3JZFOUNMvfWEOfbUWOpysLhoFOPioYMAeH2SRyPIRmFtkmWBLJTiZNrjAmLLHfxaXBOGG1tCqamYN3UDjz-iCxffzmq7ufnYswjD5O5NMrrAZLL4Vion9qEkWKi0M-zKRE69uvg/s1600/8.png",
+          "kind": "screenshot",
+          "position": "50% 52%",
+          "width": 820,
+          "height": 461,
+          "label": "Robin-Egg Petitioner"
+        },
+        {
+          "file": "assets/img/characters/cosmic/plip_plop_patient.webp",
+          "alt": "The blindfolded Research Hall patient murmuring 'Plip, plop, splish, splash'",
+          "caption": "Plip-Plop Petitioner — Research Hall 2F",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/06/non-hostile-clocktower-patients.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhW77f2wVkOTaMJW4kFe5V9FZ0ScUh39Q0f4roowqcuD5EZ7qP3YvLFEeFKACud9XS5dt9co90ji16JNOe3Y9UjiT0URGVUEInM1tugHn8JuOGHiyapY2yiZAucwzh-s5kHlM2xxKxq8N0/s1600/2.png",
+          "kind": "screenshot",
+          "position": "58% 36%",
+          "width": 820,
+          "height": 461,
+          "label": "Plip-Plop Petitioner"
+        }
+      ]
+    },
+    "wheelchair_chirurgeons_research_hall": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/wheelchair_chirurgeons.webp",
+          "alt": "An aged Research Hall Wheelchair Chirurgeon armed with a Rosmarinus sprayer",
+          "caption": "Research Hall Wheelchair Chirurgeon — Rosmarinus Clinician",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/wheelchair-huntsman-rosmarinus.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj02I9XNkT_STPvTtz2z07dlhGgD0TrqvihZMzaJkwwwFyPdNkKgvWOsOVg1WsPHSXxA82ntoqLAZcdainfi65PvpI6RkNmtgY-QQm_5z4BJOFFHHrO6ltN68O4Q8WWGeRj2iI8d7bwBdZE/s1600/Wheelchair+Huntsman+%2528Rosmarinus%2529.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "old_hunters_of_the_nightmare": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/old_hunter_saif.webp",
+          "alt": "A blood-drunk Old Hunter stalking the Hunter's Nightmare with a Beasthunter Saif",
+          "caption": "Blood-Drunk Old Hunter — Beasthunter Saif",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/12/old-hunter-beasthunter-saif.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC4ojIxOh8HdgRF4XUyPAHh01KPpnVWr7cKJK_RbinAQfXJiJbSZc9OmwmmqQPWWJXmDrbHE2D-VFpeSfBI6l_5fa2Z4OTGdc0FAJZV5UUp2NS6lDRGgbdAQu3KiZ8z2bf4_wsMWuvdTY/s1600/Old+Hunter+Saif.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252,
+          "label": "Beasthunter Saif"
+        },
+        {
+          "file": "assets/img/characters/cosmic/old_hunter_cutter.webp",
+          "alt": "A blood-drunk Old Hunter swinging a serrated iron Beast Cutter",
+          "caption": "Blood-Drunk Old Hunter — Beast Cutter",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/12/old-hunter-beast-cutter-blunderbuss.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4I-uaIOv9ocYu6-Q2fvaEXrKihOkeXUac0RN0vMPna7EoMejhI5fI_j-zITPQ1wDvkdSHUwTZ4H4S2YZed5gum7F_TFHEy6ERx39UvH6q_n7dFsKYvdKstFI_B4GfNMOcguKTet63M5k/s1600/Old+Hunter+Beast+Cutter.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252,
+          "label": "Beast Cutter"
+        }
+      ]
+    },
+    "beast_claw_hunter_nightmare": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/beast_claw_hunter_nightmare.webp",
+          "alt": "The feral Beast-Embrace Hunter crouched above the Hunter's Nightmare river of blood",
+          "caption": "Feral Beast-Embrace Hunter — River of Blood Terrace",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/bestial-hunter.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6h9doq3StEFCuMnLA_cUN2KbsF8b4_zdLGn26kXb0pWzbQfiQOTPb1PzDKup304LqlUHkK5g1Q4KDDxGC7AtAZrsXvp06gqdAkemofEvr5fVGvHfhtgoYxvZ5ROYIFDTLwx63keU-iFY/s252/Bestial+Hunter.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "nightmare_white_church_prayer_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/nightmare_white_vicar.webp",
+          "alt": "White-garbed Healing Church physician kneeling in prayer before the Surgery Altar",
+          "caption": "White-Garb Praying Doctor — Nightmare Surgery Altar",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/church-doctor-threaded-cane.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYBDXwtUMNZMa4_X75Z3SjH1uzyJa-vShFFywQVifl_AnYvg5moujp2I25P70f4zVsx11VR1kWcz3YzywGO3oN18yCFaCwDrdncIuaxeZm9WAuP0gQ-HA3xMcTuqbkk99RB1vQcvum2Qc/s1600/Church+Doctor+Cane3.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 820,
+          "height": 461,
+          "label": "White-Garb Doctor"
+        },
+        {
+          "file": "assets/img/characters/cosmic/nightmare_black_guardian.webp",
+          "alt": "Black-garbed Healing Church sentinel standing guard beside the Surgery Altar",
+          "caption": "Black-Garb Cathedral Guardian — Nightmare Surgery Altar",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/church-doctor-threaded-cane-repeating.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfyFk-fSxDq1Ndzda3_nTtWucnGjEtmLmR8QBPW7I4chrI0zeB4-mHc83czVN_nXmlsZw6EZ3Z371V_6IdeA9fq_UDQHP9aydpiI5JyX7EaPFwAOvsGm9aWcjQItAEg3_qlVnWcIWI7XQ/s252/Church+Doctor+Cane+RPistol.png",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 252,
+          "height": 252,
+          "label": "Black-Garb Guardian"
+        }
+      ]
+    },
+    "ludwigs_guiding_light_sprites": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/ludwigs_guidance_v2.webp",
+          "alt": "The Guidance Caryll Rune inspired by Ludwig's dancing tiny beings of light",
+          "caption": "Represented by the Guidance Caryll Rune",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/guidance.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzAKmzBkf92s1WnS2JTR5Vzea2Zh9gRiACN6vRWqqDu902SYyP1FN4hmtAnIt-sptQyT9xsCVGWEI7ysRG-AoflfUZLJqbMA83H9c6D9n6F12XVx6aq5cxPwBb-AQlAacG_AQpxiv2Y3cE/s1600/Guidance+t2.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 406,
+          "height": 407,
+          "label": "Guidance Rune"
+        },
+        {
+          "file": "assets/img/characters/cosmic/ludwigs_moonlight_sword.webp",
+          "alt": "The Holy Moonlight Sword whose lunar aura accompanied Ludwig's guiding sprites",
+          "caption": "Represented by the Holy Moonlight Sword",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Holy_Moonlight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/2/2a/Holy_Moonlight_Sword.jpg/revision/latest?cb=20170606123908",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407,
+          "label": "Holy Moonlight Sword"
+        }
+      ]
+    },
+    "fishmen_villagers_of_hamlet": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/fishman_harpoon.webp",
+          "alt": "A mutated Fishman Villager of the Fishing Hamlet clutching a whaling harpoon",
+          "caption": "Fishman Villager — Fishing Hamlet Whaler",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/fishman-melee-harpoon.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZxxGO-DU67XxiZdlWncDQ1XE1RxvvETIeuC_jwS0pGeE0O68U5gxfmmN5s4sDyIadBw-LzY-LX4F62v54oEAkfhqq0gAje4pFowRLH36jZabRxP_ZKZJAkkDHLIauXy_KRStuf_qXDjU/s1600/Fishman+Melee+Harpoon.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "snail_women_and_shell_maidens": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/snail_woman_shell.webp",
+          "alt": "A spiral-shelled Shell Maiden crawling along the Fishing Hamlet coast",
+          "caption": "Shell Maiden — Fishing Hamlet Coast",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/snail-woman-shell.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFrLjpaACVxoRqo_YnoV5ET0fs5IA-bFngTBnEKpOfe6h0h7AYGPGU8zB89IIvctrLeqpeHmRDVOwHMT0wT9ThAaqdM5YaU_e-SRQh3Pn6pd0uft2gc8XmwlFlCdNDubdV3UzNCCwRtvA/s1600/Snail+Woman+Shell.png",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 252,
+          "height": 252,
+          "label": "Shell Maiden"
+        },
+        {
+          "file": "assets/img/characters/cosmic/snail_woman_bare.webp",
+          "alt": "A bare Snail Woman supplicant emerging in the coastal caverns of Kos",
+          "caption": "Snail Woman — Coastline Caverns of Kos",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/snail-woman-bare.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisfhv4msUC1kUgxZepNlKXaGX9lUmNvFmVw65Q8IaC9aU0qi9GzAWn9rMw1wcNEERp1BmzvvkEuR56gRC_pOFmFv_938x-D4fKksZNaYzkGRWKS1NAYs2xHgy_6FZeuQvfueu8Hb531Ro/s1600/Snail+Woman+Bare.png",
+          "kind": "screenshot",
+          "position": "50% 38%",
+          "width": 252,
+          "height": 252,
+          "label": "Bare Snail Woman"
+        }
+      ]
+    },
+    "fish_mages_skull_chanters": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/fish_mage_curse.webp",
+          "alt": "A purple-cowled Accursed Skull-Chanter invoking violet skulls in the Fishing Hamlet",
+          "caption": "Accursed Skull-Chanter (Baneful Chanter) — Fishing Hamlet",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/fishman-mage-curse.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg24lwAxxqwGdKkr5CQ6yqVBykuHw9joe2irbxCHCWMjukdHZ5_3TuH1ucDM4oQR8NEWoiqzNAbivcWpmg4HhL_A2IYmLxcR5Pzx_uQd_0xvSWcQA8cux79-TmQkm2P1VLzG6balyqmZsY/s1600/Fishman+Mage+Curse.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 252,
+          "height": 252,
+          "label": "Skull-Chanter"
+        },
+        {
+          "file": "assets/img/characters/cosmic/fish_mage_staff.webp",
+          "alt": "A Fishing Hamlet Sea Shaman wielding an ornate coastal staff",
+          "caption": "Sea Shaman — Fishing Hamlet",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2016/07/fishman-mage-staff.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYMaFHZ4G4MW0cVDWPeDs7RA9hGGay-Pm1vtjbScm-Bs5SzyN0bMpg6u3NV0LOLy3bDmztIHQeRyMCIz8FXY0uGzENU_dbOxEC2JiAprqf4Ap_gHjMIjUjEFBKQJ1dkI9uPRHDdn_Dtgc/s1600/Fishman+Mage+Staff.png",
+          "kind": "screenshot",
+          "position": "50% 26%",
+          "width": 252,
+          "height": 252,
+          "label": "Staff Shaman"
+        }
+      ]
+    },
+    "orphan_black_phantom_shadow": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/orphan_black_phantom_shadow.webp",
+          "alt": "The silent black phantom shadow of the Orphan rising peacefully over Mother Kos's carcass",
+          "caption": "The Sweet Child's Dark Shadow — Fishing Hamlet Coast",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Kos",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/ea/Kos_%28spirit_of_the_orphan_1%29.jpg/revision/latest?cb=20170602232706",
+          "kind": "screenshot",
+          "position": "40% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "blind_puddle_patient_research_hall": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/blind_puddle_patient.webp",
+          "alt": "The blind Research Hall patient patting the flooded floor in search of dropped eyes",
+          "caption": "Blind Eye-Searching Patient — Research Hall Ground Floor",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/06/non-hostile-clocktower-patients.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1vF5nt-OTi27CkC_nDfFIW9XcW56oUGnD2nUtoY_tAIrhnCJ0HfNRJ8ws_o4cc7sz9b2fMZVIfJ2-kfqnKzj0u100xBURsCNf8oN7njFMMHl1hsSZqpIYXbmYxKYeg1uY7FqqkHr2jGc/s1600/1.png",
+          "kind": "screenshot",
+          "position": "45% 42%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "lumenflower_balcony_patient": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/lumenflower_balcony_top.webp",
+          "alt": "A contemplative Research Hall patient gazing toward the bright Lumenflower windows",
+          "caption": "Lumenflower Window & Balcony Patient — Research Hall",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/06/non-hostile-clocktower-patients.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhInozbRn502BbIjBXIRynrhp11MX7eobjwudMKSWm0DX_LgRjtZCaQL2Kk2YaIl_v4GBm4CHm93zq8oh8sEveyrBgGFg3-t3Vknqzs7I2NvxVFIgbYEvmLr6YaOuBQBO_5fqDJUByu7FM/s1600/10.png",
+          "kind": "screenshot",
+          "position": "68% 36%",
+          "width": 820,
+          "height": 461,
+          "label": "Window Petitioner"
+        },
+        {
+          "file": "assets/img/characters/cosmic/lumenflower_rafters.webp",
+          "alt": "An ecstatic Research Hall petitioner dissolved along the upper wooden rafters",
+          "caption": "Upper Rafters Confession Petitioner — Research Hall",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/06/non-hostile-clocktower-patients.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDzG3-keX4mo8GvLFhRPlxwbc1V2WamKa8PBYSmElzFDrxX6YNg4TxbHFo3rrFfJ909-V67U9V_RR5PMb4OXcrCIepyATKhNizwyKJy6_Ho6chV9PsLR8SF9cTm0jGyQO1ZmfhOygiaas/s1600/9.png",
+          "kind": "screenshot",
+          "position": "42% 52%",
+          "width": 820,
+          "height": 461,
+          "label": "Upper Rafters"
+        }
+      ]
+    },
+    "jailed_church_hunter_underground_cell": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/jailed_church_hunter_cell.webp",
+          "alt": "The dark waterlogged Underground Cell block holding the imprisoned Healing Church hunter behind iron bars",
+          "caption": "Jailed Church Hunter — Underground Cell Corridor",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Underground_Cell",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/3f/Sj1VmK0.jpg/revision/latest?cb=20171220031044",
+          "kind": "screenshot",
+          "position": "80% 46%",
+          "width": 820,
+          "height": 461,
+          "label": "Cell Block"
+        },
+        {
+          "file": "assets/img/characters/cosmic/jailed_church_cell_art.webp",
+          "alt": "Official FromSoftware concept art of the waterlogged Underground Cell corridor",
+          "caption": "Underground Cell Block — Official Concept Art",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Underground_Cell",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/2/22/Underground_Cell_concept_art.jpg/revision/latest?cb=20180726130935",
+          "kind": "official_art",
+          "position": "50% 48%",
+          "width": 820,
+          "height": 583,
+          "label": "Underground Cells"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Tomb Prospectors, Summons & Rival Hunters",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "constable_brother_of_valtr": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/constable_brother_of_valtr.webp",
+          "alt": "The One-Eyed Iron Helm and foreign Constable's uniform recovered from fallen corpses in the Hunter's Nightmare",
+          "caption": "Represented by the Constable's Set in the Hunter's Nightmare",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/constables-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ5zTti2FfhyYdH__zSe1InXS4MQ7W-7zzP6imiSUHZ3n8TVCH_Vn0UpUiiWB0G5N9S6FQZPrOETPdUw-zijdGfLB44tSMcu5EUHt2qd-3ezXs242L3ljqNNjpQOS6rqvpx12mi48eCl-G0go0snOMb4cY6adewIdOHXEqf3yHfhDgis0ktOvQwN3dKe0V/s1920/Screenshot%202023-12-26%2019-00-41.png",
+          "kind": "emblem",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "damian_of_mensis": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/damian_of_mensis.webp",
+          "alt": "Mensis Scholar Damian summoned via the Old Hunter Bell wearing Student Uniform and carrying the Loch Shield and Threaded Cane",
+          "caption": "Mensis Scholar Damian — Old Hunter Bell Summon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvjzfgGdF6MPRsiMhlEZEJgXODYUNZgXd2Dysg3rQzBcUg8JBCs-ZJ69HYJv-IQHPH_lXdIRt4eTxEt1ChQxC5O4Z8Nsi8toYSma7QO_2NippK0bNTClfeL56aLtMQiOnMFzQ-jmQoePDqYQ0upKV9LplOJzV8uN11Noi1SCF39yMWwAoIUNMRx98Sp4v2/s1920/Screenshot%202024-09-13%2017-21-42.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "defector_antal": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/defector_antal.webp",
+          "alt": "Defector Antal of Yahar'gul summoned in Yahar'gul Black Garb wielding the Church Pick",
+          "caption": "Defector Antal of Yahar'gul — Old Hunter Bell Summon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxrq9RE9KYhOBAhRYKHOYBefN5DmNuLVDfkUMvrsJEskYjH6lrcP3A8BVZ-jTjhsQ5pkdspNH6Pd9MltWxqwt6HvK-t0MQV46gSZUGVglU1eg-r0FHFbVHKYJYVePYh14IQyAWTfFATWfALIPGSWyLoKW9Jym3HLszwD4WPwpxsiwOrX5zaYDVwjOQBbMk/s1920/Screenshot%202024-09-17%2020-03-11.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "prospector_olek": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/prospector_olek.webp",
+          "alt": "Tomb Prospector Olek summoned inside the Pthumerian Chalice Dungeons bearing the Kirkhammer and Hunter's Torch",
+          "caption": "Tomb Prospector Olek — Pthumerian Labyrinth Summon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLn2EGCe-ajA1aLXt-7K5rXRs9ttq0bGI_uHB7U4aOWM6O03kx-q1sW_UpRBZK7HFqO65QneB2fA9SMzdAKCdxtxSex-T4a1RLafbSyegAga0KN8MZnfy6VrE7D7Gr-4TC27xm_MSSL9NNroRUvvhmUzZ-b05bgex7RKhKQaWnasiwgcMGUDuq2NsdVa7G/s1920/Screenshot%202024-11-05%2019-51-33.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "prospector_gremia": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/prospector_gremia.webp",
+          "alt": "Close portrait of Tomb Prospector Sir Gremia beneath his Tomb Prospector Hood inside the Pthumerian Chalice Dungeons",
+          "caption": "Tomb Prospector Gremia (Sir Gremia) — Chalice Summon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhrZcA8GlMwFiM6mF4QfrEdkBMH0eovpgpgiEkGY0i87kUtahWjT_52X-PpeGA3P1rcRH4ogLrE7T7emBxDwArkXMPo9096_4_U1ColpR_hZ4IZjwq4plKuPORuO2ZJSGkoY2dOvX_AK1nwPnXWwBJKQ37SMKrTLRKOz7aWVOYvICbh-6Qw_r3O2nq9cSN/s1920/Screenshot%202024-11-05%2021-01-14.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "old_hunter_henriett": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/old_hunter_henriett_full.webp",
+          "alt": "Old Hunter Henriett summoned in Decorative Old Hunter Garb and Knight's Wig wielding the Kirkhammer",
+          "caption": "Old Hunter Henriett — Old Hunter Bell Summon",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2cjcisLshayfAxM0k2OIyvOy8Lx4Ab0RKPRH2DjBVkIYNR-mAW5NrflpQaRb2XRwdv_bLAVHo3TEHqbRN3DzhAYP83hCCiVB0OMfl2r0ZN4x3lTh9HSjG_hs5HZnCmRW2SGgnZRJz3ZZbr0g_xqsi8ouMpRo82ZTgAneGBWWXLMr3Nl421UpyDmmQ7KCC/s1920/Screenshot%202024-09-18%2023-06-43.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Old Hunter Summon"
+        },
+        {
+          "file": "assets/img/characters/yharnam/old_hunter_henriett_profile.webp",
+          "alt": "Close profile of Old Hunter Henriett's silver Knight's Wig beneath her Old Hunter cap",
+          "caption": "Old Hunter Henriett — Silver-Wigged Veteran",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiziIjuaJQcQY7Q9nA97CtqBesC90mc0OgoFsFETttTVeGvbKi26Ok6pY9czAEX_Ej8V1dOC-GCy46w73xooa_sB4tbwskFaOmfppUshRY_tEURH25bPWwIVN_euPUiIWRHBg5dTZWEkCuSHQyvi4rqG-mx-rss2EmnOJt5eB6Yu19Q3-ZeKC80oJbKKpWL/s1920/Screenshot%202024-09-19%2021-33-45.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Close Profile"
+        }
+      ]
+    },
+    "queen_killer": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/queen_killer_full.webp",
+          "alt": "Bare-chested Queen Killer summoned in the Defiled and Pthumeru Ihyll chalices wearing the conical Gold Ardeo and carrying Logarius' Wheel",
+          "caption": "Queen Killer — Pthumeru Ihyll & Defiled Chalice Summon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW7Le7miZ__OZnOSi8W5Y_DI677pNezS1DK0sOUSM-LULtxcGA4HVyot0veWNpd1zr-zmesYfXcmVBBkJukbb3Uy0DWWFot8SBeiFRuXXjQxpbK83mEBBLXD6OvKPHqg4mOzYkxJfBj-5oXdzsPzS_pwaLEE8IbqNTQAaEuGS0dKA3rBtoSmbwYGJOhP83/s1920/Screenshot%202024-11-05%2019-30-50.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Gold Ardeo Zealot"
+        },
+        {
+          "file": "assets/img/characters/yharnam/queen_killer_wheel.webp",
+          "alt": "Close view of Queen Killer's Gold Ardeo helmet and Logarius' Wheel in the Chalice Labyrinth",
+          "caption": "Queen Killer — Bearer of Logarius' Wheel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6gXr3NfpbGYOykIyg549vzBH7swNEL2zooZvDre5eDxN8zWPN3Q6A9v5GonlMQ5bk4qE08eohleTeFEd6jgcASMt3UDxAe1ALaY_G798F0zZ_eWMvApa1o8kVw-Sp92gBVO6cUD19N24qeLO8dnUsM6Mt-gqrqfRaYeoxb0rwA3ikUBrWLfbXncmjKN_x/s1920/Screenshot%202024-11-05%2019-32-14.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Logarius' Wheel"
+        }
+      ]
+    },
+    "vitus_old_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/vitus_old_hunter.webp",
+          "alt": "Old Hunter Vitus summoned in Ailing Loran clad in Yahar'gul Black Garb with Beasthunter Saif and Torch",
+          "caption": "Old Hunter Vitus — Ailing Loran Summon",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg5h0CN8-6QUhUeRe4rYe1Hh-aKp22ltsyq0BBsgwhX7gren3-mu8p4w0_McAFAspLAo_COYtQVU2Qp0GWoN1aSZjTYNpeZj2vxEzza_Mgd4eMcp9i80-IzMg1F5xnnQB_l5chCqhemDsHMKN8AGBsQ3ijasGQr9bd8ynIKYFOlUaViSKNrtvKQEZQrCjl/s1920/Screenshot%202024-11-05%2018-29-51.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "madman_wallar": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/madman_wallar.webp",
+          "alt": "Madman Wallar summoned in Hintertomb wearing the Graveguard Mask and wielding the Amygdalan Arm",
+          "caption": "Madman Wallar — Hintertomb & Loran Summon",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEierEsgvVdXKA5EilFDXDGJ49D98cUcUUruaZeZxwrcd51pilv_m9G7TZO-K4JKDs1oFSjbW8kgCAqwjmeIDeVwc-N-d0GqpJ0vvrrIb24_1sQIFEGDjuVhskr0tRF52lGbsifFgXcdWgr9FO6BcPbVxbBpEF8kZdWMjYlvxZ8Renymo6QdpdaFpWDGLuLc/s1920/Screenshot%202024-11-05%2020-18-23.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "beastclaw_jozef": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/beastclaw_jozef.webp",
+          "alt": "Beastclaw Jozef summoned in Ashen Hunter Garb armed with feral Beast Claws in the Chalice Dungeons",
+          "caption": "Beastclaw Jozef — Lower Hintertomb & Loran Summon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCtIaFRWNmWQI0O9v_25UV01dRBSkiRgLbI-zM0qkfMDzL8jTw_-CV_6aOAxj97Oqu1dd2NB5Apz5YqZbly0HruqgA-HePzqZmlUw6r6aV9VgDY8Gy8rVCiik7QyhkQtM8t-0PRXK98gP3DgorqTjOpUJ57GtP46lnHjo2UZxfpaVauOgUv1o-oRvufECj/s1920/Screenshot%202024-11-05%2018-58-17.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "yahargul_unseen_trio": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/yahargul_trio_beastclaw.webp",
+          "alt": "The Beast Claw Yahar'gul Hunter lunging with dual Beast Claws inside the Unseen Chapel under the Blood Moon",
+          "caption": "Yahar'gul Unseen Trio — Beast Claw Hunter",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/yahargul-hunter-beast-claw-hunter.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOcPLbWMwD89cysWirmqDR9nPh4UBC8ZLW84gaQsfHFZ0LS1KnACt2liqf3Yrgl6E1uVBGufY1e0q6x56WlCVeD61XWq7hozUhxEYamd937bykiODZu7nBg8A6ql7Z8KsYyR9oIDpbKoP_uuuLfyf0EyivLrkc3LiOFAtl4HrrSnOkwjapCZa5mnB2B9X3/s1920/Screenshot%202023-08-18%2020-58-08.png",
+          "kind": "screenshot",
+          "position": "48% 24%",
+          "width": 820,
+          "height": 461,
+          "label": "Beast Claw Hunter"
+        },
+        {
+          "file": "assets/img/characters/yharnam/yahargul_trio_cannon.webp",
+          "alt": "The hooded Iron-Helmed Rifle Spear and Cannon hunter of the Yahar'gul Unseen Chapel triad",
+          "caption": "Yahar'gul Unseen Trio — Rifle Spear & Cannon Hunter",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/yahargul-hunter-rifle-spear-cannon.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnac2Lc36raneiV1yfnrS-nDMVUNiE8V-nBAp4U1PUlVuIy7uVj8da-uoHcQGDzrq5r34NyNmScmx5Ray_QKXT-wJyBAPUOX5o91Q810EkennDFOFvetXoog835aQHwaU6PzeYTCHJ9Ii-S8A1beSupS22seAWvnc0Fn1Ig7POHJfTD3YJ_sjZG4telMVZ/s1920/Screenshot%202023-08-18%2021-28-26.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Rifle Spear & Cannon"
+        }
+      ]
+    },
+    "cathedral_ward_rifle_spear_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cathedral_ward_rifle_spear_hunter.webp",
+          "alt": "The hostile Rifle Spear and Ludwig's Rifle hunter patrolling the mist-shrouded terrace east of the Grand Cathedral",
+          "caption": "Cathedral Ward Rifle Spear & Ludwig's Rifle Sentry",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/yahargul-hunter-rifle-spear-ludwigs.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7zuGZsnMnm5PzOqDN1ivcO7v5LyIfwUU3EVFCL5WcmqeqwZtFVGYgFG5XSHByJ8aeK5Iq5PGLgw8JxkSbAS1eskRNc-cNaGUfReBXj-cU56T90zIxeZTNA-snAbA2dJTHYfWliUtU441dLITH1Q1JJJlSsjAAgzGcReFbbqy2cWWhztZ8Rg9tb1ADRoAd/s1920/Screenshot%202023-08-29%2013-44-14.png",
+          "kind": "screenshot",
+          "position": "46% 24%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "yahargul_tonitrus_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/yahargul_tonitrus_hunter.webp",
+          "alt": "The Yahar'gul Tonitrus and Wooden Shield sentry unleashing crackling blue bolt sparks east of the Grand Cathedral",
+          "caption": "Yahar'gul Tonitrus & Wooden Shield Sentry — Cathedral Flank",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/yahargul-hunter-tonitrus-wooden-shield.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbVmY5vyd7TQLbxNX9h8FIEfmFzCJT-pEnt_9TbNYEjXoQ4VeBsJSaAN8lx0GVew9hT_d_oaEWWSriU2F7EdWvw58_dypi8MUaWT8jj7j1pi4avkHxCbVC6eAGe1Ej75S1d8iQqoXuCQGB88kNl_YHN_BhX0TYxKZmb0ScbcbAhV34GuK1rXNwf1G5RZ7B/s1920/Screenshot%202023-08-29%2013-37-04.png",
+          "kind": "screenshot",
+          "position": "55% 26%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "nightmare_frontier_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/nightmare_frontier_hunter1.webp",
+          "alt": "The first rival hunter of the Nightmare Frontier wearing the Yharnam Hunter Cap and banded cloak",
+          "caption": "Nightmare Frontier Rival Hunter — Saw Spear Outrider",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/hunters-of-despair-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_olnvTOquq5uL4-4JrfTAin1vSBpXU4c7-sTyTdOzpVrBfKKu7abdGtOUwMcBk724Mm7BNXiWb1SdKA5zbz4vxRWVeD3RO7BRaXDR6OLUkR_A3NmjEfZjvP28y4VORxAsS493gSXEhzb1drJPkDbwawUcEdVdHFKt2kbM74LGSKD4J-2ItPcF9x5WnHKd/s1920/Screenshot%202023-08-17%2012-24-57.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Saw Spear Hunter"
+        },
+        {
+          "file": "assets/img/characters/yharnam/nightmare_frontier_hunter2.webp",
+          "alt": "The second rival hunter of the Nightmare Frontier wearing a tall Top Hat and Tomb Prospector vestments",
+          "caption": "Nightmare Frontier Rival Hunter — Top-Hatted Duelist",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/hunters-of-despair-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicg7c0954vwZ686fO6ptsku4-C0E0yl0rrebXASzoNtDuP4HoHwiTUhuwAeTo4bEDo7dPtE8t2Gyo2_k6zA6ugTEJJQnNoDBGW-Av9lkObgcpPHoiSExWestjvLm0Z4_ZJfioeOWSS1E2r8Pg7cGRgNrzzQrAcvqXC02WbvvVWHhZqPgzO8k0lsZEmJANB/s1920/Screenshot%202023-08-17%2015-41-29.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Threaded Cane Hunter"
+        }
+      ]
+    },
+    "bone_ash_hunter_carla": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/bone_ash_hunter_carla.webp",
+          "alt": "Bone Ash Hunter Carla wearing the pointed Bone Ash armor and Saw Spear in the Chalice Labyrinth",
+          "caption": "Bone Ash Hunter Carla — Chalice Labyrinth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/nameless-bone-ash-keeper-saw-spear.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJGumnsZLK4erakPIXXWWocDQX5hjr6yIP8JF_jxh4pFspStAFqWU3zpfOeYuHi7CiaswBjQXBy3VjINtpOZiMLB-mPoeKICMnH1c9lZ9mwqLIRfT22i7KJ0SpdOrSfYVsOzBgmMTURYp-/s1600/bone+ash+hunter_big.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 252,
+          "height": 252,
+          "label": "Bone Ash Hunter"
+        },
+        {
+          "file": "assets/img/characters/yharnam/bone_ash_hunter_mask.webp",
+          "alt": "Close view of the skeletal Bone Ash Mask and singed witch-like brim worn by the Keeper's Labyrinth Hunters",
+          "caption": "Bone Ash Mask — Keeper's Labyrinth Hunters",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/bone-ash-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT75fMqS4tVy1TS1xzL0ToS7wtNZmiOJmGES2H2aM70Ue8GeZRfeZ2sYYdRHJAoVQi7oxoeGXC4YLFqOeQ5c7V9yaxydpcpZ1lmir6z0CvNs3j9x_OKu6DjxKKzWYqb3Zd-TsFl8YJz-_O-i6BmSWNgEuzXFWDa5FJzdp9xyi7txN72b8HdZRki77ZxpCK/s1920/Screenshot%202023-12-22%2023-09-54.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Bone Ash Mask"
+        }
+      ]
+    },
+    "drifting_vileblood_leo": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/drifting_vileblood_leo.webp",
+          "alt": "Drifting Vileblood Leo armored in Cainhurst plate wielding Chikage and Evelyn inside a Root Chalice Dungeon",
+          "caption": "Drifting Vileblood Leo — Root Chalice Labyrinth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/nameless-cainhurst-knight-chikage-evelyn.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBylQXWLT77vbq4yHRkdWz30tB4ibO5iQRq5WEtxdq3zz3_Ffj6lCg8tXpUTPBtLO1Sx75IAWyUCwf5ofIAYVwi1U54O3tHsi-wj7woFVLZLvlv75uAiuwzv11jR-2sg7x41nd4xrhLGcR/s1600/cainhurst+hunter_big.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "izzys_admirer_chalice_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/izzys_admirer_chalice_hunter.webp",
+          "alt": "Izzy's Admirer clad in Ashen Hunter Garb lunging with Beast Claws inside the Ailing Loran Labyrinth",
+          "caption": "Izzy's Admirer (Successor of Irreverent Izzy) — Loran Labyrinth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/izzys-admirer-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_JUduqndXKr77FK96bQBKLQwaTxoMYLf-9FeEe1GD_Qe_BbjIrEt7wA0UJVi9VoOOVpYa-TffvpRXi8p6fH_u7buzdlifQPO8cAupw7SvXvOYC7AOrPZ74lM4odOc7ttYGRsf_Ww2shYEL8GAVMmLhAVRZb_Wiy3gnv9jW7IssPTgb-uANLyIWqC0dzlm/s1920/z3.png",
+          "kind": "screenshot",
+          "position": "45% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "ardeo_man_and_wheel_fanatics": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/ardeo_man_and_wheel_fanatics.webp",
+          "alt": "Ardeo Man wearing the Gold Ardeo and bearing Logarius' Wheel inside the deep Chalice Labyrinths",
+          "caption": "Ardeo Man — Labyrinth Executioner Remnant",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/nameless-wheel-executioner-logarius.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieZ38uW1MkdWFQnzhmS3DxPuVn6GU2pDwWA9qy-t_K5loMhyphenhyphenDx7BZKR_BFS0fDj-vSg5pypaZLoEAq0o9toGa-N0Xki-l-CrToK36sXIme38PVRTLcS0za_ezsnGvu7ge4_VCStodI7GZJ/s1600/wheel+hunter_big.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "nameless_tomb_prospector_and_madman": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/nameless_tomb_prospector.webp",
+          "alt": "A hooded Nameless Tomb Prospector stalking the damp corridors of the Pthumeru and Hintertomb labyrinths",
+          "caption": "Nameless Tomb Prospector — Chalice Labyrinth",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/nameless-tomb-prospector-kirkhammer.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDX0yWj4hmoX9Efi72TDZLCohz_k___Gt0bq0p67Zs2RlRcBit_jVE_rbkp4mp_qANFxTejJqvAoUtuPUEAeja-eS7Mw9EOr69nW3IDd7N_eY6k2CWeo8LcL1FN_KzAqvq3OtCttJcKWPSIRfc8tP9RNCsVyThxYMgWyAgLc6u2cESqAfM7HEw_WrS1GhL/s1920/Screenshot%202023-09-04%2012-58-43.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Nameless Prospector"
+        },
+        {
+          "file": "assets/img/characters/yharnam/nameless_labyrinth_madman.webp",
+          "alt": "A frayed-hood Labyrinth Madman hunter prowling the Hintertomb catacombs",
+          "caption": "Labyrinth Madman Attire — Hintertomb Catacombs",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/madman-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0gJW3pO3oV2fPjEvlfEdBz69dn6wclwrpPM_tWS_FC02P5SU0PxPGgqTYQud8WCBvapb0C81QPfVSnlT2oYe4Jyl93Xw6Cg4WzN93HjReBU2nxul0NFJoufXvZHsvNiu88bdPIBN5zfbnbzVQ3OVpW4yQw_R-Ni36nib3udiKjvlgmZTlx3YG-qtnQYD2/s1920/Screenshot%202023-12-27%2019-02-23.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Madman Hunter"
+        }
+      ]
+    },
+    "chalice_wandering_pilgrim": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/chalice_wandering_pilgrim.webp",
+          "alt": "The luminous, peaceful Wandering Labyrinth Pilgrim standing in a Chalice Dungeon hall holding its bell-staff",
+          "caption": "The Wandering Labyrinth Pilgrim — Pthumeru & Isz",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/pilgrim-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJnpkf6St2CuxiJ-cGl2AzpVOHiMYLpbEkNl-gm1gwv5zGdczIk_yddXe_j_53UdNprrKIsKPFaaVUbhZf_GTVG6V8CUvcB5vQv4PTxFRMLx6WKygy8x3J114UbjYRlTWn3R56-ic345kQYFQcZQslwJnusVf7kHatyLGDUI01aipy6x71xQgjPQAmrQAq/s1920/Screenshot%202023-09-01%2022-28-09.png",
+          "kind": "screenshot",
+          "position": "55% 40%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "merging_casket_victims_yahargul": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/merging_casket_yahargul.webp",
+          "alt": "A grotesque Cramped Casket flesh-coffin amalgam lurking along the avenues of Yahar'gul",
+          "caption": "Cramped Casket — Yahar'gul, Unseen Village",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/cramped-casket-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdBKQ7N99uMPQdJqgy1SPaMlQUN32A3uQUMhK7yieNWLFoSqjijGETk_y4E9wiNt78oxIVsgON9BVMkMd50FW8fcuaKnh7679MhAcSYyGs7xAwS7vdnANhQaKoRcedlfqRXyw43wWrU0FmrRtpdgzoPOvEbE0gUtgxmzSnO8asTe9M8SLa159i0fEuMbvD/s1920/Screenshot%202023-08-18%2022-18-46.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Cramped Casket"
+        },
+        {
+          "file": "assets/img/characters/yharnam/eye_collector_hag.webp",
+          "alt": "A hooded, hunchbacked Eye-Collector Hag prowling Hypogean Gaol and Yahar'gul",
+          "caption": "Eye-Collector Hag — Hypogean Gaol & Yahar'gul",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/eye-collector-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZNrEST1pPea82DN8IkoxWhwRUUnRKeiN3kINm_sLLVIoxlk1C3Ce6aBPzUOhniRcqn1AVn0oqDvPk7NYWMv6WNgwWwUhtjjiEG0WhGGkk-v1jM1qO8xsxDWpkUzZj2kd8889Db5GYwvEtYLJIXVXJ5IIXkuhAWQWYp7IeGI8F2v40_YIuHIytDvU0poHM/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Eye Collector"
+        }
+      ]
+    },
+    "byrgenwerth_hunter_henryk_kin": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/byrgenwerth_summon_henryk.webp",
+          "alt": "Old Hunter Henryk beckoned as a glowing League Confederate phantom via the Old Hunter Bell",
+          "caption": "League Summon — Old Hunter Henryk",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL2hYtPHKu5bTVa2zPpuvMPC0VQpwhDOvrHlbxLozuiv3ZzYy90UsRtQF60EreuqjpHuOUJG5XdD8T3_0TZGlY93ZP0rz_lLihljSpYZ6z0-59zWOiIxma9nv5CGr9B6nqGnoVCaOeSXzQLyanRFe6-IzV_Y7Hbx0u2uFJKc18pV5BQKidYYBxHkSdGW7G/s1920/Screenshot%202024-09-11%2018-58-25.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Henryk Summon"
+        },
+        {
+          "file": "assets/img/characters/yharnam/byrgenwerth_summon_madaras.webp",
+          "alt": "The Younger Madaras Twin summoned as a League phantom at the Byrgenwerth threshold",
+          "caption": "League Summon — Younger Madaras Twin",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3-cib0V0sFRvpfOu13cQhjyupRrnt5kut7wPHAXZJd4qQGvFnHJ3qqwuTbW-fqAxwQi2mHWG-6AvCZ9vcIF2VXDZGmb3MrqN4XwNTeW8ykknKjaTMNgwoUdNHjTXd1QUocOWAXPs1JjO5Z_hougmoTHVlZK0cSnMghinU4WS6718h3Oc0YWUkuBGv-3lk/s1920/Screenshot%202024-09-13%2015-44-31.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Madaras Summon"
+        }
+      ]
+    },
+    "father_norbert_cut_cathedral_minister": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/father_norbert_cut_cathedral_minister.webp",
+          "alt": "In-game Hunter Chief Emblem sealing the gates of Cathedral Ward where the excised Father Norbert was once seated",
+          "caption": "Represented by the Hunter Chief Emblem of Cathedral Ward",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/hunter-chief-emblem.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQvQCH5OAEVjE4U4Crv-i-eXrZK0NXIWIlb2dnp_Zyj4qtDL-O2TsEGCLCZdmfNDrvxOCfakSrhCXFixitXqbyZdET7uXnroHncVDi8WCZglaqs65uPsiQVy1UVkb9AUSWZwIxpatqruav/s250/07.+Hunter+Chief+Emblem.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 249,
+          "height": 250
+        }
+      ]
+    },
+    "cut_sickroom_friend_minister": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cut_sickroom_friend_minister.webp",
+          "alt": "Shadowed lantern-lit portrait of the 1st Floor Sickroom Blood Minister whose expanded questline was cut before retail",
+          "caption": "Laurence's Sickroom Confidant — Iosefka's Clinic Opening Sequence",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/blood-minister.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ9vpBRLmNrje-B_NU3lO7By_1XAZTivEVLwoluiVkNXr4EPNPs5WM47uFtvNdjS7v09VxkLbfqQH7k7UVF9LFu6cYHTnSa6BepaZOJlQJMXbbWuWYRs4k7TbYi6_boNTZRnyuVK7QeTo/s1600/Minister.jpg",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 252,
+          "height": 252
+        }
+      ]
+    },
+    "saint_laura_and_alpha_church_relics": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/saint_laura_alpha_kit.webp",
+          "alt": "Authentic datamined unused Victorian surgical case icon from Bloodborne's pre-release Medical Association files",
+          "caption": "Represented by an unused Alpha Medical Association surgical kit icon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-unused-items.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjp-yiXAaA62wn4nOfEgpZpfg858kdkqkXDOQfdVF6pYIqj3yackl5RrslYpO46SCwCzFU3Z3tNDzdhXFe0L8McEWbmotAvW0O4iq_ferpLn8DQm28OIN7zO3l2LrTlMW4aXgI0MK3DMXo/s1600/menu_knowledge_00121.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Unused Medical Kit"
+        },
+        {
+          "file": "assets/img/characters/yharnam/saint_laura_tear_stone.webp",
+          "alt": "In-game Tear Stone relic tied to early Healing Church blood-gem and Saint lore",
+          "caption": "Represented by the Tear Stone",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/tear-stone.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcIO0U0KMUOraiKRRYBBMkq3kCzYrCE7tT9LamjPApIcG1EWST_osGk8k-ry3MjUW7sz4CLSnkxReJOrABJKtXP4ldeSUNu89PgB3tV6MMC-cI3UQrQkgiB7A744Sv1oQ20qfpN4lx9oc/s1600/menu_knowledge_00181.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Tear Stone"
+        }
+      ]
+    },
+    "defeated_hunter_and_cut_covenants": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/defeated_hunter_and_cut_covenants.webp",
+          "alt": "Authentic datamined unused Bloodborne covenant parchment charter icon preserved in the retail game archive",
+          "caption": "Represented by an unused Alpha covenant charter icon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-unused-items.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnjvbgzD9lzLd-iG4wObBS5VRQbpjULnVYlD_avrtxXYsUr6edC9Obb9rYL47e8to5EerwCQmzIEESmDn4EmOlnWuZSEEI63rh9alTkIj1-VI5F4dF36cy-kgcLE0lHfoKqiG4IjQXGo8/s1600/menu_knowledge_00184.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "cut_characters_yharnam": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cut_characters_yharnam_alpha.webp",
+          "alt": "Authentic screenshot from the October 2014 Bloodborne Alpha Network Test build in Waking Central Yharnam",
+          "caption": "Represented by the October 2014 Bloodborne Alpha Build",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/10/alpha-build-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0jSqVSQwdS1uF5IU_ORAFAl1VT6LxR1BI3yandTlxcEMllLrdJexACtuhY3b5NnLKunO6pS-IwoV8ZOvNRs9sne4jFLkq5If9prBTHfNLgA-462mDXFvtt5DtcO0SSU4n4r1F4hHk8B-kKdwsffX0b206QF1kK7KMQvu45J9shrRF6CgeaIaoAK1CaliC/s1920/Screenshot%202024-10-28%2019-45-59.png",
+          "kind": "emblem",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "cramped_caskets_of_yahargul": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cramped_caskets_of_yahargul.webp",
+          "alt": "Flayed human skulls and limbs spilling out of a rusted iron Cramped Casket in Yahar'gul under the Blood Moon",
+          "caption": "Cramped Casket — Yahar'gul, Unseen Village (Blood Moon)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/cramped-casket-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2tqR4FOLhNY0AbrpJ01A1x7S5Df6LWtX98xXzT_tAFzXAKMQJQEsNXWegz0x5pahUDLWQlQh0Ehv3EHSymxeW5YGF5Vn_SUhZdvq52K0dti065yJUvlUHT6aC4w0_fENtDgQH2ku0US8IW0seB6XTx4IA1fJDgv3ZmwjNTUbBh3fU29uFyjPIwLBCPRiK/s1920/Screenshot%202023-08-18%2022-22-14.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "nameless_madman_chalice": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/nameless_madman_chalice.webp",
+          "alt": "A hunter draped in the tattered Graveguard Mask and robes matching the Nameless Madman (NpcName #901070) of Hintertomb",
+          "caption": "Nameless Madman (NpcName #901070) — Graveguard Attire",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/graveguard-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1PbeST92StRnzTgQ3chX7tv62ninWlh1bGka6IvIydsjyXgr2UBeoKpTIh6ADrdz-_zi-yFeAZWfT9LFwsw3YX7EE6NRmZ11YvIj074RO6RAWQo1_hrP7jgg-PRZImIR2eNYKc8tA0XcFZZ1bC2b3JmumDVLvyxsSnUjJ-m5y5Zt2372D9UJ5_7LM8m8O/s1920/Screenshot%202023-12-25%2013-22-59.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    }
+  }
+}

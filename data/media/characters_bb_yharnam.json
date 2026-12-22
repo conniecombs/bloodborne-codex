@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Oedon Chapel & Yharnam Survivors",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "viola_gascoignes_wife": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/viola_corpse.webp",
+          "alt": "Viola's fallen body wearing the Red Jeweled Brooch atop the stone roof overlooking the Tomb of Oedon",
+          "caption": "Viola — Fallen Overlooking the Tomb of Oedon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Viola",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/d/d6/GdMit42r.jpg/revision/latest?cb=20171002022700",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 570,
+          "height": 470,
+          "label": "Oedon Tomb Roof"
+        },
+        {
+          "file": "assets/img/characters/yharnam/viola_brooch.webp",
+          "alt": "In-game Red Jeweled Brooch worn by Father Gascoigne's wife Viola",
+          "caption": "Represented by Viola's Red Jeweled Brooch",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/red-jeweled-brooch.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjnBY_ad_nvCYiKg__E3pPH4qF1j8LoLES573QvrTk_RgzKZ2QuJu71yhyphenhyphenb-2v6Yp1RHX8h771FanxE9SweAhldCLEA2q7GpSsHg4hOayN3U4MUmKYK_do8FqBr3WBongmLwF9SoUpHl4/s1600/menu_knowledge_00187.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Red Jeweled Brooch"
+        }
+      ]
+    },
+    "young_yharnam_girl": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/young_yharnam_girl_window.webp",
+          "alt": "The barred second-story window lit by a red incense lantern where Gascoigne's youngest daughter awaits her parents",
+          "caption": "Gascoigne Family Window — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Older_Sister",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/7/76/Gascoigne%27s_Daughter.png/revision/latest?cb=20170906021917",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 464,
+          "label": "Central Yharnam Window"
+        },
+        {
+          "file": "assets/img/characters/yharnam/young_yharnam_girl_musicbox.webp",
+          "alt": "In-game Tiny Music Box engraved with the names Viola and Gascoigne",
+          "caption": "Represented by the Tiny Music Box",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/tiny-music-box.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzjwpLf3dNsKWFbe56rkni7q__FlSHmfx-ViRBcZXlkLA02jpJgpINJ3jFj1ozdUDtbEJ5VwERyl2vxVOeGKqTIER6VbWpO9UVI5egG4C5IIYCfitRiB7GFhEn9lCbUsZF9GPtPCocDJk/s1600/menu_knowledge_00138.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Tiny Music Box"
+        }
+      ]
+    },
+    "older_yharnam_sister": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/older_yharnam_sister.webp",
+          "alt": "The fallen body of Gascoigne's Older Daughter beneath the Central Yharnam ladder",
+          "caption": "Gascoigne's Older Daughter — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/white-messenger-ribbon.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMPZ0eN0Crq7B1AwjB3qXLlso-rwpyWftfl_oEJngSrwxtoDAgv7HzjUmh0eHuXt35CF72WZVdEYOiN4tKre7Sp1lWnzhM77XXiTvf-qL0xYT8ZhB05-SaSr0a9yvykuzeeORr4uCzEbk/s1600/White+Messenger+Ribbon.png",
+          "kind": "screenshot",
+          "position": "52% 45%",
+          "width": 488,
+          "height": 274,
+          "label": "Central Yharnam"
+        },
+        {
+          "file": "assets/img/characters/yharnam/older_yharnam_sister_ribbon.webp",
+          "alt": "In-game White Messenger Ribbon coveted by Father Gascoigne's older daughter",
+          "caption": "Represented by the White Messenger Ribbon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/white-messenger-ribbon.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYE5jSJYiE24KMGrHnc_vwQyZOx5tmwtvRyz-wk9sbrUgyv-o8hoY3Culxqi57-S0-ONffuObxszDBMx-aL5UxTBp5lzop4rw6uNbZH-9AljKHUkODQ2upV_ptHydsy7O6-olI-KFAxp0/s1600/menu_knowledge_00061.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "White Ribbon"
+        }
+      ]
+    },
+    "blood_minister": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/blood_minister.webp",
+          "alt": "The gaunt, bearded, wheelchair-bound Blood Minister administering the initial blood transfusion in Iosefka's Clinic",
+          "caption": "The Blood Minister — Opening Transfusion (Iosefka's Clinic)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Blood_Minister",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/c6/Blood_minister.jpg/revision/latest?cb=20170620023544",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 355,
+          "height": 280
+        }
+      ]
+    },
+    "gilbert": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/gilbert_window.webp",
+          "alt": "Gilbert's warm red-lantern window directly beside the Central Yharnam lamp",
+          "caption": "Gilbert's Window — Central Yharnam Lamp",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Gilbert",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/d/d5/Gilbert%27s_House.png/revision/latest?cb=20171130104736",
+          "kind": "screenshot",
+          "position": "50% 40%",
+          "width": 820,
+          "height": 465,
+          "label": "Window"
+        },
+        {
+          "file": "assets/img/characters/yharnam/gilbert_beast.webp",
+          "alt": "Gilbert transformed into a gaunt Beast Patient outside his shattered Central Yharnam window beneath the Blood Moon",
+          "caption": "Gilbert — Transformed Under the Blood Moon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Gilbert",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/cd/Bloodborne%E2%84%A2_20150509215927_-_1.png/revision/latest?cb=20151013101340",
+          "kind": "screenshot",
+          "position": "50% 24%",
+          "width": 703,
+          "height": 820,
+          "label": "Beast Form"
+        }
+      ]
+    },
+    "chapel_dweller": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/chapel_dweller.webp",
+          "alt": "The hunched, red-robed Oedon Chapel Samaritan seated amid incense urns inside Cathedral Ward's Oedon Chapel",
+          "caption": "Oedon Chapel Samaritan — Cathedral Ward",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/oedon-chapel-dweller-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLb4GICnIa-gFDjoYqy95vhcUTfw5YbNRK5kP6gnXH80wfRHfiyNIb_YEtPh9no65KIIYkBujFZ9s-yYiIMLYn0W8E7MZ6nxbXqSCosZlpVjv5Hj65R9VIpp_cDAO6mwPrw8ErErw_Cnwd4yV5bCtoMB4xPzYGHRixYva29f34aMY8gZREEQ1z4IdWRTWh/s1920/Screenshot%202023-08-12%2022-36-51.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "true_iosefka": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/true_iosefka.webp",
+          "alt": "Doctor Iosefka dressed in White Church medical garb inside her Central Yharnam clinic",
+          "caption": "Doctor Iosefka — Iosefka's Clinic",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/iosefka-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYg6QikQO0zeqHukPjGvHCwXlYXy0uO084z4_vwb9kJYGjt0MK9RYfkGXTMwLQinZPEx4qQPUiZDAPUZIsCHpceuWILpi9Zk9EjEsS0cmNEsQAJ2TgH8nw7qeezBiHt-5D5rmcOCSsL49RNbPLfEuVSRdkJRkStSorQBb8uEHe5ZDz604mr_hVp5B5nHzT/s1920/Screenshot%202023-08-31%2016-10-05.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "impostor_iosefka": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/impostor_iosefka.webp",
+          "alt": "Impostor Iosefka confronting the Hunter inside the upper sickroom of Iosefka's Clinic in White Church robes",
+          "caption": "Impostor Iosefka — Upper Sickroom of the Clinic",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/impostor-iosefka-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIxAe0hFiqYxDIE2qLGFr7NAleTXWnX3g62QWEKf-jLjKD4oH55u7JCPKmhWganJBa_MN99wzBAaFaJuD9NP1er7I3veQ8jatEK_3Cm4wByPAVciIGXraOpZL1NdEj3ob9vQBKGAizAA5AwQ5I7MWAfi32nTzpeNXJ0m1XKVOgi7Tl0Slk7kbLd8rL1nWv/s1920/Screenshot%202023-08-17%2017-35-45.png",
+          "kind": "screenshot",
+          "position": "48% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Upper Sickroom"
+        },
+        {
+          "file": "assets/img/characters/yharnam/impostor_iosefka_duel.webp",
+          "alt": "Impostor Iosefka striking with her Threaded Cane during her duel in the clinic",
+          "caption": "Impostor Iosefka — Choir Researcher in Combat",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/impostor-iosefka-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJzaKSTI6JhKUVq_GlaFfpCaxvuTINPBAUzlBL1EaU5w_YZQhVFb2IYdzfu45VkDcR8PeeSkO9PA5xGFAWzgi5qBRw7T3L-FiXVPTgqIJXWCzmvOhNN5tvwPPkEUDEkQsmnZicDdmw2O1mXOlKy8NQlebf9L3MHg2pP0ZEUyqLNDAkYouqxGKRhfo8uLFS/s1920/Screenshot%202023-08-17%2017-10-52.png",
+          "kind": "screenshot",
+          "position": "40% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Choir Duelist"
+        }
+      ]
+    },
+    "arianna": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/arianna.webp",
+          "alt": "Arianna, Woman of Pleasure, seated inside Oedon Chapel in her noble crimson gown",
+          "caption": "Arianna, Woman of Pleasure — Oedon Chapel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/arianna-woman-of-pleasure-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtWbna_weg1nFOljYf15qM61mOfTnQKj_4taBr9TwEq4FslMNzeLbGKNKlsOnLPTeJ-6anPRTi_r_7-pUookLugUVU2fY-ji4keeZC_hWt7TVF-6uH_09-OsXBYU_BMnpe7nm__ZzClkId3zOHoX3LQk18eZ_zjsribxYGky3g2_A0wL0GqEVd_rE61eYv/s1920/Screenshot%202023-08-31%2016-00-09.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "adella": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/adella.webp",
+          "alt": "Adella, Nun of the Healing Church, in her dark clerical habit after rescue from Hypogean Gaol",
+          "caption": "Adella, Nun of the Healing Church — Oedon Chapel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/adella-nun-of-healing-church-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3BtfEvMZs68eus8SONTO5AThbQJk9lZIktU-I9oiMqGVUe4QRA-TsfEEJCEo0b_jYjALJAb0wrg99hsz8HzR9DwgYJB7lsbJq7U_ZSqDQJkujUn6GaJdIZTLQ9YHzJYm4UuuZQ86N25UPPrv7ZA_tf1Zgii_V5cxGEDweoRXfWuxdJgLnUedIZmTXqbbx/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "lonely_old_woman": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/lonely_old_woman.webp",
+          "alt": "The Lonely Old Woman in her white bonnet seated inside Oedon Chapel",
+          "caption": "Lonely Old Woman — Oedon Chapel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/lonely-old-woman-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFs5AHimZDiyt9Ft7nPWRx0l7o8M1UzAG-Y4R6AX6ISsIsfnnoMgBoKvf7UqlNbZxdDe1GiX1o8YjUipxU1MuzYrvPpHkkF3yqOp3tdt1rTHi8PJf2vnJdGT8OFY6-LaGx1l7eA53E8kxjHmTpAJ0dpqp-m_4XA_3KFUZ6G-k01noFIw5DygIQTs6_oKmG/s1920/Screenshot%202023-08-31%2016-39-19.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "skeptical_man": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/skeptical_man.webp",
+          "alt": "The Skeptical Man wearing a dark hat and waistcoat inside Oedon Chapel",
+          "caption": "Skeptical Man — Oedon Chapel",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/bigoted-old-man-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-sh9nRidyl8nxkQ_QdwmXs44n_3_9zeJrOn6NPFIhVdtCkEKeVSB0LvT56Ojd_BHy9t5KergRBeubYaZIwdFFJpBayRyNqfjXsBWvdX3BO29zQx1FD4iGWTts2-ZH1o8Lel9HQaUCv9yP2TQeROXhxjidF2mQf_nteRzBve6zvBO2dVPKmR6uQq21v6-g/s1920/Screenshot%202023-08-31%2016-44-21.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "suspicious_beggar": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/suspicious_beggar_human.webp",
+          "alt": "The head-bandaged Suspicious Beggar crouched atop the Forbidden Woods windmill",
+          "caption": "Suspicious Beggar — Forbidden Woods",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/afflicted-beggar-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJxMEmaUdDzjIhgRMQnWy38XBlPiiruusoeg0ijFFUibc4Nz6UPoLPvtjtajH_QzTPT-M5QQGPwuCHiMYx876xOaRrNnVoPMgi6U-iypPJQX2y4VkSuvWUXd0xppl8iZnd38nQCd1QjdEHvdXtetm8eyE9nS25iZlxJc7k5b-AiaU_Cg7FMGczs9Qb87ZB/s1920/Screenshot%202023-08-31%2018-05-17.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Beggar Form"
+        },
+        {
+          "file": "assets/img/characters/yharnam/suspicious_beggar_beast.webp",
+          "alt": "Close view of the Suspicious Beggar's true form as the red-eyed, lightning-charged Abhorrent Beast",
+          "caption": "The Speaking Abhorrent Beast — True Form",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/03/abhorrent-beast-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8iHd_VRMdm1F0552hzsopXQhs0nzF7xkKvAn0B7sdzhhZB1UeqjkGSbesRIQD_E9IqU2O8Qwi7edgnThVkV30deQsUvdr2hssHLlCM2ZzXW4jeGScPdr4w9uDxya61axkHD1wX-LrhyphenhyphenFH/s1600/Bloodborne%25E2%2584%25A2_20180713205243.png",
+          "kind": "screenshot",
+          "position": "46% 24%",
+          "width": 820,
+          "height": 461,
+          "label": "Abhorrent Beast"
+        }
+      ]
+    },
+    "forbidden_woods_gatekeeper": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/forbidden_woods_gatekeeper.webp",
+          "alt": "The long-dead Forbidden Woods Password Gatekeeper slumped in his wooden chair behind the sealed door",
+          "caption": "Forbidden Woods Password Gatekeeper — Cathedral Ward Threshold",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Gate_Keeper",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/b/b0/Dead_gate_keeper.png/revision/latest?cb=20170811030516",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 378,
+          "height": 535
+        }
+      ]
+    },
+    "messengers": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/messengers_lamp.webp",
+          "alt": "Pale, hollow-eyed Messengers gathered in reverence around an Awakening Lamp",
+          "caption": "The Messengers — Servants of the Dream Lamp",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/messengers.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX-h6GcNE2QivnwpJwHVkIa6y50qRsFQ1JkKHTaO2ZBbeF6nskZS8iK2XUiJLFum_NnufXSNwbqcca1IYc-aTcti1L5mDWeRhdm8bhHdhRxMtWfmOtfXr1lhbYblnWtBEb3vkaEIEw0X4/s1600/lamp+full.jpg",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "Lamp Messengers"
+        },
+        {
+          "file": "assets/img/characters/yharnam/messengers_bath.webp",
+          "alt": "Bath Messengers emerging from a stone basin in the Hunter's Dream to trade with the Good Hunter",
+          "caption": "Bath Messengers — Hunter's Dream",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/bath-messengers.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5qwhVTusdJp4VdZAnF2EI_PsBsADtPqygfpyboW5PGFzdH-d2ivw7sbREf3YwkCCXbPpUAAinaSjjkqLXPigJm6LF2kESEcMhRyeu4H7OQ_5nARFxaa0Jd0eA1C5174f1pHCY-A3k_ZY/s1600/bath+messengers.png",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 252,
+          "height": 252,
+          "label": "Bath Messengers"
+        }
+      ]
+    },
+    "lonely_old_dear": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/lonely_old_dear.webp",
+          "alt": "A softly lit Central Yharnam red-lantern doorway beside the lower streets where the Lonely Old Dear shelters",
+          "caption": "Lonely Old Dear's Door — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/p/yharnams-residents.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggnlrEQIzWkrqDjioJQpNGNGYunCWGR62NO7XJGH1hswLLGmmmcU-6sU1vjMxR0BcQScwKR0YjFgp6x08Q2Tgu7isZv4EghyH7YYFB8nLqSNZp4ZlNAF7rXWvPykdOuvpnM-QTDkAdyhQJ/s1600/Central+Yharnam+1.jpg",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "central_yharnam_revellers": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/central_yharnam_revellers.webp",
+          "alt": "The warmly lit upper Central Yharnam townhouse echoing with drunken revelry above the dog kennels",
+          "caption": "Party House of the Laughing Revellers — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/p/yharnams-residents.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVnUNk3VjsGk30mKN1Te0gBLicMfgyBgpYJJoInYgNY-5C_unhuBrC5weqqtwXhG8-zOA2IAObYP1Kh2bQmfCqmt0ll78C5tfuKodTXaAjhMWrRPR_Rv0k70c1AQsBKVo95kLm_rhoSwVS/s1600/Central+Yharnam+7.jpg",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "incense_skeptic_and_door_xenophobes": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/incense_skeptic_and_door_xenophobes.webp",
+          "alt": "A barricaded Central Yharnam doorway marked by a burning red incense lantern overlooking the hunt",
+          "caption": "Red-Lantern Threshold — Central Yharnam Citizens",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/p/yharnams-residents.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCtFUbOXmf5V63hzteusVVba5aoL6iA5W1Vkz5EL6aWOORNr__kq_xBD51BVlyNPWhhPCIOhBaspgAnmpCRI8uKP5snUmjvQXj56D7o1OIN9N4NPdRkJOrWmc7a_k2MXBp-OvAHCetEGEB/s1600/Central+Yharnam+3.jpg",
+          "kind": "screenshot",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "cathedral_ward_red_lantern_residents": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cathedral_ward_red_lantern_residents.webp",
+          "alt": "A barred red-lantern tenement window lining Cathedral Ward's narrow lower residential alleyway",
+          "caption": "Lower Alleyway Tenement — Cathedral Ward Residents",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/p/yharnams-residents.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDb1vkdq7xjG5JcpYnAAWAM8ih1Hhwxo6hqNMc5DhnZsGVMleYfXRJsEfZSO4HLTWVFPn-n35kqFT-RlXqlMvIUcDorvKU5hwdE7J3yHmp_pNnOcCLD-dAXO_08z03ADQwnwcukh6eCi4H/s1600/Cathedral+Ward+2.jpg",
+          "kind": "screenshot",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "hemwick_grave_women": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/hemwick_grave_women.webp",
+          "alt": "A grinning, blood-spattered Grave Woman of Hemwick Charnel Lane",
+          "caption": "Hemwick Grave Woman — Hemwick Charnel Lane",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/hemwick-grave-woman-sickle-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgC6RM2tG4VZwR-sVjfh976oP6-XeEF414upZnOB-Fal1nj_oSctcV17I6DcWSCEP9N1T9bnwHeRTe9AuFtNwjRPD40bCy5jBG8rdnxWshayOfX9pUfwoHeqJ-mD0pOSYzb_guOBNqrdDRZUFFNMIqspHsdJbb5K_upXKXZifOSnUg-2NSYlPpHar963zhO/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "yharnam_townsfolk_and_huntsmen": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/yharnam_huntsman.webp",
+          "alt": "A fever-maddened, bearded Yharnam Huntsman patrolling Central Yharnam with torch and axe",
+          "caption": "Yharnam Huntsman — Central Yharnam Mob",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/huntsman-torch-axe-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAkzSZuFfH6tOk4FJ9wU0SHbhOdoT3yieIGg-sBJQumSNK1uZTIaE-7jsWKHEOyMgAY0SdrAx08L_dOTzTJR3H_BlJ1rBkpe0vd_S5qpzETu6qtqwSoW7v5HNJZ1jBPA2Xdbeyr1XM8mjxTQKiYxbvyD5BT4lro2bhH6eBnTL4uEHVo_NB6K-Uy_xDH2qG/s1920/Screenshot%202023-08-12%2017-50-30.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Yharnam Huntsman"
+        },
+        {
+          "file": "assets/img/characters/yharnam/yharnam_large_huntsman.webp",
+          "alt": "A hulking, beast-mutated Large Huntsman stalking Central Yharnam's streets",
+          "caption": "Large Huntsman — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/large-huntsman-torch-saw-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOPWheM5OVyKv-Oxmcu7cbPCX0acrFmId-z60MwIUDJIVz97J2KT5w727KAoQffrwnvx2OFsioLDKI2DWrp4E0FFZs6VxYgTyNO0P6XG6pt12nxCGk_0gNRj9N4K2XXAGfU13838-e5d52DCQHJg3eRkxsT-IdLSvUk958uybMmFSySkdPrgD6dUAIx6aw/s1920/Screenshot%202023-08-26%2014-00-52.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Large Huntsman"
+        }
+      ]
+    },
+    "cainhurst_servants_and_ghosts": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cainhurst_bound_widow.webp",
+          "alt": "A pale, weeping Bound Widow phantom drifting through the grand halls of Forsaken Castle Cainhurst",
+          "caption": "Bound Widow — Forsaken Castle Cainhurst",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/forsaken-castle-spirit-knife-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNKNv79-j4Z7E-MUeOxKxl_ubV268M2Mmm-yVxhq-0Kkt5nxbeqRpV0CqFb4G4eaYj_9gKkrYKxFYHVTSyEIAb4RlvCwApWKdnIdRuu-9rC-RiNdvoCuT0aOuCgdkhe2jOMoVXUZ5x8o7eReJKEBjOozMLnKVLeDnQxtx3bWHvpLjoVv41Kd0kA51pMiI/s1920/Screenshot%202023-08-17%2020-50-08.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Bound Widow"
+        },
+        {
+          "file": "assets/img/characters/yharnam/cainhurst_rapier_servant.webp",
+          "alt": "A gaunt, silver-liveried Cain's Servant sweeping and guarding the corridors of Castle Cainhurst",
+          "caption": "Cain's Servant — Forsaken Castle Cainhurst",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/cains-servant-rapier-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjujeVjg8326iKdzTs6lCS4hqjMRtjxoKKSBAMww7TvPVxJUgKy_HglLpJjYHG9vwJLl-cKc634ERqt-XRiOTmI65LvLCn5bQvtg7AusHMFKXZiCsrSpx-redWU9t5UmrSeZno7SxCNt5pRNMQslpG3E7Dk1wj_A-EtUU3fX1wfvEJsHeqiYz-Dilih_XlL/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Rapier Servant"
+        }
+      ]
+    },
+    "hemwick_cainhurst_coachman": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/hemwick_cainhurst_coachman.webp",
+          "alt": "The ornate, crimson-lined Phantom Stagecoach of Forsaken Castle Cainhurst awaiting travelers at Hemwick Crossing",
+          "caption": "The Phantom Stagecoach of Cainhurst — Hemwick Crossing",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/hemwick-charnel-lane-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDKsAh6fOYPCG461LyH-ZqRf2j_JGF18HZur01JwkU3ojDb_yxEU8ztEzLEw6bZcOox8oQ0OqZBtM6BF3Z2G0XNokrFMzAyC2EChIbsl475b6JkUce1YGLK8s1tdsN21jBj5sIfrzqOw9dPkm-uK1OhgNoArfjN1zDHyJ5ahD-U3bmSE-1m9ZbMoV2PE4v/s1920/Screenshot%202024-08-28%2019-06-10.png",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Phantom Stagecoach"
+        },
+        {
+          "file": "assets/img/characters/yharnam/hemwick_cainhurst_steeds.webp",
+          "alt": "The frost-rimed royal steeds drawing the phantom stagecoach of Forsaken Castle Cainhurst",
+          "caption": "Frozen Steeds of Cainhurst — Hemwick Crossing",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/hemwick-charnel-lane-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhl4knD2Vs_LFpoGZC8LQHPdHiLfKd0MR3dUU9DbvDVkOKsIttoh9pVR7b6Ns_wZ1ggty99Daq_zYaAJQnOtIPJQts3YfjOCDYNTVvUXoU63ccnVCN-c_nmiqFp4SFjrcLqUcG9HCuH4MmJkkk8gri_9cOLElqYA4i1_N0bZl0gkQtGssVVWFw2uBCsp-Fc/s1920/Screenshot%202024-08-28%2018-59-26.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 461,
+          "label": "Frozen Steeds"
+        }
+      ]
+    },
+    "cainhurst_gargoyles_and_bloodlickers": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cainhurst_gargoyle.webp",
+          "alt": "A winged Lost Child of Antiquity crouching atop the frost-covered battlements of Castle Cainhurst",
+          "caption": "Lost Child of Antiquity — Cainhurst Gargoyle",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/lost-child-of-antiquity-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvx8o8O5m1cufArrANyIXJneYqyJqiFNTGnBThPYogFKjh-39pfkJvTBECPZrMmkEheD31nHeVmH2Kcr1KNIxi_59AwQQ1H4ssm51eGqIPVQlNGtQyfsP5aRMvahYFvoNa00DYsrLGincR_fz67dv3ck713lb4Tb72Nq2yrSSyQDFHdx3trv1NpNuLC37w/s1920/Screenshot%202023-08-25%2012-17-27.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Cainhurst Gargoyle"
+        },
+        {
+          "file": "assets/img/characters/yharnam/cainhurst_courtyard_bloodlicker.webp",
+          "alt": "An engorged Bloodlicker hunched in the snowbound outer courtyard of Forsaken Castle Cainhurst",
+          "caption": "Bloodlicker — Cainhurst Courtyard",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/bloodlicker-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNoJW7R2tx_lw3z8mvIqgKAZWVY1ztiWQgEKpssQGCMa-R9UiCWDnskkSWUePjT2qh7DPPRVV8GZOziuUUzI34cA4J2ZwoAPIq7Rk-_s0RKV_5VudaAAp-GOIEGP__tjRnihA07GuYF_geRJzJ-fVU0Ox52FqnjdIEoBbsT4DWHwuVHOUR6tCR9ucgf0dT/s1920/Screenshot%202023-08-17%2019-49-24.png",
+          "kind": "screenshot",
+          "position": "48% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Bloodlicker"
+        }
+      ]
+    },
+    "blood_saint_women": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/blood_saint_women.webp",
+          "alt": "A consecrated female Blood Saint draped in the White Church hood and Holy Shawl of the Healing Church",
+          "caption": "Blood Saint of the Healing Church — White Church Vestments",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/white-church-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDnm-tQCDxRj-q2mCHsKiU30BjZefP58hH8FZjT78S7cdGg9koPZwuFZeb4maW5gOI5yN1Fcv5RmeThmYV3tBDwRURORaOkJEWL8DK1hzQL9f57i7hEwCroU2zOYgOP-bZ573rDJIJ7GGuoh9tX6DDujP1-YUimUxO639ahJ4otnd0ioPgYUSz0dFulWC3/s1920/Screenshot%202023-12-27%2019-31-59.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "church_giants_and_servants": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/church_giant.webp",
+          "alt": "Close portrait of a towering, pale-faced Church Giant wearing its broad clerical hat in Cathedral Ward",
+          "caption": "Church Giant — Cathedral Ward Plaza",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/church-giant-axe-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRr5mwmmb0FK3-WrhSfwBhgMMrs8BlWTw10c7AtrWPiFxOcQAkRRcsLucU0xhQmrVGrfcNHAmqC8JiNxtWw56zXICdYTiHXf-a5c844jLVA8tJ_gXygxApj-AToXaP15krdZAcH0lhKt-7JaJcU_XI6HOxzWuC9KmY7pHluKv5Hnhh-abWGLpOgT9YSLx9/s1920/Screenshot%202023-12-28%2012-13-50.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Church Giant"
+        },
+        {
+          "file": "assets/img/characters/yharnam/church_servant.webp",
+          "alt": "A cadaverously tall, chalk-pale Church Servant patrolling Cathedral Ward",
+          "caption": "Church Servant — Cathedral Ward",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/church-servant-cane-lantern-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyszo3CAKjhvjyVXCPrr1NOk8BXw_mPtWGmFFpA-Poo85UFd7EAf-w5e52FjD7EolBDjo7Dy0p4t04tcc967cQcunPkx0oeh1L-t2s3qsBUIGRQTukg5VhV82OPRqoXpHs7jvHtxxWpOCuPvO4qi16FTlkHVZKg9Jh7fI3XU9ihShS5QWWm3EyyIYKbpJo/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Church Servant"
+        }
+      ]
+    },
+    "executioner_henchmen": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/executioner_henchmen.webp",
+          "alt": "A massive black-hooded Executioner hauling a bloodied crescent greataxe through Yharnam and Hemwick",
+          "caption": "Hooded Axe-Wielding Executioner — Yharnam & Hemwick",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/executioner-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAOOOqD5kQzA8Ozh4WP9rlik_fHsxIMxw5VMxLB4WHXRHm_AJN84Nd4A5aIyeMjXcXQSghp4nqDQWZk-GHH2WIy-GniZriqKm2iiFthTFc35PaNRXxHXKHtgJ5ng08GGjeXp94lBeuIy9kOyV_YsW19oruheOHFHqxAvg7pEjOvaZmDVcWXoTJhykUalsK/s1920/Screenshot%202023-08-26%2015-12-14.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "brick_trolls_and_carrion": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/brick_troll.webp",
+          "alt": "A hulking, bandaged Huntsman's Minion (Brick Troll) prowling the alleys of Central Yharnam",
+          "caption": "Huntsman's Minion (Brick Troll) — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/huntsmans-minion-brick-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEnbFGcX1oqncQB3BZn-ps3WQs2mN-SUiTfx0K-h2zBSRQe0KMNDcZ5XgfvhKgnfaOZPNrwjnj5ptzmUX3HGLbJj7IeRfdyj14GZ3K7aoBLlaeel3cOWkGaAD48Etvx0QD6BMDQFgqymCBtaCDZHlTtsB9fEp7-fg3c8hUVh7HzwnZTxkmkv32wBUsezOy/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Brick Troll"
+        },
+        {
+          "file": "assets/img/characters/yharnam/maneater_boar.webp",
+          "alt": "A colossal, multi-eyed Maneater Boar lurking in the dark aqueducts of Yharnam",
+          "caption": "Maneater Boar — Yharnam Sewers & Aqueduct",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/06/maneater-boar-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZ6kpqBF_ditBZIGU9Gn6NGQLVTKXaHFHYp6cweOh5-I0dUE1Kx7racJnnynH3IPt6GDqPeC7ChFfmOieF_9Nh6ZlK72Utj1RCJz8xRfwzUZEgFunMymBKe-MOKBoQIcAKmwzvoUMKgJvwKOmGWeRL7o4wOyx15TEiNhzoXG40xUUmedfKPvz0pMZ8V8ih/s1920/Screenshot%202023-08-21%2012-15-52.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Maneater Boar"
+        }
+      ]
+    },
+    "forbidden_woods_villagers": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/forbidden_woods_woodsman.webp",
+          "alt": "A hooded, blighted backwoods militiaman guarding the timber hamlet of the Forbidden Woods",
+          "caption": "Forbidden Woods Militiaman — Forbidden Woods",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/huntsman-pitchfork-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdqLTlDUqqadVtcEdTk03Mf5rtBd4sLFCkeddi3_pic5ylern6RRycHKpVDRMDusFlBD82fWqzi6fi8r0I2hzkyM2shBggTLtOJnNebIcpx_sV6J3iBZ3fEQi8qslFR-7FWTe3xRABsDDdNzab2NMkBm3rwNycvFz1j5uXgY5P9ms6FJ5Kxe64GLS-ts05/s1920/Screenshot%202023-08-12%2018-04-47.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Woodsmen Militia"
+        },
+        {
+          "file": "assets/img/characters/yharnam/forbidden_woods_snake_parasite.webp",
+          "alt": "A parasite-ridden woodsman whose skull has split open into writhing venomous serpents",
+          "caption": "Snake-Possessed Woodsman — Forbidden Woods",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/snake-parasite-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitk0EyFW-OCO04yKBZBxJ592dDJ7vAEQGQkWmtfO5DAOUiz518cH-W8eUzMHupgBnDvLYvO2zhbGuP3pzk_ODEI3AKxydWdJkz21tuIQyGfyz914p6La0xCxofA9HWvadQ5TiHPIyRQcKFCNdKCimXB-FZVJ_B6rqV4NRVlMZy_qvLmFI_pO5WOo4Y5vgp/s1920/Screenshot%202023-08-15%2012-17-03.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Snake Parasite"
+        }
+      ]
+    },
+    "bloodlickers_of_cainhurst": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/bloodlickers_of_cainhurst.webp",
+          "alt": "Close portrait of a long-haired, pallid Bloodlicker hunched over its blood-swollen abdomen",
+          "caption": "Bloodlicker (血舐め) — Cainhurst & River of Blood",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/bloodlicker-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-svE4jqbuethEXj_q210k_YD5IEW_Iots-1J0JDUBotIjjIwPNjFuGWdPNd3NAEkMPldtFR4c9szW-mIrlT07xOL3s7POaIPIbKgUzlaTORw7OuqT58aZltDQoNQMNVnhyphenhyphenK2po5oIhew3ugMs40UUBj7a_X3-5N6AzKTsmdr_Yl1TBbFBpvN6tWIssXS4/s1920/Screenshot%202023-08-17%2019-44-26.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "old_yharnam_beast_patients": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/old_yharnam_beast_patients.webp",
+          "alt": "A cloaked, Ashen Blood-afflicted Beast Patient lunging across the scorched ruins of Old Yharnam",
+          "caption": "Ashen Blood Beast Patient — Old Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/beast-patient-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr3OYoWpRxagFmNRfr4X-26ggsHKyla-JFBUEoQE1EQ33nH_j2niKFUAx7RTh1JIvhm2GWrdJ9mLVxIPYdcJHM1MKF3_EyftGK7-S0g05Zdd3uxnxnMnRebb-vXj5ehXW8UpAyVZ4AZknjSjGpPBZbxO8gBKZMQNoZxwDXcsuwTcEAitDta9inARyRMDbW/s1920/Screenshot%202023-08-13%2010-57-08.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "carrion_crows_and_chimera_hounds": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/carrion_crow.webp",
+          "alt": "A bloated, flightless Carrion Crow scavenging along the blood-soaked cobblestones of Central Yharnam",
+          "caption": "Carrion Crow — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/carrion-crow-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGBeTjNi9VT7koJNON4QKAKUPYW4YdVI1v6EXwT5BPXYYSXTgL8rXR2IXJGXsoQ9n4w4VcSqvc4ahlVfDnux_s4kQlAJvxm8f1Iks9w6G9ibyR9C8b3dXBFpwo0mfKm-CsE_IrWuaXPvD-yHujKtXf23bgXzDFxxAg17_jAvPUjVOECtt9AwQia8TvEajB/s1920/Screenshot%202023-08-19%2021-34-28.png",
+          "kind": "screenshot",
+          "position": "46% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Carrion Crow"
+        },
+        {
+          "file": "assets/img/characters/yharnam/rabid_dog.webp",
+          "alt": "A feral, blood-maddened Rabid Dog prowling the shadowed lanes of Yharnam",
+          "caption": "Rabid Dog — Yharnam Kennels & Nightmare",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/rabid-dog-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNUxkG0Hlu9H2WGTTtB7lMzTU18OUVO7IQLHBk_8hpoU5MczMvwigFRuBO0GxUfGltm37kPtNBhM7ac8kqHn6dqr-NdBZyZWXJyucM0V3mHQ0hwtsKnIdQRp7ZCsTJLyE4WrQTkxESfQywCn6h1PuwXiWdvBMVkOK3uFq1thOdbHtyF594nWdBa5BsOUhZ/s1920/Screenshot%202023-08-19%2021-39-06.png",
+          "kind": "screenshot",
+          "position": "55% 32%",
+          "width": 820,
+          "height": 461,
+          "label": "Rabid Dog"
+        }
+      ]
+    },
+    "forbidden_woods_great_vipers": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/forbidden_woods_great_vipers.webp",
+          "alt": "A massive writhing cluster of venomous Great Vipers coiled in the lower mire of the Forbidden Woods",
+          "caption": "Great Viper Cluster — Lower Forbidden Woods",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/large-snake-ball-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsxANS1TEn04Bt_o0-DkuqcO8NN8M-KNFdDsnvKmiX9OGA9mGx-vgKjcfsyvjMYUADD0_bPDAPGrmqTdRWbOE-hy3ixdlwr8A0iv5RyEnWZSoNkBHPUJpmD8butg7b5GRszb9YZHirg2RA8BOHY9tdFn2r9r1Exx4uRxH7VqOghZQ_oGghpGLywOs9suWZ/s1920/Screenshot%202023-08-25%2017-14-39.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    }
+  }
+}

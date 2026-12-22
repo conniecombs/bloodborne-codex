@@ -1,0 +1,417 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Hunters of the Dream & Workshop",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "good_hunter": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/good_hunter_art.webp",
+          "alt": "Official FromSoftware artwork of the Good Hunter standing in a mist-shrouded Yharnam street wielding the Saw Cleaver and Hunter Blunderbuss",
+          "caption": "The Good Hunter — Official Bloodborne Key Artwork",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/09/concept-art-characters.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM-tjBVv-KCbWoNbv3DeRQEBnz3Fm3HL6jyQsUcMt2ReIKMlyW-KLNelnT7UV5DcdUEW93wk5RO1-aybHDD0FRa-OduLs1yei3lEZbLYNVEFOck5h6qeTD-A8TYSYbRC00H9Kqt4ddl4A/s1600/4B.png",
+          "kind": "official_art",
+          "position": "50% 24%",
+          "width": 329,
+          "height": 463,
+          "label": "Official Art"
+        },
+        {
+          "file": "assets/img/characters/yharnam/good_hunter_ingame.webp",
+          "alt": "In-game portrait of the Good Hunter clad in the iconic Tricorne Hat and Hunter Garb in Central Yharnam",
+          "caption": "The Good Hunter — Hunter Attire (In-Game)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/hunter-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz4mpZ0kD9fw2nO1im6dYvZKWTPFX9ioAbURlGLsVkvZcrFwZdif232mSpjkMLtaRDJnfSTfFgU1OpiAl2NO1dHhnJoCaXmFZjPDk1anr0uGxs3CC9StN_spVBWkSrGUa2YQ1B4fC4SDdPquarMZ82eUjMPOqDW7mAz4Hj25VrJaCf6ZeRw_Isb0pKUsxM/s1920/Screenshot%202023-12-25%2015-13-09.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Hunter Attire"
+        }
+      ]
+    },
+    "father_gascoigne": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/father_gascoigne_hunter.webp",
+          "alt": "Father Gascoigne in his weathered wide-brimmed cap and eye bandages standing in the Tomb of Oedon",
+          "caption": "Father Gascoigne — Tomb of Oedon (Hunter Form)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/10/father-gascoigne-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRAtqKSbuAW1n5GPOPtPq1wb9r8MBTKg9Xm_O1Nk4Rg4xre_jitIp_31gHhP2fOkU4SOk0bSkf3OcaA9o19VEu4ND__Y4kzkIwZ2EPmnWfbAFMc6PSzLRET-gO5To_YKYf620yhX50aKEG/s1600/Bloodborne%25E2%2584%25A2_20181010142209.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Hunter Form"
+        },
+        {
+          "file": "assets/img/characters/yharnam/father_gascoigne_beast.webp",
+          "alt": "Father Gascoigne consumed by the beastly scourge during the final phase of his battle in the Tomb of Oedon",
+          "caption": "Father Gascoigne — Transformed Beast of Oedon Tomb",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/10/father-gascoigne-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN1iH_nevygcMeVKMXM4v6rQedGLdM9SixMHWUTLtgeD-Hb6yyjiPtolmW-dksqmtXk5aGjmQeuwausAa1iIWSuR09lRci78M3by0D81qkl8rgc8oJFoOsvgMtzHjkXsTUECUZEc1jWr5rxaKT_x-SO4vbiBxDRqdFVv-bhyphenhyphenHMar3b36C_pTRs1Y2k8S0Z/s1600/Bloodborne%E2%84%A2_20240210183709.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Beast Form"
+        }
+      ]
+    },
+    "henryk": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/henryk.webp",
+          "alt": "Old Hunter Henryk in his weathered yellow bolt-resistant hunter attire and tricorne hat at the Tomb of Oedon",
+          "caption": "Old Hunter Henryk — Tomb of Oedon",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/old-hunter-henryk-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNhT7jkHAv2uTg-0-irylTFKYZI1EC8W8mCwg2LJjpqrVTdemMzxebi3HrPeIIpMnEnm6U_UFveHqDI544tQAZKgYj8qDRL1k-oyrXuBban-l4hxmh3bv2t-OqkBEDCoVllcZb_rAMJvvEKBhKigPQrOY7PBV6nV5skJzMoEoGEu6udDSyTbZhyvHIa6_X/s1920/Screenshot%202023-08-29%2013-19-12.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "djura": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/djura.webp",
+          "alt": "Retired Hunter Djura wearing the Gray Wolf Cap and Ashen Hunter Garb atop his Old Yharnam clocktower",
+          "caption": "Retired Hunter Djura — Old Yharnam Clocktower",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/retired-hunter-djura-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP9wDjQoqcAkKES9mZHTAnkPxNRIIwuxTStfhIXX5O-M7fxACQ1GePFW0WXumVDMXI0yaLqCmI2qHH9fByKFhp8Ck5rFNBcGOO5CdHREdEfM_70nXIxKfytQA53uULva4S5Z5_b7pbERX6BBGerogvD2tDKudEX8diWYsICnGy1YOKi4WQ8wQ8CAY6e8jV/s1920/Screenshot%202023-08-18%2016-46-58.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "djuras_ally": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/djuras_ally.webp",
+          "alt": "Djura's Powder Keg Companion clad in Charred Hunter Garb brandishing the Saw Spear beneath the Old Yharnam clocktower",
+          "caption": "Djura's Powder Keg Companion — Old Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/djuras-ally-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib8IOvsZeJ15JPQxbN0LKO1xOWIkv9_-x9d4MyWg5mshQQ7SPZUIMc25ov4juh4KnCu2EuuRuGsm5vE4Ob5yecO0c2sfmYzRBwWfQJjSm9tsgiFApGHPwlCRkEID60HiswG1WnMqQmH-BvOrooMhVQuSuAwW5NyzeynQ5iLp0pVk4tbgxAlVXdx2X5AM1G/s1920/Screenshot%202023-08-26%2016-27-53.png",
+          "kind": "screenshot",
+          "position": "48% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "powder_keg_heretics": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/powder_keg_heretics_hunter.webp",
+          "alt": "A Powder Keg Old Hunter wielding the clockwork Boom Hammer in the Hunter's Nightmare",
+          "caption": "Powder Keg Hunter — Wielder of the Boom Hammer",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/old-hunter-boom-hammer-torch-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6OE_XVI11XucA3xOB5DCcOy5-OS3OzqZDc0JXWwqXu6dK-F3Ns5UWJavS9sjIeh3XOGUZ1_J9Utkrz7yWT2IHFaSoz5afpaaP56UAGIfKrfadsmfH7GIiEMCXgV0D77i8SzP8HGrAk-KFKUIKFF1bh1oy2QkdQ5L8QBl4-WMXH3xoMveYz3s3JIyr-Rrf/s1920/Screenshot%202023-08-22%2012-26-36.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Boom Hammer Hunter"
+        },
+        {
+          "file": "assets/img/characters/yharnam/powder_keg_heretics_badge.webp",
+          "alt": "In-game Powder Keg Hunter Badge bearing the emblem of the heretical Workshop gunsmiths",
+          "caption": "Represented by the Powder Keg Hunter Badge",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/powder-keg-hunter-badge.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEZn2PBS9HoBONTTHrXik5Om_ICq3QRUWDdxpDAtnOFysGPB5YlfxLQauw25EzoDSSxeMQR-Yo7kcaBs-rea1AEEsuO7jpceSsr2GlLyNbs8pbNksj5askcmMnPdSDrB-syz2R1F3MfhQ/s1600/menu_knowledge_00140.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Powder Keg Badge"
+        }
+      ]
+    },
+    "oto_workshop_founders": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/oto_workshop_founders.webp",
+          "alt": "An Old Hunter of the Oto tradition in wide-brimmed hunter attire haunting the Hunter's Nightmare",
+          "caption": "Oto Workshop Legacy — Old Hunter of the Piercing Rifle",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/old-hunter-beasthunter-saif-piercing.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeFvU1DYcHP2IuoPQDydLXWyDqN9XU3_c_0ai7iw8nM-jMUaN5av9R8BkZ1QHUJfZD0hoATh_xbgs8x7j2g-nD3tutBRP0KHhiOvSiYfSTafQcgHJn7lT9PTKb04zUmDbGPJFbfARtL8sEoTKWjvcGkzSdR8B_KWY7c2x_8ZxcE48aW34kTqOdiOrtg5pD/s1920/Screenshot%202023-08-22%2011-24-29.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "old_workshop_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/old_workshop_hunters_attire.webp",
+          "alt": "A hunter garbed in the classic dark cap and mantle of Gehrman's Original Workshop",
+          "caption": "Hunter of Gehrman's Original Workshop — Original Workshop Attire",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/gehrmans-hunter-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgrDuA6FKhlZjW-VCixgIAdTl7g0qmZuA0OE8zaoVwokc_TWwv1VKdx5fVEx-TldwINO9G7zoFG2BIbFLnkKBxzqEJeruqnLokxL1dOkaSqZ0DgZcL0ifRy4KY_GyXo-94UHgbb7F2ndiDv74SOP2_gP_T0xjQaKB0KRcB3VyG0PeMkVd1oW3Cc7VQf9aR/s1920/Screenshot%202023-12-25%2013-02-37.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Workshop Hunter"
+        },
+        {
+          "file": "assets/img/characters/yharnam/old_workshop_hunters_sanctuary.webp",
+          "alt": "The hidden wooden sanctuary of the Abandoned Old Workshop beneath Cathedral Ward",
+          "caption": "The Abandoned Old Workshop — Cathedral Ward",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/abandoned-old-workshop-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwnq2owzWWuUpf_PXt_mR3841jhx_Y6SKSHiVZ0U1HM59Tn-bpHvVdvq33A6E8tb4vu6CqaKcvoE6LrlJWu3540EMrUNT4OzZxOhP1P4joB461bYdWrvdz7iaIu6Zi17D1lQpnfe_aPV2470TQrx-ukdbYgJ1z7MJJ6Flet3GjlsJT6t-z54GaAVWrP0Wj/s1920/Screenshot_2024-08-29_18-28-39.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Abandoned Workshop"
+        }
+      ]
+    },
+    "healing_church_workshop_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/healing_church_workshop_lhb.webp",
+          "alt": "A Healing Church Workshop hunter raising Ludwig's silver Holy Blade in the Nightmare cathedral",
+          "caption": "Healing Church Hunter — Wielder of Ludwig's Holy Blade",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/church-doctor-ludwigs-holy-blade.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZtePTIHSpIrkR-fuehz3nnLlgV1jeeKZ3frAKu93EwA1v85hopPwrUacimgbDEkT2xGrE0BKom7rCgEaH-YOHRGa4qPak3v0BX_9yd4IkhmX0g82ruzFHRdcdvMv5AQ2GdPm-uf4ac9LL6Nh6O3KimED7b7wB38YDIcgD3XGGBVYhl9Svl87Ej-joKQha/s1920/Screenshot%202023-08-23%2019-36-33.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Holy Blade"
+        },
+        {
+          "file": "assets/img/characters/yharnam/healing_church_workshop_yharnam.webp",
+          "alt": "A citizen-hunter recruit dressed in Ludwig's Yharnam Hunter Garb and cap",
+          "caption": "Ludwig's Yharnam Hunter Militia — Yharnam Hunter Set",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/yharnam-hunter-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCYLKSSvK6o21V0_kgwcJg4kfk_EZltMkTqeR2lCO9gVeRMixpgTQw-LJAx9tuLcwxLlJ9YtwWOo4QsxjnRxwgF5FnKkRTCJDLkTEqCNoebA9IEbzh0UJKAaTL88jxk77FhPEPAOqHAKFVaPmmBNKn7RxG7OZysO4UPhsun4OxddEv-aYorxi6h9f74N9O/s1920/Screenshot%202023-12-19%2019-09-28.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Yharnam Hunter"
+        }
+      ]
+    },
+    "medical_church_doctors_waking": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/medical_church_doctors_black.webp",
+          "alt": "A Black Preventative Church Hunter draped in the dark clerical habit and broad-brimmed hat",
+          "caption": "Black Preventative Church Hunter — Healing Church",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/church-doctor-threaded-cane-repeating.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvVu_LYkk2PnwJ4JRQ7EU4mwbgARCVX-hTCEJ3g9BhsNi9PArp0Jrn-uwariPLd49UrNbdIHyGPyeAOrJzTjWIwzO8uZRjkWbVTonALvNfvOwCLbsibGjI5JIA0ucNPS42yvVJwVOyBpO4gjC_b7GbCa8rbCwe3JKB1MtKyMWtMurwa35Zgzrc2Jnkyyaw/s1920/Screenshot%202023-08-24%2014-21-46.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Black Church"
+        },
+        {
+          "file": "assets/img/characters/yharnam/medical_church_doctors_white.webp",
+          "alt": "A White Church Special Doctor robed in white clerical vestments wielding a Threaded Cane",
+          "caption": "White Church Special Doctor — Healing Church",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/church-doctor-threaded-cane-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi57UFLpbD4tdO5aJMF7izT4Zt1R4SSRCDy7fFPkt0ydOmw5sFzNxoNAy52chjc1SSHwDCH8khDA4kDa0jm0hYbuwKkYiNfU-cyttqcBtF2ssx5Kzi55J_UcZLijWYN1GEhpBVPSG2JHu4MxjY0Kx3Yy12mwOEA9u0jTkZ8hVgVU4ISzMzPXnaGqkmZHTaP/s1920/Screenshot%202023-08-23%2019-10-15.png",
+          "kind": "screenshot",
+          "position": "42% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "White Church"
+        }
+      ]
+    },
+    "spark_hunter_followers": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/spark_hunter_followers_badge.webp",
+          "alt": "In-game Spark Hunter Badge crafted by Archibald to mimic the blue sparks of the Darkbeasts",
+          "caption": "Represented by the Spark Hunter Badge of Archibald's Disciples",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/spark-hunter-badge.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihu3Co987up6GqiCl5OaLTT2GYaELeloQyPVcCgDc3PNHheYAkejo23NEgVf-zVUZn9E0pMWJhmdKi5qjia8yiiB-To5IwCmJJvHQ5ex3ZcBDjACXpP8KcfqXHguoWAgx_xANMD3myTXc/s1600/menu_knowledge_00182.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "old_yharnam_charred_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/old_yharnam_charred_hunters.webp",
+          "alt": "A hunter wearing the soot-darkened, high-collared Charred Hunter Garb of the Old Yharnam cleansing squads",
+          "caption": "Charred Hunter — Attire of the Old Yharnam Purge",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/charred-hunter-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWc9yUA3sltYyn0nppX4mMOgzzcVMCn_dPxfnKAfNdRd5ZrxSOUAUP0pD4krl2AspDR2HCDIVbCvSwA3Kzt5K-T5-2xrmM4njd0ZNMxSpyBBv1aBJtWCcc0mW6qkyf-oXKTA7MafhIj3XFpDIcFsDl-hMncZ2qh_nYAqUq3r_fpV4HxYdL2FYfQe9vmNJX/s1920/Screenshot%202023-12-25%2015-43-07.png",
+          "kind": "screenshot",
+          "position": "45% 22%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "wheelchair_huntsmen": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/wheelchair_huntsmen_gatling.webp",
+          "alt": "An elderly retired Wheelchair Huntsman aiming a mounted Gatling Gun inside a dimly lit gallery",
+          "caption": "Wheelchair Huntsman — Gatling Gun Veteran",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/wheelchair-huntsman-gatling-gun-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjW4of_ooDrwCnm43PpKkiEYjA5atINILrj28dAZGzRGHRfwK8HQ-jW5byswEptf1IvngCZ9uLZXNoZeDwafFs3x6bkaVjrvLKJG4Nm-loAJU4SePpzf0SqLkrZjqLK3EjIt-dPWXy-CPLro5ZWms3hNeHfRCR47etk3p5EL240BvJSQuzmcVB2jtEASVu/s1920/Screenshot%202023-08-26%2017-23-37.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Gatling Gunner"
+        },
+        {
+          "file": "assets/img/characters/yharnam/wheelchair_huntsmen_flame.webp",
+          "alt": "Close portrait of a retired Workshop veteran shrouded in tattered cloth atop a wheelchair",
+          "caption": "Retired Wheelchair Veteran — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/wheelchair-huntsman-flamesprayer-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4wNNpYxWge4RWh1mmS_5NOGYRqyOzOHzow-ncrBPhVzlbVNt4fs3L4LNCFO5G0QjpN9GWcUrKDTOZ5RFuUKsd4KZ22oADIt3CEhNzcimztpJgdpBs1sOLjmWl_7ANB5lenZMRJ_M87OEkNsH0GRenaESE_GW3PSHEIxbcqVaQwDrnfu5u88if0W6tW01/s1920/Screenshot%202023-08-26%2018-34-28.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Workshop Veteran"
+        }
+      ]
+    },
+    "tomb_prospectors_order": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/tomb_prospectors_order.webp",
+          "alt": "A Healing Church Tomb Prospector dressed in the hooded arcane-insulated cloak of the labyrinth expeditions",
+          "caption": "Tomb Prospector — Healing Church Expeditionary Corps",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/tomb-prospector-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguDsVzcxhsk380Jr5al6TiW06hJ5a5BjjNQQXbBOzYMEUpxpY48jwO2w_d-oZ9_TOEMWz7jQwH_1NYTrnV478dc_lKAdFtBiacCQJL68OiScJzbkNMXbdNy4Z2NSfdxn6aEEd7JDODxhEJwMxhAkYYyHfQ8E6tdTEcvESXScHjW-e94bzI005JwafhS-9A/s1920/Screenshot%202023-12-26%2013-58-42.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "dream_refuge_grave_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/dream_refuge_grave_hunters.webp",
+          "alt": "Weathered Awakening Headstones and hunter graves standing amid pale flowers beneath the Hunter's Dream moon",
+          "caption": "Awakening Headstones — Memorials of Past Dream-Bound Hunters",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/hunters-dream-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuvE-Ed4DBReQAzYePK8wCG7OU_3PSd-ai8uYOKJjmqOHQHeCploMvlDg656mRjsCxtkdKTedtMscpoJjdwRFUE-oKn94_9DDcE-UbJL5BkzwCcZUZFFYsPPQ3GTa4pZ3jFvG179OTWpkNIsYI7lVFtNzfFwzf5PVwXoveznpHB70c3F9DWJHFZuCUlg8U/s1920/Screenshot%202024-11-04%2018-45-03.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "master_oto": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/master_oto.webp",
+          "alt": "In-game Firing Hammer Badge bearing the forgotten mark of Master Oto's Workshop",
+          "caption": "Represented by the Firing Hammer Badge of Master Oto",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/firing-hammer-badge.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2ISxcGM1mYEUkBJnWwq_Qw7BbcxJ4uVv1bcSNnpeeFJwAG3NXw5bC93n-5VANhrrlkinkgC0b7sDN_Wuwh6szjzVgFQDhvoCQhGyF6gWe2cjQmzJgnzZ2ijaQ8h7s9ogOHN7Bhldf76A/s1600/menu_knowledge_00124.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "beasthunter_saif_nightmare_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/beasthunter_saif_hunter.webp",
+          "alt": "A blood-drunk Old Hunter wearing the Old Hunter Cap and garb while stalking the Hunter's Nightmare with a Beasthunter Saif",
+          "caption": "Old Hunter — Wielder of the Beasthunter Saif",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/old-hunter-beasthunter-saif-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1a3A2UMDtFVle8d0ZVrK-YZMSf2UjUvPpB6YO2dvV7Jaxlx46kmBYlLwT7EefdcPgetJTDGuL1VKYRymYPQQTwzgwObkS2CQ_fPccWdHUuGLLaTMevHD7aHeJF7ceaB3x_4QBQdjd1GDqJmyORP5m6VXIwJ7KrAsbhWawN4I7Fp5UDDh6HT0gsNR_zQAv/s1920/Screenshot%202023-08-22%2013-23-03.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Beasthunter Saif"
+        },
+        {
+          "file": "assets/img/characters/yharnam/beast_cutter_hunter.webp",
+          "alt": "A towering Old Hunter in wide-brimmed hat patrolling the Hunter's Nightmare with a serrated Beast Cutter",
+          "caption": "Old Hunter — Wielder of the Beast Cutter",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/old-hunter-beast-cutter-blunderbuss.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcF6KAfg1pkaCCwpzwRvr-5Xz8eIZtrdNb1Jj7joCAJPXwwiXgSR9ZItybY8A4g2uDvTKp5DWjTZSF7OYNl9dR1wji07Gpph_PmrVm9Zy6D5RK6x2HRfcr6XigXPuVecE93vDaZNUSNgj-YutMO593IF11ZN4CQ2rj-tsmMHB732ASrxYniRKYbTneyELX/s1920/Screenshot%202023-08-22%2010-57-32.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Beast Cutter"
+        }
+      ]
+    }
+  }
+}

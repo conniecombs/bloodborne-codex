@@ -1,0 +1,624 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Great Ones & Kin",
+    "policy": "Authentic in-game screenshots, official FromSoftware/Sony renders/concept art, and canonical in-game relics/runes for unseen lore-only figures only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "moon_presence": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/moon_presence_descent.webp",
+          "alt": "Moon Presence descending before the Blood Moon in the Hunter's Dream",
+          "caption": "Moon Presence — Lunar Descent in Hunter's Dream",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/08/moon-presence-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfEhyphenhyphen4NIIKZ1xSJtMMnlqcpu_m52pF8krJWgzPBRk7m1X-VBozfe4yUuSUED31EATi-lT0lDzf5-D83y-xW2mEkwAW4GM8sszIy-ggoxoA75FASiGQJEk0IGfw0isRm1LGCPy7NOEsDesL-eUrm1eLSz_1EKGNeN3kmB3cC7JjS-6AYH-eS1ZUVKhjLxeE/s1920/Screenshot%202023-06-03%2023-46-33.png",
+          "kind": "screenshot",
+          "position": "48% 38%",
+          "width": 820,
+          "height": 461,
+          "label": "Lunar Descent"
+        },
+        {
+          "file": "assets/img/characters/cosmic/moon_presence_sovereign.webp",
+          "alt": "Moon Presence confronting the hunter beneath the pale moon",
+          "caption": "Moon Presence — Paleblood Sovereign",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2017/08/moon-presence-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkkaP3E6rAUZJ_nmiqY424QZZV9sxUDqgXoJ5aPt7Z5Xb_SSPZbNpE_CCJN-jdN8pJ22uoFAYh2l36pzp67eeZ4dwJGaPDtGnkq_huQF_5phBawmtibYVUa5qOghpx0iBh13DZ64N1FNLXFDWVaPCvE8cKamBobnX4AVE4R3SZlIaxLhyIEwGMP7I0vJxs/s1920/Screenshot%202023-12-22%2018-50-50.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Paleblood Sovereign"
+        }
+      ]
+    },
+    "formless_oedon": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/formless_oedon_rune.webp",
+          "alt": "Formless Oedon Caryll Rune inscribed in oozing blood",
+          "caption": "Represented by the Formless Oedon Caryll Rune",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Formless_Oedon",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/30/Formless_Oedon.jpg/revision/latest?cb=20171025140012",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 250,
+          "height": 251,
+          "label": "Caryll Rune"
+        },
+        {
+          "file": "assets/img/characters/cosmic/formless_oedon_chapel.webp",
+          "alt": "Official concept art of Oedon Chapel in Cathedral Ward",
+          "caption": "Represented by Oedon Chapel (Official Concept Art)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Oedon_Chapel",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/ce/Oedon_Chapel_conept_art.jpg/revision/latest?cb=20180727204820",
+          "kind": "emblem",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 487,
+          "label": "Oedon Chapel"
+        }
+      ]
+    },
+    "mother_kos": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/mother_kos_carcass.webp",
+          "alt": "The pale beached carcass of Mother Kos on the Fishing Hamlet coast",
+          "caption": "Mother Kos — Beached Carcass at the Fishing Hamlet Coast",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Kos",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/3/39/The_corpse_of_Kos.jpg/revision/latest?cb=20170602232312",
+          "kind": "screenshot",
+          "position": "46% 52%",
+          "width": 820,
+          "height": 461,
+          "label": "Beached Carcass"
+        },
+        {
+          "file": "assets/img/characters/cosmic/mother_kos_face.webp",
+          "alt": "Close view of Mother Kos's serene human-like face and tendrils",
+          "caption": "Mother Kos — Visage of the Great One",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Kos",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/2/24/Kos_%28face-front%29.jpg/revision/latest?cb=20170602232541",
+          "kind": "screenshot",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 461,
+          "label": "Visage of Kos"
+        }
+      ]
+    },
+    "orphan_of_kos": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/orphan_of_kos_p2.webp",
+          "alt": "Orphan of Kos gripping its placenta blade on the Fishing Hamlet shoreline",
+          "caption": "Orphan of Kos — Phase I on the Fishing Hamlet Coast",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/04/orphan-of-kos-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFpac9EG_Fh6kQcDDXY9HCPHpvTl80u08JeYtz6aPShDpjQDbt23NEOCnjAG8Wv6XVNHL8mpBjwHkD5G-8a6zxi8JuuJMWcPLgeS52BtUtAK_Bo-Nj7SoGvsTlz8s8uO5QExFOg-NgrV3j/s1600/Bloodborne%25E2%2584%25A2_20190416201528.png",
+          "kind": "screenshot",
+          "position": "48% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Phase I"
+        },
+        {
+          "file": "assets/img/characters/cosmic/orphan_of_kos_p1.webp",
+          "alt": "Winged Phase II Orphan of Kos erupting with luminous cosmic fury",
+          "caption": "Orphan of Kos — Phase II Winged Fury",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/04/orphan-of-kos-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9QaJM0pgxffT4TmLVG50zi8bmuRHx9ZFnAbeHNLxWTXLgs6ped_FtqbmDxJldng8T6NOz3zg2Ra3RwGfwOupx2PQXhMHJH52n5PPCAxPbwAXjrJ_8tem1oi-xO-VW8oyhxcw7VPhoDV_xRNNer03Y8Oq5Zobh_l6olCO6wujQy7zg5-oxe716LIRBkWQr/s1920/Screenshot%202023-11-08%2021-54-09.png",
+          "kind": "screenshot",
+          "position": "42% 38%",
+          "width": 820,
+          "height": 461,
+          "label": "Phase II (Winged)"
+        }
+      ]
+    },
+    "mergo": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/mergo_yharnam_stone.webp",
+          "alt": "The calcified Yharnam Stone, waking-world remains of infant Mergo",
+          "caption": "Represented by the Yharnam Stone (Calcified Waking Remains)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/yharnam-stone.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwfW-vVva7dCgFQyFy0jfT2DZ_Pxmyc52SX5UzWj04BBtgvQ53oA2sD0bRL8fiBLPGysraFDUBjbf8ezS7vxV5X4jKXfVUvzKKcCvw4Gvoot3xxe0WGtZwAfsqS4YvsBWuZMzz03Jagho6/s250/13.+Yharnam+Stone.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 249,
+          "height": 250,
+          "label": "Yharnam Stone"
+        },
+        {
+          "file": "assets/img/characters/cosmic/mergo_lunarium.webp",
+          "alt": "Official concept art of the Wet Nurse's Lunarium atop Mergo's Loft",
+          "caption": "Represented by the Wet Nurse's Lunarium (Official Concept Art)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Wet_Nurse%27s_Lunarium",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/ee/Wet_Nurse_Lunarium_concept.png/revision/latest?cb=20180104025749",
+          "kind": "emblem",
+          "position": "55% 45%",
+          "width": 820,
+          "height": 653,
+          "label": "Lunarium"
+        }
+      ]
+    },
+    "mergos_wet_nurse": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/mergos_wet_nurse_blades.webp",
+          "alt": "Mergo's Wet Nurse spreading its six curved blades beneath black shrouds",
+          "caption": "Mergo's Wet Nurse — Six-Bladed Shroud of Mergo's Loft",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Mergo%27s_Wet_Nurse",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/9/9b/Bloodborne%E2%84%A2_20150517221222_-_1.jpg/revision/latest?cb=20151014092646",
+          "kind": "screenshot",
+          "position": "48% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Six-Bladed Shroud"
+        },
+        {
+          "file": "assets/img/characters/cosmic/mergos_wet_nurse_moon.webp",
+          "alt": "Mergo's Wet Nurse silhouetted before the pale moon in the Lunarium",
+          "caption": "Mergo's Wet Nurse — Lunarium Silhouette",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/mergos-wet-nurse-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhF3VyfuUH2Dr_X25vk9vDtJeOymJFCXJrNFowIjI53b00Cgr9dl9qWAYBYriJOhjMPCzScUT8INuzGSkvxMOatFFOiu8DzUQJ0a8aKREhifDx9wRZiNQKl-TQDSd0TP5iq91ppvMwwpZlhstD05vRWNH2HKCqNulsT8MbZiYFj061FKr2cp4vzrfoDTJyr/s1920/Screenshot%202023-12-21%2018-51-11.png",
+          "kind": "screenshot",
+          "position": "52% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Lunarium"
+        }
+      ]
+    },
+    "ebrietas": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/ebrietas_altar.webp",
+          "alt": "Ebrietas, Daughter of the Cosmos within the Altar of Despair",
+          "caption": "Ebrietas, Daughter of the Cosmos — Altar of Despair",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/08/ebrietas-daughter-of-cosmos-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz9xNS2xYOoZyRoJFMGkoqrMrsUbWYCDUWISFQSEO7JH1Q54oxNHrnEzTeWzMgLsrkUeWZmMjEQeWY-oLlt6VWjnMTNruejVSKxOytNSD4iIv-FWJTgKW1MGpKzU-l8f1BJ5eU002w-4_3qe9i4W8QJ2bOSZpJc40EdMLA66LOiZaxLKE9Vg6EyvpRnCRU/s1920/Screenshot%202023-12-21%2020-18-51.png",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "Altar of Despair"
+        },
+        {
+          "file": "assets/img/characters/cosmic/ebrietas_cosmos.webp",
+          "alt": "Ebrietas unleashing astral luminescence in combat",
+          "caption": "Ebrietas — Cosmos Unleashed",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/08/ebrietas-daughter-of-cosmos-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijpLSZUmmtsRRyYKJ5Da3b3nxolt7wugTEQCH7Mmq_2QBgX2XVV1OLBb4FpEywM_rcZbG_mURuGbVMqupYzeIATRCUssW0rS-UZvYkTyey0gnicubp-DFwfvltcJgW90MbJh3A5bfir1AJOV9Vn3q-Fnw81su4E1kZoQg0ajXQ9lWQWfbW7g6WeOa617yb/s1920/Screenshot%202023-12-21%2020-30-58.png",
+          "kind": "screenshot",
+          "position": "50% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "Cosmos Unleashed"
+        }
+      ]
+    },
+    "rom_vacuous_spider": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/rom_moonside_v2.webp",
+          "alt": "Rom, the Vacuous Spider rearing across Moonside Lake",
+          "caption": "Rom, the Vacuous Spider — Moonside Lake",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/04/rom-vacuous-spider-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS9jvGxXWBEchjPWYi0npq4-pqHhF7FDe_Wdg0xNatSJco5mbrALKL5ulxmaneIWal-8wf4P3vgwB_n6hiaKwn19oz1r0zqZ1MA3_vTubiK_BOjfISaWC1hECBUS2IyclUg6wjf7yI1gTr1GqHfEhDKHJC7Ma-RC2FBy8AagIYD-iDw54Pq1P62nw6Eo52/s1920/Screenshot%202023-12-21%2015-11-07.png",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Moonside Lake"
+        },
+        {
+          "file": "assets/img/characters/cosmic/rom_arcane_v2.webp",
+          "alt": "Rom radiating arcane energy amid its phalanx of Children of Rom",
+          "caption": "Rom, the Vacuous Spider — Arcane Deluge",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/04/rom-vacuous-spider-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIQh4A2OW3ennjg-TqtHywk7eS7G1V7UUUVFvnQpKpLuLF0L5kX3lnEJVDiG5j1RoS3dBsViHtAqyPYEx0YzwDOoV9WNYvMhPFRyG7IfpyeQJd05s8gldEgM1dRFC0bUaw-xwEV177BYrQX-s-Rr-bMrz39Sp13fqeLhUl53D5DOtxKYcP1FVlbEd7le-Q/s1920/Screenshot%202023-12-21%2015-07-54.png",
+          "kind": "screenshot",
+          "position": "42% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "Arcane Deluge"
+        }
+      ]
+    },
+    "amygdala": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/amygdala_lord.webp",
+          "alt": "Lord Amygdala towering inside the Nightmare Frontier amphitheater",
+          "caption": "Amygdala — Sovereign of the Nightmare Frontier",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/amygdala-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGbccS8RTIV4eFnSt79QNR2Cq39Oi6v8aUP7f4waA-V14LlGFaGRuNjZZADODQ0qU-Ij7TJjJ8O34NKxdKAL4q4_hRGhJNSXzSmpRGI7RQa3Rc7R-J9WXEGmqY2fRkYoqQrxMyUjhUOX3IgZ1wmKxHKbwYWRiskY9Hke1Js72zSaQISW_ZDDNGzM7YHonl/s1920/Screenshot%202023-12-21%2016-37-59.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Nightmare Frontier"
+        },
+        {
+          "file": "assets/img/characters/cosmic/amygdala_laser_v2.webp",
+          "alt": "Amygdala firing an eldritch beam across the Nightmare Frontier ruins",
+          "caption": "Amygdala — Eldritch Resonance",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/amygdala-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpCN47HT3hvv4k7bZ2rYtwgiJyaGzLEvj4wzx4SAAsbwAZ0LR1ZrT5Ysw1RtEIXM69ldcox4QAn3BXR2GAuKi3V8dAJW6v2tyEalw8LLVfEFCStGoAWiIfNtH_uNoFq7svbuZqCOJdOioOlTMGP-C5LpUHA8bLl5gJ0NksceiB1KB4jZgPUisUD_2EuFKw/s1920/Screenshot%202023-12-21%2016-44-05.png",
+          "kind": "screenshot",
+          "position": "76% 42%",
+          "width": 820,
+          "height": 461,
+          "label": "Eldritch Resonance"
+        }
+      ]
+    },
+    "brain_of_mensis": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/brain_of_mensis_abyss.webp",
+          "alt": "The colossal multi-eyed Brain of Mensis glowing in the pitch-black abyss",
+          "caption": "Brain of Mensis — Abyss Beneath Mergo's Loft",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/brain-of-mensis.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwTmdd4OQuyMUc1EI1uChIHfd9qYaFPCXP9WofNJFAbo3DEKmjtoB6xsZvoB1qYVFfSpMnJVKIV-YHqib2alii5DrVhG5U4j0qw8lHjZFf596zfCmHhrhlLuiCRa0TA-EnTGvqIHU97E75oAZe_dx2GF0i2C0lq1_lK3ezimK1dndKxk-obOODA4ngvg/s1600/BrainofMensis4.jpg",
+          "kind": "screenshot",
+          "position": "50% 48%",
+          "width": 490,
+          "height": 276,
+          "label": "Abyssal Encounter"
+        },
+        {
+          "file": "assets/img/characters/cosmic/brain_of_mensis_render.webp",
+          "alt": "Suspended specimen view of the chain-bound Brain of Mensis",
+          "caption": "Brain of Mensis — Specimen View",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/brain-of-mensis.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglAsh5jXRSESXEolLPmJU8cOXC4jgy14ko_vEEk0-saW6-Pa3yka2uin86f08hevW_DvR1O9tdlDm15NxOmXr2WWWrR8g7rJ1tLxnKc84cKuoFJmUB0kPWV95fpCrlWE6lN9M4AGi4hfU/s1600/Brain+of+Mensis.png",
+          "kind": "screenshot",
+          "position": "50% 48%",
+          "width": 300,
+          "height": 300,
+          "label": "Specimen"
+        }
+      ]
+    },
+    "celestial_emissary": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/celestial_emissary_v2.webp",
+          "alt": "The towering Celestial Emissary erupting with luminous tendrils in Lumenflower Gardens",
+          "caption": "Celestial Emissary — Lumenflower Gardens (Upper Cathedral Ward)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/08/celestial-emissary-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIfkFFenxmWcNaiCTOHINCncr9HPpzYvK_yz0Tw8khfVHc8Ahv5zqlP7ejsIxIYzBgz7UUbSJG28-Aeuo5ww2jFUHnL_1SQeuOnFSQss3oxQdlpyhDNYvfWNEKAYkcEjP8NfdqZ9cYoCZicajKuxvy6fH2oFyF-HwIXGfdiwMnsNqw2huTuoF2hEYrmtmb/s1920/Screenshot%202023-12-21%2019-36-40.png",
+          "kind": "screenshot",
+          "position": "48% 36%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "living_failures": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/living_failures_1.webp",
+          "alt": "Living Failures stalking the Lumenwood Garden atop the Research Hall",
+          "caption": "Living Failures — Lumenwood Garden",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/04/living-failures-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhy55tBg2dxoq0FQTA6Saaw7BTO5oAlGynQVSkMjeVz3nOM5uasUohlFK6VUrHtmdG4htw2A9AXJ2NfUPC_-Y9za1nJvGJlpCo7HZH4euiO1loGAcvQmM4W00rS54yao5rTudA4xZzUvKbwmKeHbmPdeMiA9D-PvH5-J2aNSZngOpFzbf1_OS3wD17fsiBE/s1920/Screenshot%202023-06-01%2022-46-32.png",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Lumenwood Garden"
+        },
+        {
+          "file": "assets/img/characters/cosmic/living_failures_cosmos_v2.webp",
+          "alt": "Living Failures raising their arms beneath the blazing cosmic sky to summon meteors",
+          "caption": "Living Failures — Calling the Cosmos",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2019/04/living-failures-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9qZySBVlhWJ6J6N8g286TTfYS0ZZeqaGlCifE_QhUGZMsehVeos6tKezDgWNpAXK_z1yF7dXslH0v55lUAon1KvYbWNMWO1wiBooDfYUDG_HxGv_GEMX7nmidMWDZHci2i98SimlzlmtF7HULnBvK8iVDbOOLi78GgpqrYfo0IlcS-XYFYthYlC2BEv3V/s1920/Screenshot%202023-06-01%2023-12-36.png",
+          "kind": "screenshot",
+          "position": "48% 44%",
+          "width": 820,
+          "height": 461,
+          "label": "Cosmic Meteor Storm"
+        }
+      ]
+    },
+    "winter_lanterns": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/winter_lanterns.webp",
+          "alt": "A singing Winter Lantern with its swollen brain-crown of eyes",
+          "caption": "Winter Lantern — Nightmare Frontier & Mergo's Loft",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/winter-lantern.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwtycisGm1Pfp9wB1YGE9YN8Bnmix7xwdnBy0VzuZl5O-sRDktWKfzAZEC1d4fuNowlHSK3MMamDxc5XywIbLMRQalGnCvjZ1LQPe_oiy4LsTgwmx6om7aKZczG9CSk1PnO67x3AhSauM/s1600/Winter+Lantern.png",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "garden_of_eyes": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/garden_of_eyes.webp",
+          "alt": "A fly-headed Garden of Eyes prowling Byrgenwerth's lakeside courtyard",
+          "caption": "Garden of Eyes — Byrgenwerth College Grounds",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/04/garden-of-eyes.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyiIggh64AwILHo58MpbI5B4oFNqkFiox9GRFzsLzJWRo1EukZUlVybl1vJHqUt3EnKwSqKiQqZLanaILpZDilBOR5sQ75WpIo81Y7TJbl8yAGKmvkwNKCiNhTjJqWEVwO57Ljx3W0J9A/s1600/Garden+of+Eyes.png",
+          "kind": "screenshot",
+          "position": "50% 32%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "phantasms": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/phantasms_host.webp",
+          "alt": "Bioluminescent phantasms spilling from a Fishing Hamlet mollusk host",
+          "caption": "Arcane Phantasms — Bioluminescent Familiars of the Cosmos",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Phantasms",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/04/Phantasm_Snail_Woman_Bloodborne.png/revision/latest?cb=20171106022508",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 468,
+          "label": "Phantasm Host"
+        },
+        {
+          "file": "assets/img/characters/cosmic/phantasms_slug.webp",
+          "alt": "Iridescent Pearl Slug phantasm specimen from the subterranean labyrinths",
+          "caption": "Pearl Slug — Subterranean Great One Trace",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Pearl_Slug",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/9/9d/Pearl_Slug.png/revision/latest?cb=20150807115400",
+          "kind": "screenshot",
+          "position": "50% 50%",
+          "width": 410,
+          "height": 410,
+          "label": "Pearl Slug"
+        }
+      ]
+    },
+    "celestial_larvae": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/celestial_larvae.webp",
+          "alt": "A pale, tentacled Celestial Larva creeping across Upper Cathedral Ward",
+          "caption": "Celestial Larva — Upper Cathedral Ward Orphanage",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/celestial-child.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw3aFX9ofdiDeHnqTgZA1L-4HC27fchFWi1LRsK4UOAolFVS-W5dhFO6CQztAJCcwk-rvk_j0LhvjEI-xeKgvSZy7B888gOGYAWDEIthlCA6k8MDnw1VQNeLa4dvT2jhJ6KiXBissgrlQ/s1600/Celestial+Child.png",
+          "kind": "screenshot",
+          "position": "50% 48%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "celestial_mob": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/celestial_mob.webp",
+          "alt": "A Small Celestial Emissary Kin transformed in Iosefka's Clinic and Upper Cathedral Ward",
+          "caption": "Small Celestial Emissary — Kin of the Cosmos",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/small-celestial-emissary.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgEd4DG7r_fePcqsPyfOSgZOwUNZng3drswqtWMJYogAD50oaMxKtWeSLZ2hyphenhyphenzgw1_PDQoGG2qi4yC2a0sGm546kNKgf3aFZMhBpaDEkYqR2sGy33NYGiTB-F-KnS-Ij7QyZRlCmN_r-o/s1600/Small+Celestial+Emissary.png",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    "fluorescent_flower": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/fluorescent_flower.webp",
+          "alt": "A Fluorescent Flower centipede-kin blooming with arcane fire at Byrgenwerth",
+          "caption": "Fluorescent Flower — Byrgenwerth & Deep Chalice Labyrinths",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/06/fluorescent-flower.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirJ1GPFEv9SaW2XEaUdfSmYZhMq3jvhHqVG2_4y7QstMpJoDpi-TxPnm6Hl8nbrCNVD2yu8iFLogwVZLS3QfQEB_Uiefe9K51K3wq0gtp48yqGcOVOo_l4SqZ4u7cqGhs7PTCx2ELj2Ik/s1600/Fluorescent+Flower+01.png",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "great_one_beast_cut": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/great_one_beast_cut.webp",
+          "alt": "The cut Great One Beast (Fauna) standing in a mist-shrouded chalice arena",
+          "caption": "Great One Beast (Cut Content, NpcName #511000) — Restored Chalice Encounter",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Great_One_Beast_(Cut_Content)",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/a/a8/GreatOneBEast_pic_by_Sleepy_Otter.jpg/revision/latest?cb=20180113034904",
+          "kind": "screenshot",
+          "position": "28% 42%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "slug_princess_and_pearl_slugs": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/slug_princess_cut.webp",
+          "alt": "The cut Slug Princess reclining with a serpentine gastropod lower body",
+          "caption": "Archived Slug Princess (Cut Content)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Slug_Princess_(Cut_Content)",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/03/Slug_Princess_...er.png/revision/latest?cb=20180126022739",
+          "kind": "screenshot",
+          "position": "58% 35%",
+          "width": 711,
+          "height": 557,
+          "label": "Slug Princess"
+        },
+        {
+          "file": "assets/img/characters/cosmic/pearl_slug_specimen.webp",
+          "alt": "Iridescent Pearl Slug ritual organism harvested from Isz and Pthumeru",
+          "caption": "Pearl Slug — Ritual Organism of the Great Ones",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/pearl-slug.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfRLrF4ChEuxJ0bX8qfc2fpZGsaIzjuB11P-YKkQYnAwSOZ-997PRAvqZPI85i4AVfBCmESRuJxtEzc914oEb90mPIo1pXjmMK2BnKHfm0aIG-qzrQ7DUKvTPz_pd8sk_jmFtuwDJ1kUIn/s250/22.+Materials+-+Pearl+Slug.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 249,
+          "height": 250,
+          "label": "Pearl Slug"
+        }
+      ]
+    },
+    "child_of_blood_concept": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/child_of_blood_red_jelly.webp",
+          "alt": "Red Jelly glass jar preserving a stillborn eldritch infant",
+          "caption": "Represented by Red Jelly (Stillborn Eldritch Specimen)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Red_Jelly",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/6/6f/Red_Jelly.jpg/revision/latest?cb=20191023090913",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407,
+          "label": "Red Jelly"
+        },
+        {
+          "file": "assets/img/characters/cosmic/child_of_blood_dreg.webp",
+          "alt": "Blood Dreg sought by Queen Annalise of Cainhurst to bear the Child of Blood",
+          "caption": "Represented by Blood Dreg (Vileblood Dynasty Offering)",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Blood_Dreg",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/e/ea/Blood_Dreg.jpg/revision/latest?cb=20190928204943",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 408,
+          "height": 407,
+          "label": "Blood Dreg"
+        }
+      ]
+    },
+    "lumenwood_kin_ascendants": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/lumenwood_ascendant.webp",
+          "alt": "A Lumenwood Ascendant transformed by the Milkweed Rune extending glowing Kos Parasite tendrils",
+          "caption": "Lumenwood Ascendant — Milkweed Oath & Kos Parasite",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Kos_Parasite",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/0/04/Bloodborne%E2%84%A2_20151129131844.jpg/revision/latest?cb=20151229151755",
+          "kind": "screenshot",
+          "position": "60% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Lumenwood Form"
+        },
+        {
+          "file": "assets/img/characters/cosmic/lumenwood_burst.webp",
+          "alt": "A Lumenwood Ascendant detonating an arcane burst from its Milkweed cranium",
+          "caption": "Lumenwood Ascendant — Arcane Stellar Burst",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Kos_Parasite",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/c/cc/Bloodborne%E2%84%A2_20151129131640.jpg/revision/latest?cb=20151229151744",
+          "kind": "screenshot",
+          "position": "48% 38%",
+          "width": 820,
+          "height": 461,
+          "label": "Stellar Burst"
+        }
+      ]
+    },
+    "children_of_rom": {
+      "images": [
+        {
+          "file": "assets/img/characters/cosmic/children_of_rom.webp",
+          "alt": "Armored Children of Rom phalanx spiders guarding Moonside Lake",
+          "caption": "Children of Rom — Moonside Lake & Lower Pthumeru",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/children-of-rom.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjx5AOuMO_tiHoOxr0VfToS4CK-9mrbvSlOQYULl6zhc4iwvSmsQeqnsqDgbt_er7iFlHpzSfOKmRRtIXRvxus7p9LX3Tl_1embqD-JXOjkFOPz1clV6Z0D32XRbI-ynw0fAYq6iJ8s3-M/s1600/Children+of+Rom.png",
+          "kind": "screenshot",
+          "position": "50% 48%",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    }
+  }
+}

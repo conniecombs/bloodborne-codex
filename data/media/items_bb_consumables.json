@@ -1,0 +1,808 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Consumables & Blood Vials",
+    "policy": "Authentic Bloodborne and The Old Hunters in-game menu icons sourced from Bloodborne-Wiki (datamined game assets). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_701": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blood_of_arianna.webp",
+          "alt": "Blood of Arianna in-game icon (Bloodborne)",
+          "caption": "Blood of Arianna (Blood Vial & Special Blood) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhih-3iUaKjoTL8zfOFTKZpy5g8yp-CioeJcCRDsQQiT7A-7oMGf1X8qcCOacyNuEZ7KLwi_D3-EBkwPhRHdVUMmdCUQtkV3oNMCnaYXH1jtWJ-tQJ_UG8lToDikJBamrWZlpCgxtNIODg/s1600/menu_knowledge_00073.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_702": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blood_of_adella.webp",
+          "alt": "Blood of Adella in-game icon (Bloodborne)",
+          "caption": "Blood of Adella (Blood Vial & Special Blood) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIrgo9yrI3pPCIwOyDLXXDTLvljRfwkc4LolF-ccMa5PnVvC0yi9BjSHAjvSKtWSVL1j_vvNUmJOFlROOPX1PO2ZqsIEt1GZnoc9IPOfBYFMsGk8oYQN0JbuDRGT4sSq8Trf_mEHmowUk/s1600/menu_knowledge_00074.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_703": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/iosefkas_blood_vial.webp",
+          "alt": "Iosefka's Blood Vial in-game icon (Bloodborne)",
+          "caption": "Iosefka's Blood Vial (Blood Vial & Special Blood) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7Ii9a0OBeV1O2RvV8fpZNmBco3vHnnpnpaEdmzUKrDvqV5Esh2IDHqI7jXfubuTCeFVJDli01YglW6VQ3yqg_CFKwsuXfOVdbXrwcJsaxEdtXYIU0pIClA72iR9YgQDyMMW_AHqRmAgs/s1600/menu_knowledge_00075.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_704": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blood_dreg.webp",
+          "alt": "Blood Dreg in-game icon (Bloodborne)",
+          "caption": "Blood Dreg (Covenant Offering Consumable) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8wy16ZnYoltCFO73xnEQG2avDJHFxBlSHuMrbvsECOwevxRaganU6gSMHDqaOEFPTdtzgWf5xJk1X_cW8PjConwyQWKEPmzA9U9uWCVJG-eqKcmyQDMBkv34gGgLjGSXn3Lhw76ruwJg/s1600/menu_knowledge_00190.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_705": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/queenly_blood.webp",
+          "alt": "Queenly Blood in-game icon (Bloodborne)",
+          "caption": "Queenly Blood — Special Blood Vial (Unused Vileblood Cut Content) (authentic cut-content menu icon from Bloodborne game files).",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-unused-items.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZfc3HdZNiWdUJZezhBcXSkfwI3qau1HGLwQ5aLxEUVSJNpXjIgxxFAXi6_CIu55ZoMvrm1ZxXUi03Q091Hu7kagzN0uVQ_gUkI6TXgLYw4uLgRJRYr0aNB_CN4GnXa_e1vvxNf1E-oTQ/s1600/menu_knowledge_00183.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_706": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blood_of_adeline.webp",
+          "alt": "Blood of Adeline in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Blood of Adeline (Blood Vial & Special Blood) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj92EWmuim7K09Qpl5nOxvdhKeLhYZgYVIEojumzJ9VJ6kv88PnR2jXvC_-2Wj7TqvUORGxN4sseFNBi4wEFIgjuGipjfD0Kth3bRlyqRhYi_Qyi2o8mUo_XBOANoae-kbvUbaZ7KPpWfE/s1600/menu_knowledge_00091.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_900": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/quicksilver_bullets.webp",
+          "alt": "Quicksilver Bullets in-game icon (Bloodborne)",
+          "caption": "Quicksilver Bullets (Ammunition & Blood Bullets) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWnqeB7eWvxPzkuigS89XIVZIQ1MDkrvOQ7ffllCBppr_vymk9SM5JYv5B11urd3lkVzIwT2eJHWR8mBefLbvGfCfRhAJ_6O08zbKhUt25haqCDY_0k_iGtqx8gOBVAq110F4dumeGXXs/s1600/menu_knowledge_00001.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_901": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blood_bullets.webp",
+          "alt": "Blood Bullets in-game icon (Bloodborne)",
+          "caption": "Blood Bullets (Ammunition & Blood Bullets) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-unused-items.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoVmqEP5xGs0pegnUv-UnP8um_ecZhJsG9sGG8nKXwdaok8vwRABzT1a_VadbzJaxcZ_yizf_5sonHHsIlg9JLklckQ2llMmgV4sDgVLtD4L_2LWz8a5Lg-4Xlu8QeC62RnXMtxIe8eQY/s1600/menu_knowledge_00004.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1000": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blood_vial.webp",
+          "alt": "Blood Vial in-game icon (Bloodborne)",
+          "caption": "Blood Vial (Blood Vial & Special Blood) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXR528J47cb2ltc2apgoCqmYJynp7nGlnqbm2ya9bdJyQfI1BuiSDgfAJzpQ3nZmg3VgO3PicYsFRinNaWqGe4zzYwe0mmN0QrU_pzzA_W25zon03b9MlfnI00-FsRFyw4JLG2jfG-n4Q/s1600/menu_knowledge_00146.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1100": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/antidote.webp",
+          "alt": "Antidote in-game icon (Bloodborne)",
+          "caption": "Antidote (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip2kEuKQnMbBc1JoLmMhEt3YaPKM1VoKGytJZNnA0qjFaqrCo95bQ17bqZbncK0VepbxeKStg1jEyYMg3FBVTLa181phJHZxE0KO57jf8kinaeD4emAjnjLGTxzfa5O5Rsf-Qsq7LvjqA/s1600/menu_knowledge_00012.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1101": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sedative.webp",
+          "alt": "Sedative in-game icon (Bloodborne)",
+          "caption": "Sedative (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBxPA6N6hRycOSK0sTqEf96hbkirh5RcLYr4vVnpHFPtyV7G3N9iEooeOQQJJjZcBi_sZHJK-yib04UgqeoEJ9XPpCS-EfZc9wz0WchRYf46uJISB3z0dr7DFgN7hUpl_IDi9XCQNU-Rw/s1600/menu_knowledge_00013.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1110": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/beast_blood_pellet.webp",
+          "alt": "Beast Blood Pellet in-game icon (Bloodborne)",
+          "caption": "Beast Blood Pellet (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj750JzuGD6MYJCfL305EEx7jO5jzU3iCdglA60oET89h3LtD9dyf9vPGJ-LpmJJ8R_g5DkMoW3BhWmEF3a6Yv9eXTwmLleoz-TAo6or4IoN-cA6KSR_upD-Y8ZrLziCfgM5EWO8b8f6rs/s1600/menu_knowledge_00020.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1120": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/blue_elixir.webp",
+          "alt": "Blue Elixir in-game icon (Bloodborne)",
+          "caption": "Blue Elixir (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRVoELxgc-JmI2VMfrlJrHJxBgF64uAwB_DBX6EP692yBtmqCG0wdri33__iiTQ1Up_gzQ-pcb_fPkAF8kDUZbtdNh_0G7a9GI4J5ZGiJ5y5FvPffhDBT1YC6kx6Q-y9LozPHSLDgtDBA/s1600/menu_knowledge_00018.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1200": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/molotov_cocktail.webp",
+          "alt": "Molotov Cocktail in-game icon (Bloodborne)",
+          "caption": "Molotov Cocktail (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-5Y7K-kKaGoJksELRHQneNdeB9AUSDHTBep2DhyS18seEqC_8v7MvtW8tZbaLjqmKqLJWNROlfPiShswOlYSPmNXkZ7dBilCJXdycwAb9XWbJfJ95OocSv8gmcCCC9eAkmCBSsaWNkE4/s1600/menu_knowledge_00024.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1201": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/delayed_molotov.webp",
+          "alt": "Delayed Molotov in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Delayed Molotov (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3BhUoCeMk8zGIPVlwbHBR56OqhJ3ofjirfcwuD58t0WZAK1Ccwj60luOQRGZ5Z2xXMCrEueT_5lZvL2OtHxdOZuGSe3IRhbT4ExXdjXQjibiSs8nm3wtsqYAboR1CGrZpq1_lQgSdmio/s1600/menu_knowledge_00131.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1210": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/poison_knife.webp",
+          "alt": "Poison Knife in-game icon (Bloodborne)",
+          "caption": "Poison Knife (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNguAl-oZDhHJpVlC3mrlwqB0sdjvjnLh7Fi47M8PnayMrq7wFJ4xhT74nRFacy7hT9_tIGk85H5d7pjSLV6YbyzmySWnlk1JfMSqF6Pua5k9raHkEbBcbFPt91_dvH19ZbS3_GuMVbv4/s1600/menu_knowledge_00023.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1220": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/oil_urn.webp",
+          "alt": "Oil Urn in-game icon (Bloodborne)",
+          "caption": "Oil Urn (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixXpfLA-aXnKLgdxiYpjExBYBRakhxeOoEkMRDGiORytx7kHxWJnHR-G6XoxMUlhgpu3pmSykPsQnnMaLt8JhVC-abMdSgM7PCfL7_kSI2gxfQwfWVFCRSodMPhdEr77ScRm4pg3aIL7U/s1600/menu_knowledge_00026.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1230": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/pebble.webp",
+          "alt": "Pebble in-game icon (Bloodborne)",
+          "caption": "Pebble (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4Ykl8x-eJewy5ZXcT5rky7-oZs2wucAkFLQmuvPXcmsgyHXbfyM1JlG_lqBmJOD1QH-u6cPSZDuf34QfaG_arVqPCqOCnrn6GLXH4Ygy-s4GG0qBcZjeBPLHA2djUdXrSA9tIvpKYkMs/s1600/menu_knowledge_00021.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1240": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/throwing_knife.webp",
+          "alt": "Throwing Knife in-game icon (Bloodborne)",
+          "caption": "Throwing Knife (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg60JSJ14q9K11Q8dfn7wyViJ0w6GGDc20uhUNH_n3NPKAnl4hj5gDXBkXENwIPTnZEZcLmVVCHSd4nWk39leQfR8y3dZTJztNPavjt1kFuulGNylDa1iotf229I0FOrvVDpwPMB0dgvLM/s1600/menu_knowledge_00022.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1250": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/rope_molotov_cocktail.webp",
+          "alt": "Rope Molotov Cocktail in-game icon (Bloodborne)",
+          "caption": "Rope Molotov Cocktail (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBEqVkWDqqXBxxI9QSaDAVVdLHlc28NWOKR51Al4lAS0aDCfAGZYe1BRBIs5Lqb0LN2W4KvxOUuoD2evjExOXvUFfFQInDpcwtXuWR0o-CqIrhP984Sj9QQFfVtiVS-4g9Yb_tSN6yzOQ/s1600/menu_knowledge_00025.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1251": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/delayed_rope_molotov.webp",
+          "alt": "Delayed Rope Molotov in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Delayed Rope Molotov (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXp0fqo_c0vnnQwAhpiTa6cZEN1CBVvTaBgQohO_eunhPRVURhqm_z4jOVaPtDCa9OHukI-1TB-jYMybnHZnK5kJgbltv_-bc1V3lXGNbihCx6aXW4bKkF664sr2ZA2IZGmgMMNos4Qh0/s1600/menu_knowledge_00132.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1260": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/pungent_blood_cocktail.webp",
+          "alt": "Pungent Blood Cocktail in-game icon (Bloodborne)",
+          "caption": "Pungent Blood Cocktail (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbQl_Qhz48RpTmDdAv1MUuN3ZEQuWs7uuY8pL2zsTvBemi6pdp5k2t1onrM0gIDOr3AGwTuWu2ot8KfRoYqIRUVY5ujI-Q9ulo7NK5FHaSca7Jes8bHyVA60RYqOJz_Veb9mqNgllNM74/s1600/menu_knowledge_00027.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1270": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/numbing_mist.webp",
+          "alt": "Numbing Mist in-game icon (Bloodborne)",
+          "caption": "Numbing Mist (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHEiYlFKNZsaKL7BWgLwOxA98HHmjzms82DLE6S9MgCQjDy82mdxp3YAwaApGovww6jT0hir7q0lA2ngsRz829_YwZT5xd5H7N62pjT408C5bTBRtHFV2bXvbWs7lPKAE-I34I1Sfec5M/s1600/menu_knowledge_00028.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1300": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/fire_paper.webp",
+          "alt": "Fire Paper in-game icon (Bloodborne)",
+          "caption": "Fire Paper (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLA_Sk2ztHHT7DjlxHeVbKeZgSGgY8U97OHmOy8FzCusxW7UfXI6PCk3ue5hOTA8Mp1_v7WAvWcU88uT7_JATm9GAnbOhn7altipBqbHRxnEkBLY-2e3J5izDFaTeQhKmEWqkNBj0bXFs/s1600/menu_knowledge_00014.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1320": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/bolt_paper.webp",
+          "alt": "Bolt Paper in-game icon (Bloodborne)",
+          "caption": "Bolt Paper (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgodax1mauMZ0adZj6egFEDucA7kAI5PfF09bwH9cFxkMQXtFtELI3sQeVdlUdofUuZD9TKTnP8X0dceOnDuKvUMfF5YbTT5VvZTMlzsG2fJI6nIZXcVzGyDajb5GoOSzMarxmHxdL8KaA/s1600/menu_knowledge_00016.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1330": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/bone_marrow_ash.webp",
+          "alt": "Bone Marrow Ash in-game icon (Bloodborne)",
+          "caption": "Bone Marrow Ash (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4cjlYyea5fnPmJLzNA6LXcsBaVDqvSjmXQxfSKvkZ-8uEUPnvfKsqFKghRwrWv7A4zeFvPXwvTPmozhSIqnnDSsjR2pKc9ttqv48bfQEDYLK3pPXXgypYzyBhFAn2THXU0fOvtmyukLM/s1600/menu_knowledge_00017.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1400": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/bold_hunters_mark.webp",
+          "alt": "Bold Hunter's Mark in-game icon (Bloodborne)",
+          "caption": "Bold Hunter's Mark (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoyDz48DOxiC1FDN253_Jy1uh9YyCyQ0XFGBqwRxt2_tuDQZ985JkAidpYS6xYJf03YnbPCZWw4adYFuYiEpm8jli-3uUnk34W_Hx5yxiUBCCMfZMssjd_UMNfIamjt_pB8utExH5JBeE/s1600/menu_knowledge_00029.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1410": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/shining_coins.webp",
+          "alt": "Shining Coins in-game icon (Bloodborne)",
+          "caption": "Shining Coins (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF3duN_8J3nIqU2rRntUHkHexIgeG7tc8dpsQyAss-oCcEEA2XuL7fjSHjtjy8M55cVhocqmAM-5fB-4ox1OtR16nxcoOrT9OqsZu3-fijc6xE-A4WFCjnD7XJtydu83Mg25fpZQLSAPE/s1600/menu_knowledge_00030.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1411": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/monocular.webp",
+          "alt": "Monocular in-game icon (Bloodborne)",
+          "caption": "Monocular (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPvlEAyxgkufpoWctYvQ6RgUm3PNci6fCcMO6h9SocozJwXRORuOuTyFPelQewU1vGV42GJ0k5aX3iWbUWn7IXirJyERzZzXkNpPg3sSBiP1-FtlklMUIi0o7cXuLyBEy-6SDyDzPj4EM/s1600/menu_knowledge_00031.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1412": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/hand_lantern.webp",
+          "alt": "Hand Lantern in-game icon (Bloodborne)",
+          "caption": "Hand Lantern (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuGvYgVTM2nBss7E6s0wC99viDNhR4nUHkuVqdhPL3k-bfohmbkgD4e_LeZf4LT3RDnAw-KAI2U-LxVDPPTo5s_Y9pR6tmZoyk0CKDsW8B10HjPfQiz-9XWGfcoZ450ZxKAsMN3_R2vQc/s1600/menu_knowledge_00032.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1500": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/madmans_knowledge.webp",
+          "alt": "Madman's Knowledge in-game icon (Bloodborne)",
+          "caption": "Madman's Knowledge (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5xukyIAuHs6OSta93xRITuVUpWCvjbVVcbkJGxCqczHchUUuStR11G6gk4C7ioEcT-FxkNCNwrMzt_M11IF5mDbj6nlDI_XxvIp-Q97ZLs_geibunstvonpwjKJtioRBilSzO06AhMx8/s1600/menu_knowledge_00076.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1501": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/great_ones_wisdom.webp",
+          "alt": "Great One's Wisdom in-game icon (Bloodborne)",
+          "caption": "Great One's Wisdom (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFTqm_KPAFkvzo8RVK8aMW8GMXJvfY7btK5bbnFd7E6WRIlfNNHIulmXnj3TQzoS8ODnkec7Bll3NI633tjmVqnwbSTygFRQ41WaDQFuEeHaiv3874ZyScuYgfPg2u8lxUy2vH2UfJAxU/s1600/menu_knowledge_00077.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1510": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/coldblood_dew_1.webp",
+          "alt": "Coldblood Dew (1) in-game icon (Bloodborne)",
+          "caption": "Coldblood Dew (1) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD9xrvueuTG_S1-vu2qs5-bIIOvDlMODOAJF8zyIj5YjhtjryRHL3tFq1daHBV-_5OHLeccmxsiSpiKDxh0G1i2dXWcA88Ga4AojA9IjcMSU1BOlAJE-aqarzpFvLGtqN5uJwpb0ukhdI/s1600/menu_knowledge_00048.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1511": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/coldblood_dew_2.webp",
+          "alt": "Coldblood Dew (2) in-game icon (Bloodborne)",
+          "caption": "Coldblood Dew (2) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-i1BEawnsOQfJrG5fUSBMsiBgTZAbM_Yu7cBz3XauQR_2vVXsFVCwyCXyYhuIOxJ69k4kYQ_X5taFuK-tQbPCEb75CSiEGz153H-QpBMBceztVRVcxm3ZYmJ4tVZ8vFi0VX6wE9m-Nlc/s1600/menu_knowledge_00049.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1512": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/coldblood_dew_3.webp",
+          "alt": "Coldblood Dew (3) in-game icon (Bloodborne)",
+          "caption": "Coldblood Dew (3) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2Yij_15XlURi0ywl9YnFv4u09Panz40UJpM6XvPN3vj3jsxcO2EeQ4IgKGxzSMk1fkTnx5FgC-U-FJNJGnzuE8NE5zV4bm4SywrRfqGXA53hlhg2JDqLwZSyDu_kAMg4gky9r8M7lAoM/s1600/menu_knowledge_00050.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1513": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/thick_coldblood_4.webp",
+          "alt": "Thick Coldblood (4) in-game icon (Bloodborne)",
+          "caption": "Thick Coldblood (4) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpRFF-Wte9EqflT_HIKAbuX9WRrMf4myNdJH3zXULmcQx2VNSFkEbCge8A56MOEd3-mJzaDz_qoGTK2BBKxJVg-2K-bXfvKezhSpYonuONrbiiHp4OVmUqYZibaQGhEVKYtrrr05WLQZU/s1600/menu_knowledge_00051.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1514": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/thick_coldblood_5.webp",
+          "alt": "Thick Coldblood (5) in-game icon (Bloodborne)",
+          "caption": "Thick Coldblood (5) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIW_IS3ZiZ5ENRembnF8zz9nJ2DrpR4I9xzE9wWO7-TXwrY-9mAcLer2WTawYPj6GXHPfX8pLgix_zXzMXGBoHgpr6UPuLnS4SRMlLgavzAJeAQowu4sdLrAzOK5xD4H3A8D2FuZSTib4/s1600/menu_knowledge_00052.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1515": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/thick_coldblood_6.webp",
+          "alt": "Thick Coldblood (6) in-game icon (Bloodborne)",
+          "caption": "Thick Coldblood (6) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilZHbi5nq_oaMTMq1ehnqwtG9otwUlOYe-D5Tnf4ifKYPNTHnyzOLCo-klROXr2ItMoqUPxM9NDSHcnAehx4YFPiJXxpAMsMGnvAICSN6rGSBpWpAqsZN_d4711caeWxLXitBHqYCd68E/s1600/menu_knowledge_00053.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1516": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/frenzied_coldblood_7.webp",
+          "alt": "Frenzied Coldblood (7) in-game icon (Bloodborne)",
+          "caption": "Frenzied Coldblood (7) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguibyLXylJRCPnvjiy5W3bEY2vZyzS4-muxkMA772km7FXfNpncxPTY9WnuyJrFu9KqOHEvl6obHjM0RmhAsf-P6l9HBblI-0wxIZN7VpsSidoEUjyt5kTHEqdv4w2lO7QyLi08KlD-DU/s1600/menu_knowledge_00054.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1517": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/frenzied_coldblood_8.webp",
+          "alt": "Frenzied Coldblood (8) in-game icon (Bloodborne)",
+          "caption": "Frenzied Coldblood (8) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjPn4p-6wzr6HkdazUqzxoICkMqvx5SSCpFbLCgKVMqgd4MQ35rysNYdU5xMN4xHcqsREZtT2i9D6QZTk_4ICDqy3hyphenhyphenFfTbMNC1vzJeQ0cvoEO9RHmMYsfkj8pXCezF1a0znHf-wvy8Mw/s1600/menu_knowledge_00055.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1518": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/frenzied_coldblood_9.webp",
+          "alt": "Frenzied Coldblood (9) in-game icon (Bloodborne)",
+          "caption": "Frenzied Coldblood (9) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAr4px1DkNxPGDOO2eMLofk73nv9p2WyDcsuYwoYp4MFBpeeXHcEDXIuZuQAlnjlE3xXer5PDCTLKUxdUWGLV8HsM4i3Om-xSj4M8zw-ScJjbHbnIfyrEdfgDOXmyMDMwqcUpi8HKjdgA/s1600/menu_knowledge_00056.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1519": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/kin_coldblood_10.webp",
+          "alt": "Kin Coldblood (10) in-game icon (Bloodborne)",
+          "caption": "Kin Coldblood (10) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEineUws4bcCk3H0cfWGQmYbVhZD4AdCr3quPJ-0heBDESxxP5E1t6hWktGj54nkN_hk8CK3Bq2l9_XwAB4u6zdB3mg-mRw6grQz69JV4yNyReGzlBa8KWvVI9FbRA0RTQ9NOpY817Df7-I/s1600/menu_knowledge_00057.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1590": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/kin_coldblood_11.webp",
+          "alt": "Kin Coldblood (11) in-game icon (Bloodborne)",
+          "caption": "Kin Coldblood (11) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZka6AnI7Df8-afoqNgln_RVaPe30PJ6Gm6VrYQBP1aG39Jk6PTHVXTLEkbEQoVvwEHYe_jwie1AfhHFXqMfUFvayW-1En_YwRvtUqYFBpqvr8spc89kDbvC46ae38aEAk5d2rBxMKlA0/s1600/menu_knowledge_00078.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1591": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/kin_coldblood_12.webp",
+          "alt": "Kin Coldblood (12) in-game icon (Bloodborne)",
+          "caption": "Kin Coldblood (12) (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-ieBmmei5MUG1v9QZ4sg5EMCkKkxvByvwrfJu9C_dhSSFoQIcZGcOOzueGPLT17Tnqe8JJXU7DOp1b-ipYcjbOHcA8TmMxRsd2CYLaVLMvIAqw-gkrBaeRvUsSxCqDMyXGusA63ee2kg/s1600/menu_knowledge_00079.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1592": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/great_one_coldblood.webp",
+          "alt": "Great One Coldblood in-game icon (Bloodborne)",
+          "caption": "Great One Coldblood (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvF46arpUV1kB9tFJ-uFlUfZjDqS6ojwy86qOvIqBVCv-WVuDwwUXlBGgHITHCGpVaNLbvf5iUfNEQhsxaAy1hh_7KIOWCOJWtnyaXYgIyrgvLfrX_V3Vc791E8gsgdOUxArSU9yBv0M8/s1600/menu_knowledge_00080.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1593": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/old_great_one_coldblood.webp",
+          "alt": "Old Great One Coldblood in-game icon (Bloodborne)",
+          "caption": "Old Great One Coldblood (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtzeXm10Xx7NS2jVL8tj8L81V55JFaiADoXC6Vwr2vTydneIVVilvq7JWUi7Q47FhChdkE6p2a_OORRu0vvwbYFwMy4sfW1HxpkxUo378rP4sS4f422fMonBLMFSKtQyDy75hIWMjl3wk/s1600/menu_knowledge_00081.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1594": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/revered_great_one_coldblood.webp",
+          "alt": "Revered Great One Coldblood in-game icon (Bloodborne)",
+          "caption": "Revered Great One Coldblood (Insight & Coldblood Echoes) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirNcCZSPCaODslqkbrY3rO42xYmGRyDjhSnPgytjrVwwMO7BZ1ire6xtJF8TqVIi33MxqFmZ-bLakw0kgbW8wS-KHRvnVS9xlfy31tmmw9yZgp71J-n6OJi6rBZWPnqgGIVfyxD8u8sAk/s1600/menu_knowledge_00082.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_1700": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/vermin.webp",
+          "alt": "Vermin in-game icon (Bloodborne)",
+          "caption": "Vermin (Covenant Offering Consumable) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_4xrH4zNuK5obmSa8gsTr07Pvmxo2124YT73FB-ZHdEFSeu6j3Roqh_DvfiWLt51VW_qv24Mc46Fhe-AwZHtfXfQ_GIro1RK1Se9uTJ8oeTvJgyS9ODXfZ70xNTyO43b_9KM1kxGxKWw/s1600/menu_knowledge_00072.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2030": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lead_elixir.webp",
+          "alt": "Lead Elixir in-game icon (Bloodborne)",
+          "caption": "Lead Elixir (Hunter Consumable & Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2qORD2TqUZ3xfbYtcXRWjqavafIuZgx5ylujHhD-P5a_mKsDlCj_WyK7NszwSxZZw4ctyQQy5SHkUI4rNXZYENXvk4cHv2bCiDj6HVsStLp2AQoy10yeG29Pj4Fbp9WZ6C27slUwNN-A/s1600/menu_knowledge_00039.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_2090": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/shaman_bone_blade.webp",
+          "alt": "Shaman Bone Blade in-game icon (Bloodborne)",
+          "caption": "Shaman Bone Blade (Hunting Projectile & Weapon Buff) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQAWOp1UVO4oLCabPEDnDBu9vPkomgv0y2LL5XE0e3QzTcYW04kX5P-myBw3Zx2dIlS_CWFEQGwHYpUoHsYMnkwNCK8fpBDSPqu3-jf6P6XNyUWySLBTyoscKLiN39rDl2WnfhzAHk63w/s1600/menu_knowledge_00046.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

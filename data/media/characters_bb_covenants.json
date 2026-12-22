@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Covenants & Rival Orders",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "eileen_the_crow": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/eileen_the_crow.webp",
+          "alt": "Eileen the Crow clad in her Beak Mask and Crowfeather cloak keeping watch over Central Yharnam",
+          "caption": "Eileen the Crow, Hunter of Hunters — Central Yharnam",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/eileen-crow-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjk1JBCncBDKWXLnN0Yt7lc4RdWOzJ44AS58Rr60IVSn6Sl0Ia7DQcUybv2UYVk3Utfgw7z6nTk1IuPHjY5vEb6vPcw_pKKhWV_-KlFvDaaaH4NkbnwgMjZBrpWeiM2EbiGCFeRjzLN2dgwpWj8YDUcxao1yHyHlliaKvRwKdxdQuMERMzZvAJryLHJlSF0/s1920/Screenshot%202023-05-05%2022-40-12.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "bloody_crow_of_cainhurst": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/bloody_crow_of_cainhurst.webp",
+          "alt": "The Bloody Crow of Cainhurst wearing the silver Cainhurst Helmet and Crowfeather Garb inside the Grand Cathedral",
+          "caption": "The Bloody Crow of Cainhurst — Grand Cathedral",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/bloody-crow-of-cainhurst-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinAydfNSNYHq6MLX9XSIm_PwsfsdBhsudqLCUcuXULLTr-XnaymVzQLX2Qr47Uaxm87GngvXSQ_xCwTMgXNZIfdGx9K_qGTJILkRcydYx2bVFRCOMtXoBwmsaPRH9RVqRblddSpX_9nR7wDrtehFHRedOsS_PLDmjyCA_8t4lXm2KWqDK9VHYAms9F1D2v/s1920/Screenshot%202023-08-21%2013-46-30.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "hunters_of_hunters_lineage": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/hunters_of_hunters_lineage.webp",
+          "alt": "A hunter garbed in the traditional Beak Mask and feathered cloak passed down through the Hunters of Hunters",
+          "caption": "Lineage of the Hunters of Hunters — Crowfeather Vestments",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/crowfeather-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhv_kSMVZj502rNHg5KrpWHYGw5Q0KS7rY5kMdrscPo4B1TYkeiMj0RpFdlmAplml1UInnU1rSQtGX3OMjDoUbdnKH0iud6PS5E4OaOixZbYXpdljB6ngh_NMHmkid7g2qGQzzYweBY2Jq-IsbQLxGJ6-4ybXiUL8pi4Fz2UaWxm2_SoyDItLdmR2i7_UEL/s1920/Screenshot%202023-12-24%2020-37-56.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "alfred": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/alfred_cathedral.webp",
+          "alt": "Alfred, Hunter of Vilebloods, standing beside the stone altar behind Oedon Chapel in Cathedral Ward",
+          "caption": "Alfred, Hunter of Vilebloods — Cathedral Ward",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/alfred-hunter-of-vilebloods-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghfs3oEdNc07MCvIbhRbD2147A8Ks7hYPLii5ggwbvYA65l669KIwBekVJEt6BDBREkEBsKv6AQO-L6iTHKcp1AJoxvMArGblR-YxerekcglN7hOMdbc5gC_HMHZe-hvvufJAa2unLAYHCWUEHcjmZrU1CMxkiolDGL0whWYRZsrenHbG6kq9IVlfmqIZ7/s1920/1.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Cathedral Ward"
+        },
+        {
+          "file": "assets/img/characters/yharnam/alfred_ardeo.webp",
+          "alt": "Blood-drenched Alfred wearing the conical Gold Ardeo and bearing Logarius' Wheel in Queen Annalise's chamber",
+          "caption": "Alfred — Executioner of Castle Cainhurst",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/alfred-hunter-of-vilebloods-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIg5Uqb7J3LvQPlGoAiCQm13qSI-Tl4zdhiC3IADuoI6gHwDYMIpS3fJdgYx7X8fpLmRo1b1MyLcxArL_tID0W1lXDtV5oKeAE7hrTHB9SIhccT148vLFibGtN32yNZ0R4s91mcyxZ7nnCvlNJbFJsbv7NgKKNWjOCP5AdzG6Zv_qSR8p_Y3GIfTtk5qIP/s1920/Screenshot%202023-08-18%2015-53-55.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Gold Ardeo"
+        }
+      ]
+    },
+    "martyr_logarius": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/martyr_logarius.webp",
+          "alt": "Martyr Logarius crowned with the Crown of Illusions standing sentinel atop the frozen roof of Castle Cainhurst",
+          "caption": "Martyr Logarius — Rooftop of Forsaken Castle Cainhurst",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/martyr-logarius-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnebmloO6vwxuXiGssr6j7l1HAmxoo6_JCsPqCNj-n6lQeaVqB2DO68yHmd4K4eNQYB3t-PARGrq_9S2DUq7D359HTffKAFFDTea1v7Q_kBw6wglbiVN48YmwodJT8DWftGpdakWizIqVCPxuQB6BSgKW4BWtQRwT-2b2eQpI2B2wyATVjAbUU3aWXb3MH/s1920/Screenshot%202023-05-28%2022-20-07.png",
+          "kind": "screenshot",
+          "position": "32% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Rooftop Sentinel"
+        },
+        {
+          "file": "assets/img/characters/yharnam/martyr_logarius_crown.webp",
+          "alt": "Close portrait of Martyr Logarius beneath the golden Crown of Illusions",
+          "caption": "Martyr Logarius — Bearer of the Crown of Illusions",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/07/martyr-logarius-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_nysWCVH0LO_AiJ4hrDbcKUcgiMHXVOfCqIQiBMkhJ-TFO6Qy52iJpPYhwUbSWPJOzZf-PG7QsrcFcSgVDLpaYD61fHZOuJs_g6DAe7K1m9VPBvWRhlqI0CO7zqgVEFwLV_DiKv8-hHw/s1600/Bloodborne%25E2%2584%25A2_20180725115735.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Crown of Illusions"
+        }
+      ]
+    },
+    "executioners_band": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/executioners_band.webp",
+          "alt": "An Executioner wearing the towering conical Gold Ardeo and white-gold Holy Shawl of Logarius's Band",
+          "caption": "Logarius's Band of Executioners — Executioner Attire",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/executioner-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTBajhfmhann3NfsGsPqAJ1UbL2oGpFiIdLpgIGo_28RKwGCUae7FgKigJZS-Csc3I3S_cbR1VIb1WkDq_LRIIlgNO6lX2OeecxA9op_xfmJ1xr_hXQhpC-RS82jDvEwPynHs8Y5g0qWvjhta2cJd_mSrTsrLe2Gt4NBcBLcRTUpja3qcPIHNXaCPF2qTS/s1920/Screenshot%202023-12-25%2012-01-21.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "queen_annalise": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/queen_annalise_mask.webp",
+          "alt": "Close portrait of Queen Annalise wearing her locked silver sovereign mask inside Castle Cainhurst",
+          "caption": "Annalise, Queen of the Vilebloods — Silver Mask",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/annalise-queen-of-castle-cainhurst.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVIvshwr8ISTcVTrMLGhkspJ7Qgai6n9sTOkZESqoxPDyDck_kEHdLO01B2_8IQ7_vlvUUatNcCoSC3zpfLXzcovxUijXgm-7hHrYqIoLS10pVQLhGJiBmVkujuq9QdLlu8Dp_M2Xq6kjerYfjdWf65Gro0WYzEzZEEb8HEzAlfMvOCbGAQsjl-ZgaVshd/s1920/Screenshot%202023-08-18%2015-29-02.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Silver Mask"
+        },
+        {
+          "file": "assets/img/characters/yharnam/queen_annalise_throne.webp",
+          "alt": "Queen Annalise seated upon her throne inside the candlelit Vileblood Queen's Chamber",
+          "caption": "Queen Annalise — Vileblood Queen's Chamber",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/annalise-queen-of-castle-cainhurst.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyX0pPisIwRzuzTFxvG2yC-UrdIZR09bmtLHOy2mqyGUu_gNUVGDWBk8NhywhyRykCD8wn6gxz_MCEl7SFyYgElXsAGMTsPY8Ke3tXguxpW9ZeGhXRHHVmf6CMlIc4v9BJId-4QkG8-14fWlNwD6iNUQUxz0T6-Tf9bYBPc9WiF4LNl3gKHlPd67Waa5Jy/s1920/Screenshot%202023-08-18%2014-51-43.png",
+          "kind": "screenshot",
+          "position": "50% 32%",
+          "width": 820,
+          "height": 461,
+          "label": "Vileblood Throne"
+        }
+      ]
+    },
+    "cainhurst_errant_scholar": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/cainhurst_errant_scholar.webp",
+          "alt": "In-game blood-sealed Cainhurst Summons bearing the wax crest of Forsaken Castle Cainhurst",
+          "caption": "Represented by the Cainhurst Summons",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/cainhurst-summons.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG5XTu6sAhlKpnsW_sE7d6uJCFrsZfvT79l5nM-EEKK2gG1d59HtX1SEWcVm_xsTh9LRtXeBsut-fkglZeRtVxbPrKmRF1c30ISnI6fpYz5rrQ6nJR17mDaiBr9kdCHqPGcKcMop-1qbE/s1600/menu_knowledge_00113.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "vileblood_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/vileblood_hunters.webp",
+          "alt": "A Cainhurst Royal Guard armored in ornate silver-filigree Cainhurst plate and helm",
+          "caption": "Vileblood Royal Guard — Cainhurst Armor",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/cainhurst-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKtiATaoj1CeCIdY1De-BHPqREkNOB_6TukH1l_goycZoD5qaXUjZBfcazxD0XPjS2VAzMW05FV-PSKK2jYcdzTxGZ49_ZutRGqhLdsG46z3muz0jEFj37BAxJzy8EXW-C2qaFgl9Aro81k1Y0h7slXxrHdpLe7K73y4fIxoc6Nk2LbDFbzKIFow1dm2W7/s1920/Screenshot%202023-12-24%2019-52-32.png",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "valtr": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/valtr_helm.webp",
+          "alt": "Valtr, Master of the League, clad in his Constable's Garb and Master's Iron Helm wielding the Whirligig Saw",
+          "caption": "Valtr, Master of the League — Master's Iron Helm",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/old-hunter-summons-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1_JK0yiQJuGKtX-yhZWBOPMSQGMuR1TcLfe45EjkkqHQNzsDnbkxFzqBUxmkq403_2jmp-jsA0TgRkeX22zXyE9npTkmGvbq8cmyPkCKTqCv_L4HJk0Ee2FiEIzLyfQHM_QZbdlxb4Gsl_uRN1_IY9307uk7jt2Ajv-Fg5bgp_sPAq75bZjwFLHSSR-St/s1920/Screenshot%202024-09-17%2019-01-14.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Master of the League"
+        },
+        {
+          "file": "assets/img/characters/yharnam/valtr_beasteater.webp",
+          "alt": "Valtr, the Beast Eater unmasked without his iron bucket helm when summoned as an Old Hunter Confederate",
+          "caption": "Valtr, Beast Eater — Unmasked Confederate",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/old-hunter-summons.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCQ_Td73waIxyVZl2HKXstsjq_07InCRCWbtofsJ2RT2VGtf4saWPf5ZJDZwXzcPStufpFbmTX6uUK99BYGfXn34HKRou3mtIKGhOhU4kpxP-5ioVksZ64ysUtmnKrxcBOh6pyeGXwmBY7/s1600/valtr+eater_big.png",
+          "kind": "screenshot",
+          "position": "50% 6%",
+          "width": 223,
+          "height": 382,
+          "label": "Beast Eater"
+        }
+      ]
+    },
+    "league_confederates": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/league_confederates_impurity.webp",
+          "alt": "In-game Impurity Oath Caryll Rune sworn by Confederates of Valtr's League",
+          "caption": "Represented by the Impurity Oath Rune of the League",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/impurity.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaJv7KPX2pdqYp_Ez4-G3Js94gRhznqoeVpGdKPYZmvdpiAeb_ul0EI6jaEsiI3AC6c9Xa5z_4pFezHH8uzKYJVlA2WyMIdCzkWz-XEMkigz_RB0nnGDJ_mBhhSMCbP4GJSf6WXoHXY6g/s1600/menu_knowledge_04249.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "Impurity Rune"
+        },
+        {
+          "file": "assets/img/characters/yharnam/league_confederates_staff.webp",
+          "alt": "In-game League Staff displaying the register of Confederates who crush Vermin",
+          "caption": "Represented by the League Staff",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/11/league-staff.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzHOI0p_7dPTlLWhwkmKtXa8EydK_P4SILBe18eBP2XGFQb58CRDaLz5IF1gngJRexQFfO02CaqEhxtDWR2oPfu17yDBfSS3-rI51rCENFu2jcHZYXGD02kas4laWCrD1VCtELEXnCz5M/s1600/menu_knowledge_00090.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400,
+          "label": "League Staff"
+        }
+      ]
+    },
+    "younger_madaras_twin": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/younger_madaras_twin.webp",
+          "alt": "The Younger Madaras Twin wearing the Butcher Mask and bloodied Butcher Garb in the Forbidden Woods",
+          "caption": "Younger Madaras Twin — Forbidden Woods",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/younger-madaras-twin-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDJ_2K-KsC8WcunC4TCKDXx9iuht7UzqblVusOWX_IrnwNYR316ahzxMtvs4k-AUv4xIBdwEf_qkuKUdZFtCmbnPag11AdGoO99VI9QT4L7YNgCfxw6B9qg0g0YMNPJQGjhVRLiwvmXeSkxIcPDlnQHBgqFsU_cdyDXuaALoT8XznmH4uNwd9qrcRNU_AK/s1920/Screenshot%202023-08-25%2022-05-59.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "older_madaras_twin": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/older_madaras_twin_butcher.webp",
+          "alt": "The blood-crusted Butcher Mask and Garb belonging to the slain Older Madaras Twin recovered in the Hunter's Nightmare",
+          "caption": "Represented by the Older Madaras Twin's Butcher Attire",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/butcher-set-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxtyIB7tvGZIHpgXF8E_t9tHjsBMP7C8RaeSGHHeYpu_IbnzOlBV6z-xtIYlIUs-wQurwAm2D34-O8PPGVFI2CWbqgU6CUQ4Y1-iVUZzI-XIn6XTH-j-BedxhAPPNgCtT25_XDLPoQdsRYBu0LPSFWVkHbF7atqS4oG81U3i7bl81g8J7t64roUW0h-xMo/s1920/Screenshot%202023-12-26%2018-34-30.png",
+          "kind": "emblem",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 461,
+          "label": "Butcher Attire"
+        },
+        {
+          "file": "assets/img/characters/yharnam/older_madaras_twin_serpent.webp",
+          "alt": "The colossal venomous Nightmare Serpent erupting from the earth when summoned by the Madaras Whistle",
+          "caption": "The Nightmare Serpent — Summoned via Madaras Whistle",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne Wiki (Fandom)",
+          "source_url": "https://bloodborne.fandom.com/wiki/Madaras_Whistle",
+          "original_url": "https://static.wikia.nocookie.net/bloodborne/images/4/43/%D0%A1%D0%B2%D0%B8%D1%81%D1%82%D0%BE%D0%BA_%D0%9C%D0%B0%D0%B4%D0%B0%D1%80%D0%B0%D1%81_-_%D0%97%D0%BC%D0%B5%D1%8F_-_%E2%84%962.jpg/revision/latest?cb=20170921142134",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Nightmare Serpent"
+        }
+      ]
+    },
+    "patches_the_spider": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/patches_the_spider.webp",
+          "alt": "Patches the Spider perched on his arachnid legs peering out from behind a door in the Lecture Building",
+          "caption": "Patches the Spider — Lecture Building",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/patches-spider-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUxFssGrwrkjpRkPjFlGaxqKedzQKYwEmVnugTake_RJEXwSbRSsE9OLJetblP_d_gmZHLeDEQ9neovbJMuyD-rCHbWAyRbwZIzcOOgm-xQh8ExgxInJIBJHUydFWRLm2ShHJXSHVeRNmyQOl1tH3rhW4Xnvc-uYpf6SIqqTe7f9t79SEqekVPD1i5_tWY/s1920/Screenshot%202023-08-18%2023-05-44.png",
+          "kind": "screenshot",
+          "position": "50% 32%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "school_of_mensis_scholars": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/mensis_slime_student.webp",
+          "alt": "A pale, transformed Slime Student of the School of Mensis inside the Lecture Building",
+          "caption": "Slime Student — Lecture Building",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/08/scholar-flask-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvHjZ5VGcpQFSYcoxNhJ6yTh_AImLpnZ0UtkXXzzg54UPUgSwkQ3dPI6Q3X3_bSCCAh9GFus77lZsB56O4Wg4hBA-sDnB3mlO_Kid1ujAvoxkQjiG-dii7b-Uz0kthE15UKX_BLVVwvuLynG6DoUuPHAjQ2Jjed3BQ0IMDx0iUsPpaqRWM46Icz_kVjWcS/s1920/Screenshot%202023-08-17%2016-32-37.png",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 820,
+          "height": 461,
+          "label": "Slime Student"
+        },
+        {
+          "file": "assets/img/characters/yharnam/mensis_cage_scholar.webp",
+          "alt": "A scholar crowned with the hexagonal iron Mensis Cage designed to restrain the will and commune with the cosmos",
+          "caption": "Mensis Cage-Scholar — School of Mensis",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2024/09/mensis-cage-gallery.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlmoolbqHFRa86Wq3nLNoWsQ1PAouR6-T_xrTejBwuvo2FOBtq17FVfgD5P9oYIv7C1VA5pJAgLxz_lM1Itc7hjun2zQi1V-Ibs5cbQc9ZI0OrHSBqk7EJq9EkPzWS4TwJ2L9oljQWhBysQGRkuli8ll7q6BeLDpZTbxZr-La-eZKjORtK3siq8bd4jXT6/s1920/Screenshot%202023-12-26%2013-05-02.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Mensis Cage"
+        }
+      ]
+    },
+    "byrgenwerth_forbidden_blood_traitor": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/byrgenwerth_forbidden_blood_traitor.webp",
+          "alt": "In-game Corruption Caryll Rune symbolizing the forbidden Vileblood lineage carried from Byrgenwerth to Cainhurst",
+          "caption": "Represented by the Corruption Caryll Rune",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/corruption.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC4qdmc519eoH2s6-ORJWQ5CjEEkOFEjzPqgANNdHKAe-pgVe4KXN-g3n84V9KfO_9dUMAKZjouYfPIyBoyJZWFEKfy6B_IO7qNNrRlreISdw5xyg3BtW_d4hq7QnME0zmxB4Wm_8hnHA/s1600/menu_knowledge_04214.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    "first_hunter_of_hunters": {
+      "images": [
+        {
+          "file": "assets/img/characters/yharnam/first_hunter_of_hunters.webp",
+          "alt": "In-game Crow Hunter Badge passed down from the First Foreign Hunter of Hunters",
+          "caption": "Represented by the Crow Hunter Badge",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/crow-hunter-badge.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwW3qmn7qxG-LllO0Bud9prsysWkKwwSjIOu0lGY8zrQqiS75jBVDkrRD5CPptrm_ww36B0-gHZ7Bgu7x3iFbCXpRv8kX6bbs7BM9Zd3kQsyZWUC32bW__QvuArwShVjKLlVlDrbNHtA8/s1600/menu_knowledge_00139.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    }
+  }
+}

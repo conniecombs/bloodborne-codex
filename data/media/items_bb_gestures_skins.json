@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Gestures & Messenger Skins",
+    "policy": "Authentic Bloodborne and The Old Hunters in-game menu icons sourced from Bloodborne-Wiki (datamined game assets). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_800": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_point_forward.webp",
+          "alt": "Point Forward in-game icon (Bloodborne)",
+          "caption": "Point Forward (Starting Gesture) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZDUJqtrWRI-lT_Z31VapBkFtKATE5nlNsSsjKV4clFrfiTUN3SS5wYlsU1q8eoXRbd09ohPCo2CiZazFhDPmAq0V-IuiFagRLBMWSagLk8z-RXZKq3MWajRT4DbXvlBccpNY720aF8Vc/s1600/menu_knowledge_05000.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_801": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_hunters_salutation.webp",
+          "alt": "Hunter's Salutation in-game icon (Bloodborne)",
+          "caption": "Hunter's Salutation (Starting Gesture) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEir_zoLEWQ_Ly5lEQMj2HtR69QToDuFhwAd6YxfmrYUBWOjOlpXE0GvJidjHKEOh39jz-dQNPIyJorpSHBj0m4XmZuSZlxQboKE5huOaozIa85-Zu-_AsaUTdXTHZQTiLm9SPxBQIR9PMg/s1600/menu_knowledge_05001.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_802": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_conviction.webp",
+          "alt": "Conviction in-game icon (Bloodborne)",
+          "caption": "Conviction (NPC Gesture (Oedon Chapel)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUHhKM7zg8YZMtCKZSVMfC6lUogO7zhMdyxOOUokVqaJ63RJUrcP2FyFi7ngBCaFuPUB8tXEdGunS5IQ6hgIm-MVdmvKetOJ8ft1beI0Un9EJsZko78CN1gdetF43TLKgW9hc4JL9C1M/s1600/menu_knowledge_05002.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_803": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_joy.webp",
+          "alt": "Joy in-game icon (Bloodborne)",
+          "caption": "Joy (Starting Gesture) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrsBEAUMwSikS5Jm_mY0sqjUkTwCNmMQ-rBLwL7tQgWgNLhyy7duDWbd1_Kl8pXCvgALundDOjy1Ppe09LodxnnVbPhdzTrm3puOy6wPv6pu_v_JnriTjA_9Iv6Bo0KkoACDp9cFHkTDc/s1600/menu_knowledge_05003.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_804": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_shake_off_cape.webp",
+          "alt": "Shake off Cape in-game icon (Bloodborne)",
+          "caption": "Shake off Cape (NPC Gesture (Eileen the Crow)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRNnN9Oz9hCS5GFw9f9j5NuuBaMWn_IzNzlMKVSd5akdUE_QafK4E8_Jj4CMAsiEPWg9RXO7dQTMgqHi7RgqAzZbRnIQAoMb0HuszrUi7uCxjeq76NlUOH5MExmqJsy8NzE30M4XXmE7Q/s1600/menu_knowledge_05004.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_805": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_church_bow_male.webp",
+          "alt": "Church Bow (Male) in-game icon (Bloodborne)",
+          "caption": "Church Bow (Male) (NPC Gesture (Alfred)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXsJK3l1UupDZYS9juIspFdWLO9XQY7c8sasmdbtSiSAHmiinahhjbTrT-3sV5tyXhjTM5Qgfy9kk1yrmTyZArXz5ukvhjTBM1k8latE5zsz1G598UC-fTbTVUXnHBgnKsi60ph8zT_pg/s1600/menu_knowledge_05005.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_806": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_curtsy.webp",
+          "alt": "Curtsy in-game icon (Bloodborne)",
+          "caption": "Curtsy (NPC Gesture (Arianna)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcZNV5wgLNnTo-sqQ-7khHRpbYcAE_QiDbY4YDwWyjxM5UBNVeofDUWbarttTo9tup5uLl21wlDJuM_rYDzRaPGZZ2rSYUHPi9tBZNoulK9GxXWjWlbC2YC3RwZkxBMnUeCDCwJVko6mM/s1600/menu_knowledge_05006.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_807": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_church_bow_female.webp",
+          "alt": "Church Bow (Female) in-game icon (Bloodborne)",
+          "caption": "Church Bow (Female) (NPC Gesture (Adella the Nun)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQzQlXCfLVKtP6rOg5j3lBAfRvMMbTeIvFdUPaUwgJcORzMlH3zzHfdyUApoNRA473cJDFvPWfL8s0q20xkNjLLi3e-DhJMF-FMt42IlG5-P_QviCtkTuJig-rMTS_TnU0pd7bHG7oucM/s1600/menu_knowledge_05007.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_808": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_wave.webp",
+          "alt": "Wave in-game icon (Bloodborne)",
+          "caption": "Wave (Starting Gesture) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgmy9QYxQzRnhivz9fGC1ktsQQQundeRwDeKcAWcjzl25aNEdvDtwd3IflzDbI8EGFSAzVubOkE-nZxkSImxo_GVGT4yaX569en0l_SOxxthXlhaeiv6sf1kn79a9NhXuI5LCt_GVu2FU/s1600/menu_knowledge_05008.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_809": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_pray.webp",
+          "alt": "Pray in-game icon (Bloodborne)",
+          "caption": "Pray (NPC Gesture (Alfred)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNaeQKZ7TdgVMkj_GsHV2Ap9cuKTe9vXxvbgPRYmpgUWSYIN7pH1jiz3l2qSE83XO88ddzbKd0mrPuFif5qiIOnjsqNOtPDryRW3AYGZjcRVS288AM_5GPrwPPrxR2q-Ea5YHLmsVWuMA/s1600/menu_knowledge_05009.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_810": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_wait.webp",
+          "alt": "Wait in-game icon (Bloodborne)",
+          "caption": "Wait (NPC Gesture (Eileen the Crow)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgosJT21cArMW73mTxRWFFGeVD-7pDybkF-94DXdg8cviaxvR2XZKp0-4townt7I9QP1cG0lkP8vWw3DbBrEseW0osJamfXfKefPJYaK1QEXs_NwLJ9V13ED2rsQU6POca1hQDa8oeji0c/s1600/menu_knowledge_05010.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_811": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_shh.webp",
+          "alt": "Shh! in-game icon (Bloodborne)",
+          "caption": "Shh! (NPC Gesture (Eileen the Crow)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCeztEidsvk0a-LJOKENmg1lxbth3Tu7N35bmBmvT46slqxpBSYzNAu4cCEzJN8qFhGwRA19MT1p1ln7sgvSCtd1jMRikA7W42t3so7pVYZo8myD8MFPriEGRMSjoPDNikqOktte2jDwI/s1600/menu_knowledge_05011.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_812": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_hunters_rally.webp",
+          "alt": "Hunter's Rally in-game icon (Bloodborne)",
+          "caption": "Hunter's Rally (Starting Gesture) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgV-R-5unWwbRSuVJm0xT2GVR5QlCC1HVx-55zqyIShmlobOpEhgCVrjDPdiZhgOmSoPe7XOoxuCVls9Epai24X6z3r6RDkf_bjZ85C2XbVDON7iNkjf5lYqezw_hOG0e_wwag88edgEQ/s1600/menu_knowledge_05012.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_813": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_triumph.webp",
+          "alt": "Triumph in-game icon (Bloodborne)",
+          "caption": "Triumph (NPC Gesture (Oedon Chapel Dweller)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRqASGpd06H2lXkeHZyCFsrM4JVGSBofjvb19AGChqGeCqm2hrrJdr5HXdzwbsN3IRhSMCTuiX3ndDwnvJNoMmyKrItD-aebCX6NusXdDuJ2Pod7KdEEtHzT9cKH7Iq3ALruHN9o737o4/s1600/menu_knowledge_05013.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_814": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_approval.webp",
+          "alt": "Approval in-game icon (Bloodborne)",
+          "caption": "Approval (NPC Gesture (Eileen the Crow)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8h0tp5HM7adj_mIxBXJqOTAD2FAWPM-ercVlrbK2VFZ_r0mUnPi3jXX3Wx41bd4R_01HuArQooXG0ouHYJNFnU21V-i_wq8VzK7nKDV-fssOvPUb1cSrDm51xewv7uLvuHKxBPB-a9Gc/s1600/menu_knowledge_05014.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_815": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_roar.webp",
+          "alt": "Roar in-game icon (Bloodborne)",
+          "caption": "Roar (NPC Gesture (Alfred)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiD7dmCFNYmnAeIEaelMqjpDn0jV645GWSrpS8qjN-HHsdnUpLySP-1BPQH-y53-BUA2HMbueQczWlYPWrMflVsW0abnY0lWJK6PNqWt4PfwC_pLeZKSmX1Kd0wuKvZgwYnIqE3wiYQ7-g/s1600/menu_knowledge_05015.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_816": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_beg_for_life.webp",
+          "alt": "Beg for Life in-game icon (Bloodborne)",
+          "caption": "Beg for Life (NPC Gesture (Patches the Spider)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxZyeX7GgL95HIUjEfbEccgi-76a92q-jY_0hrjiFcZ7LolPhUIvJnqWKfvvcpfSf5wDZItzYXSPXszjjR7mWqfUFfU2VGyVOZsxccuJ84_2OPC0JjsJSUdPlj7R-n9T1-iQWtZLTFY08/s1600/menu_knowledge_05016.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_817": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_brush_off_dust.webp",
+          "alt": "Brush off Dust in-game icon (Bloodborne)",
+          "caption": "Brush off Dust (NPC Gesture (Retired Hunter Djura)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXHtWMa09N3ZfpoQZkDqj4woworn-vXVgn3XEczylPhS8z84hyzHHbyx1nz4a4nTJUGp354o1Jmw9RqRh27BUvYglg25TNd5Gnm0MhDFnQ8xeMECB4gwYiddcrabEgEh1BR0veIRpzi5c/s1600/menu_knowledge_05017.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_818": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_respect.webp",
+          "alt": "Respect in-game icon (Bloodborne)",
+          "caption": "Respect (NPC Gesture (Cainhurst Vilebloods)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfRn0MOa8nVB6n9-nfg5U47tSoq2APIhQGGIFJ2KGHf0fJa0Vt9iZuEuHyZwb1dthYvAcANn8NagcO3A34o7mjWksE99bQHngPrcfOC8uB5t5abz2Rf3LWuZFr1u5j4YnDIDkrTEVNGyk/s1600/menu_knowledge_05018.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_819": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_deep_respect.webp",
+          "alt": "Deep Respect in-game icon (Bloodborne)",
+          "caption": "Deep Respect (NPC Gesture (Annalise, Queen of the Vilebloods)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhStrN9fEDHkablW6oL1hRlG2JKrvAq1GkEQ6_t9hijCa1acqWhsuqhPz46G5xQm_tarnxByHGK43fa4a0UAB6k5Y_aWIuJurkIzMlP89YBwKxzfdx6JqW069H6Uwx_Az_C_Q2ulmNEfd4/s1600/menu_knowledge_05019.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_820": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_make_contact.webp",
+          "alt": "Make Contact in-game icon (Bloodborne)",
+          "caption": "Make Contact (Eldritch Ritual Gesture (The Orphanage)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggceSkGfCpYSbmbumm0GglHMqDWWm_B5KPvn__IgSMIMPDQ4CfEfDTbCBaosDKW4NSX4JdVYctzxRSpbclj4X-1Z-XzbVz-JuXA5AMSK-ztOdXlfgxB8e3D5WJJG01QywtEP_JR9qpj58/s1600/menu_knowledge_05020.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_821": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_sit_down.webp",
+          "alt": "Sit Down in-game icon (Bloodborne)",
+          "caption": "Sit Down (Starting Gesture) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrlam2mVR0Q5RevTZ8KyDdWK7GxlFUcpeItHDRmX129AtU3LlpMLWBR6g5DmrW7WbpaJ-2iyjhgoLdOpTk3WJjjBTLNwFX1mnYsQrLfetYW-IxkbAXs8VUoyhsH0yQIdJ_yLFFWy-A6CE/s1600/menu_knowledge_05021.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_822": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/gesture_league_oath.webp",
+          "alt": "League Oath in-game icon (Bloodborne)",
+          "caption": "League Oath (Covenant Gesture (Valtr, Master of the League)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2015/03/gestures.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNInXINN8I-E47vUB7SR_YAGixlLWrebShLehJvG6Wyu73Yn4adyYWQXjiNnTCemrTaDyfnjvP0akQcAspAylAMUDqiGpOeGSudEHKLXmDEa2tAOebphTnIWIMtWINKQwoL-xmqJ0QmuHw/s1600/league+oath+gesture.png",
+          "kind": "icon",
+          "width": 72,
+          "height": 72
+        }
+      ]
+    },
+    "goods_4900": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/yharnam_messenger_hat.webp",
+          "alt": "Yharnam Messenger Hat in-game icon (Bloodborne)",
+          "caption": "Yharnam Messenger Hat (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSpRftZiB5W-80dGsvpqrvHglT34y5GJxwBIukWak-F_b4xN_1xtAS1KY8VzSGcwFV6i3r0rZA6DRkwBpKGtmKDnIZQbnqdXU_rrcsNVcC9Djv_AHZBeLwBWBR6vK_UScs0jWsuS3XyUs/s1600/menu_knowledge_00058.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4901": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/worn_messenger_top_hat.webp",
+          "alt": "Worn Messenger Top Hat in-game icon (Bloodborne)",
+          "caption": "Worn Messenger Top Hat (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPAEKO_DcFkrYainkE2YAiW5mQ4Get7nmxUcOHJYySFJJ-jMXyY52AbikzlQ4jUodsnXpPpz7F3eV5Wv32A-yaIM0Qmp7IiHePdydh5NTRsc_EXI8ZCv5zxg89sMzOhBETuZRsA3_6hsQ/s1600/menu_knowledge_00059.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4902": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/messenger_head_bandage.webp",
+          "alt": "Messenger Head Bandage in-game icon (Bloodborne)",
+          "caption": "Messenger Head Bandage (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVn26hLjR865JDaOY5BgKVqtCUIgm_ljOlOfrN0EQgRRW1Bc4UrVf3B6KawTqwN4HBK4fAyYbqGwACPFuS79Cpm_I6V_NKLWEijtIxFKRfn8LvxMr88urCHU9Coq7Sum77bWRIs9FKBBg/s1600/menu_knowledge_00060.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4903": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/white_messenger_ribbon.webp",
+          "alt": "White Messenger Ribbon in-game icon (Bloodborne)",
+          "caption": "White Messenger Ribbon (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYE5jSJYiE24KMGrHnc_vwQyZOx5tmwtvRyz-wk9sbrUgyv-o8hoY3Culxqi57-S0-ONffuObxszDBMx-aL5UxTBp5lzop4rw6uNbZH-9AljKHUkODQ2upV_ptHydsy7O6-olI-KFAxp0/s1600/menu_knowledge_00061.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4904": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/red_messenger_ribbon.webp",
+          "alt": "Red Messenger Ribbon in-game icon (Bloodborne)",
+          "caption": "Red Messenger Ribbon (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhX-SKepZBHIapNlu17VZC_GPUpOa7rKhSaga5JgUhyphenhyphenOmQtqc8xSL6K6Wqintw_k5K-L3SyOHgQC7vjkwzrQ73JXComVWzhhOoZ36G6GRNhyphenhyphen4jiJfcJOGkua-OiDW6co4fyVkTy5zqJ8K8/s1600/menu_knowledge_00062.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4905": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/messenger_top_hat.webp",
+          "alt": "Messenger Top Hat in-game icon (Bloodborne)",
+          "caption": "Messenger Top Hat (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNSf3fIi-WCjRI99THBYmt7y-caYdW_3GZ0_CCmU9kYD69vpynlgfMcju_rKQGa4fj8g9tWqk1khvzZtp05_aV5HDLacIYEa0AZJykH1WMHdlXnSCdOpRhYOD1NuagGbvtPYArPfmH4so/s1600/menu_knowledge_00066.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4906": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/black_messenger_hat.webp",
+          "alt": "Black Messenger Hat in-game icon (Bloodborne)",
+          "caption": "Black Messenger Hat (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijgbf_tZcu3qthLP4IP5EOTrobVHnbdNsBIsctJIc7XGjeXnzkYVcguI4bdw2SjI-pxsWf4UUweeUZ7WG96esqYBR-RcUFzM2ypNCjLksvQMB-_7GYZXqx1qTDahyphenhyphenMHDRG-OYEml63UTk/s1600/menu_knowledge_00067.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4907": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/bloody_messenger_head_bandage.webp",
+          "alt": "Bloody Messenger Head Bandage in-game icon (Bloodborne)",
+          "caption": "Bloody Messenger Head Bandage (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBtQyLnhXTi1bOW_MN48v_5S58Fff_H0ui-qfAksOpiyavGEh0bJQjoxDk7YyUzwvuDjxlBlI0l65nvqzLa7aE-QL6Xij2u88OsAJbbkgAZXow26DgfTQ5ZuB6eSSCzv_lGzWKMk5LEfk/s1600/menu_knowledge_00068.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4908": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/messenger_urn_festival.webp",
+          "alt": "Messenger Urn Festival in-game icon (Bloodborne)",
+          "caption": "Messenger Urn Festival (Messenger Adornment Skin) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuCj3AmZOGA2uBrxd127sEExRLwj_6ENPelz89HLT6VmLUrGB4iN-3VDpwXDThDzWlBIhZjSVQyTzb3UVyvLJaSBsuWvMdtMMqwb-i8uF2Q5QKe8M7r-7rZO9rB26QJObZiEsTYUxL-gg/s1600/menu_knowledge_00069.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}

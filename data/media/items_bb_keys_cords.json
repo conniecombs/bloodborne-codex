@@ -1,0 +1,664 @@
+{
+  "meta": {
+    "title": "The Paleblood Codex — Umbilical Cords & Key Items",
+    "policy": "Authentic Bloodborne and The Old Hunters in-game menu icons sourced from Bloodborne-Wiki (datamined game assets). Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "goods_100": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/hunters_mark.webp",
+          "alt": "Hunter's Mark in-game icon (Bloodborne)",
+          "caption": "Hunter's Mark (Hunter's Symbol & Awakening Mark) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5O40tbVuliGQz2-u9bQ8AG9rTq5p83keSZ_xsOScZBgAsvtib16SLUmTzZXaZdTT-IeGwZ9C-73msXyM3WGxzn7sgyDCvhG1ldbchbuVb6LzaGJYcCeFjnVYE9A722O4y0gTRatg7ge8/s1600/menu_knowledge_00011.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_111": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/silencing_blank.webp",
+          "alt": "Silencing Blank in-game icon (Bloodborne)",
+          "caption": "Silencing Blank (Multiplayer Resonance Blank) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTR4x5IQWXe5Hm0LXadyX_o13d-Mda9RN4wKff1BerrMcsSwUL2H6nZGYHRyGE82SNQz6pMfDUoVfcwR1_1RAR9eBTiyTFzc2z-JGkxN6aCgZB9C_jxjJXgrRjpE4MbjsH4B4R-CB2aj0/s1600/menu_knowledge_00009.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_120": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/notebook.webp",
+          "alt": "Notebook in-game icon (Bloodborne)",
+          "caption": "Notebook (Messenger Communication Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUjylnq03LIXLpUELrCqPQKMiJAuvNkttiaEM2t56VTahdYmgOCOj9UFUEArY0v1jGduGArMxZVowkdh2tVWnztDemo_Qo5l9BOGkgfAySS0dXvkgfiUl1l0yNTCqXWeyjWx1rwJhTvK8/s1600/menu_knowledge_00010.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_130": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/vileblood_register.webp",
+          "alt": "Vileblood Register in-game icon (Bloodborne)",
+          "caption": "Vileblood Register (Cainhurst Vileblood Covenant Register) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4raAg0vKEY33ilD2mWjo95i_YMiTM49cUH1AbF8ryKjG5VG_o_quFFKW1ix2y_-UGDHMgCtiXwRq4MEobhYcQtKy1h0GrQYfbW3UJUEDC3HBtxy7Qg0OQgHHLQGO0qKdaDvUf6BOA9MQ/s1600/menu_knowledge_00188.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_131": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/league_staff.webp",
+          "alt": "League Staff in-game icon (Bloodborne)",
+          "caption": "League Staff (The League Confederate Directory) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzHOI0p_7dPTlLWhwkmKtXa8EydK_P4SILBe18eBP2XGFQb58CRDaLz5IF1gngJRexQFfO02CaqEhxtDWR2oPfu17yDBfSS3-rI51rCENFu2jcHZYXGD02kas4laWCrD1VCtELEXnCz5M/s1600/menu_knowledge_00090.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_200": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/beckoning_bell.webp",
+          "alt": "Beckoning Bell in-game icon (Bloodborne)",
+          "caption": "Beckoning Bell (Multiplayer Resonant Bell) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijrzsDg_SdodAT4Xgtvt2okBI-XH28pxJzqoBeF1zRDMrq0SBNS-QspfECVWNEH_a7KZpfapFgvt8CeT8cR8tZNgvVjxtPRiEHKhFdNCUaMX6e0cx92-a_EQwIuirlqKRSphOsBCFoPiI/s1600/menu_knowledge_00003.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_205": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/small_resonant_bell.webp",
+          "alt": "Small Resonant Bell in-game icon (Bloodborne)",
+          "caption": "Small Resonant Bell (Multiplayer Resonant Bell) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT_Wh_-rAzfRtfWFkQV_KQpP7JGLc539-1uelY2FU-_1bDM3uOl63b9surLq3FVbTqb3FXn3GKbuy-oKpMVi3k-Xx94dZ4CfAdF0MOanisBvw1D9I5x_tLeyIH4ozGIJlW7lv_05olYuQ/s1600/menu_knowledge_00005.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_225": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/sinister_resonant_bell.webp",
+          "alt": "Sinister Resonant Bell in-game icon (Bloodborne)",
+          "caption": "Sinister Resonant Bell (Multiplayer Sinister Bell) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzgmt4X0lZqz8JT5zRh6qldQr4XvKM_TNKG2THu7tbgOFEP5wSi2Lrma1hv8ak9L7axVAmJPRb4qIp9JUK-s41_S5gBHbBeo5aTYuF0QHWBH3aQuu985U4RR3hkhobR7VofodCFvN1Qik/s1600/menu_knowledge_00007.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_700": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/tiny_music_box.webp",
+          "alt": "Tiny Music Box in-game icon (Bloodborne)",
+          "caption": "Tiny Music Box (Quest Heirloom (Gascoigne's Family)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzjwpLf3dNsKWFbe56rkni7q__FlSHmfx-ViRBcZXlkLA02jpJgpINJ3jFj1ozdUDtbEJ5VwERyl2vxVOeGKqTIER6VbWpO9UVI5egG4C5IIYCfitRiB7GFhEn9lCbUsZF9GPtPCocDJk/s1600/menu_knowledge_00138.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4000": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/oedon_tomb_key.webp",
+          "alt": "Oedon Tomb Key in-game icon (Bloodborne)",
+          "caption": "Oedon Tomb Key (Key Item (Tomb of Oedon)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjE67eyyvqPIzNXkvJoRcY_4Gb5uf3aaTXAAL7JGRCPBYJNXSZw7SCgH-snFI_zkPHi9hHhOg6d3U4A1-LoSkVMPxYB1qh0CsIXozlDe8q5f_7iYvTVAqzxFwLnfYSc5lpxHjeV_bgbKk8/s1600/menu_knowledge_00111.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4003": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/cainhurst_summons.webp",
+          "alt": "Cainhurst Summons in-game icon (Bloodborne)",
+          "caption": "Cainhurst Summons (Key Item (Forsaken Cainhurst Castle)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG5XTu6sAhlKpnsW_sE7d6uJCFrsZfvT79l5nM-EEKK2gG1d59HtX1SEWcVm_xsTh9LRtXeBsut-fkglZeRtVxbPrKmRF1c30ISnI6fpYz5rrQ6nJR17mDaiBr9kdCHqPGcKcMop-1qbE/s1600/menu_knowledge_00113.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4006": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/orphanage_key.webp",
+          "alt": "Orphanage Key in-game icon (Bloodborne)",
+          "caption": "Orphanage Key (Key Item (The Orphanage / Choir)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9QCywN7sfuNpRHmYtbeZgO6SjMsoOE0DA4ekc9sP5WltH5f5Gp4e4IZtadFs3PkQCDaZMDOfnbfkeMbaoSVyzPEZ2YK4t56umhToDza4GnWQBYxRQq4QM2_fntpCKW5s8OtnllxYWFpE/s1600/menu_knowledge_00114.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4009": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/iron_door_key.webp",
+          "alt": "Iron Door Key in-game icon (Bloodborne)",
+          "caption": "Iron Door Key (Key Item (Nightmare of Mensis)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkD9vcdVlb626itrBctfKKBL7C3if_uuD6Pb91aCyEeHQIdyK0cCScASvTO8U9W1MXgmxWLwRjDUPTGLq7G-MYJOEpgz2DfR4rLc_rDCzlECtzi4EfuEeRL73tMh-8IN6QNXUqf-RAHqA/s1600/menu_knowledge_00129.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4010": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/upper_cathedral_key.webp",
+          "alt": "Upper Cathedral Key in-game icon (Bloodborne)",
+          "caption": "Upper Cathedral Key (Key Item (Upper Cathedral Ward)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhn5I94zRKvXN1dbK7k6VKVbmkgnXeYy9GOYbZAa1iNY7NkIj2o7GSd5d3GOjAx9S2gUDWZpYOyOmplZKlsTz3YCWaetRdcy6VGB_5-3vlaY4ABTjUn7vg3Bd3x73zCy9BLXs9CWtuNVZA/s1600/menu_knowledge_00130.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4011": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/hunter_chief_emblem.webp",
+          "alt": "Hunter Chief Emblem in-game icon (Bloodborne)",
+          "caption": "Hunter Chief Emblem (Key Item (Cathedral Ward)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXm4-F8ciylM3jaosnC3OH5PJvDIFEWfVsgjSuWjLJ15qkNsu4F0MMrOau1kzPpHe9l_asOCfJ9HNGovi-azpgTi8e_WclGpMgqpjT2mWmluyddTFOBELZLX2dWh-Y0dXA9X0iFH11u70/s1600/menu_knowledge_00006.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4012": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lecture_theatre_key.webp",
+          "alt": "Lecture Theatre Key in-game icon (Bloodborne)",
+          "caption": "Lecture Theatre Key (Key Item (Lecture Building)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_3LlNpFBzZ9OeW5IhBhTssvMjCiEZMNS7S6RoAwhEjwuxh_IQrq3ngUzaMt2EhkaE_ZmhyphenhyphenSMu8H9-lYythcuDiOs17_t3OuIsTXOrRZZsh-smBWZoJ0OQQR1B1sXkJZOJ6QrTEyWrpF0/s1600/menu_knowledge_00116.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4013": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/lunarium_key.webp",
+          "alt": "Lunarium Key in-game icon (Bloodborne)",
+          "caption": "Lunarium Key (Key Item (Byrgenwerth Lunarium)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfF5Ly_aZVh_Qq0IbfoTQfhMLixYvPeuwaBxLgc_KAuczwimNwaY5ZTWf9YHs96zLkrpmOGITo25eqm5GSps8xRJ7NFeyc8DIAr6TOYj1Xyz1zJ3NxvuC1FTeBzTlbwOjjcC4eGGzNPPc/s1600/menu_knowledge_00034.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4014": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/laurences_skull.webp",
+          "alt": "Laurence's Skull in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Laurence's Skull (Key Item (Nightmare Grand Cathedral)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFRJVlV6zWjVlmO70X0zMW5oDYdy76BvYmPUoufZ425CMEOaAjU4UIbMZ2G8kHy6iSJnWbrE5L7dh7G7F6_QWrOL8RBLhWEW5Z3QAWkvqUqXfkrmjHArWtpKkLrofZ_ORtXbubtqtXq6E/s1600/menu_knowledge_00097.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4015": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/underground_cell_inner_chamber_key.webp",
+          "alt": "Underground Cell Inner Chamber Key in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Underground Cell Inner Chamber Key (Key Item (Underground Corpse Pile)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGZVNvM2IXPUQxJHEpALz_sOcZLGZEC-TSimoutQQWbU9EJKvMx97S_R1uLn0hfZzkRh6O4Bt5RJCAvrezRf1MFRwdKjiOosbwf96Ky5oE9LfIzSdo69xZErhdHPbo2iR8dBALOJXsP-Q/s1600/menu_knowledge_00098.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4017": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/eye_pendant.webp",
+          "alt": "Eye Pendant in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Eye Pendant (Key Item (Surgery Altar / Research Hall)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrWgxFBpRIIAbEQHGed3bSVrsOc_TJ2GfSTCwkFyFxPNmjB90xOGViUpeRaCDsW-HGAYnHcanyIrZmhHFIzXEqaBF4eXhVX_AaJylUPD79lK5IiY599Q6CD97h5V9-L5kCw9ovozoiGmI/s1600/menu_knowledge_00104.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4018": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/underground_cell_key.webp",
+          "alt": "Underground Cell Key in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Underground Cell Key (Key Item (Underground Corpse Pile)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIPeYvPnAfVv3bifQVcuhMkh2XnWfTqkJxzCgIIDAH04MkHT6qae9IECnkAibwZJl8JrlU3LBYKi5Gv05fXR3_DqRhxj-3hi4iKCwEk4XigQSN8cA_MIO_x_42sjGyEok_yjnjbjcalkE/s1600/menu_knowledge_00109.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4019": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/balcony_key.webp",
+          "alt": "Balcony Key in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Balcony Key (Key Item (Research Hall / Lumenflower Gardens)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWH6pYMlYKtOOQTH9gWYPnSXHI27olrvE_xmv9R7jrkX0wq-RXcCeeoPb0zy2HkyG7zhHgML10R6n4PqDm0OUU9zVzmtxKYmZsX-p6nCvyeCDt4LL4JAsGFBg9oB9xUx3zYgW4jtsvb_c/s1600/menu_knowledge_00110.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4020": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/astral_clocktower_key.webp",
+          "alt": "Astral Clocktower Key in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Astral Clocktower Key (Key Item (Astral Clocktower)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJUf6LhL6__3ESvkXs0UoFlf55Fgk6YjTigpN1G3S8hDff2pKpdNVxxJaqipOrIn6FIEYt55DkJWOxySjTgdvisd4sOWQEZpdXn9BV0eDJvxgwaGkRreuS5iE31yI66iHMy5-BjZlHUNk/s1600/menu_knowledge_00126.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4021": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/celestial_dial.webp",
+          "alt": "Celestial Dial in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Celestial Dial (Key Item (Astral Clocktower / Fishing Hamlet)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiin-KtXDyC4_U6psqmbUMoOPvSkiOECct2kRoxBAmFr2U5-c8dN-KqtSyytejKa3XukbLJvBbryeKdCv__BZovCh55A7u2uXaV6kzoc71qDCihK0y6dbiuqoKpPIEpTaAU5QIegFfTlT4/s1600/menu_knowledge_00107.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4102": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/workshop_haze_extractor.webp",
+          "alt": "Workshop Haze Extractor in-game icon (Bloodborne)",
+          "caption": "Workshop Haze Extractor (Workshop Ritual Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tdKGYaANa786qTEPyO2bxzSpgq0eJzTOvpAkJnMvDFdJBhEfKQ2dWeVbg9kV4mZOjsa3zOUWmTRBHkufXi2JKpzbnUszY4VdS4eIsQwQcQ8amWAUPRmHvavW1ZnJtrZBRHz_ZS3TYF0/s1600/menu_knowledge_00118.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4104": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/rune_workshop_tool.webp",
+          "alt": "Rune Workshop Tool in-game icon (Bloodborne)",
+          "caption": "Rune Workshop Tool (Workshop Caryll Rune Tool) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQTc2obFATRnc5Y5J9RwzAyUbrz8YRx-IRqFjVYNZSTfJy9iRgIhlj74jLBEiCEXQoB3hSJQuX7eb4g2uCYthpeIIY28QJqgFFVeaFucXxbfUMExOyB2N0XTlWZTK4UZFJu7YiWc7JDEY/s1600/menu_knowledge_00120.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4300": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/small_hair_ornament.webp",
+          "alt": "Small Hair Ornament in-game icon (Bloodborne)",
+          "caption": "Small Hair Ornament (Quest Relic (Abandoned Old Workshop)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwQW5DDnX133uRHdYldnWsNvfS6eJxPd7HllrVyq-bYYRdIwg_HSiNbcbMvn-Z-E7DznuGQ1kaW4linRTDThv1Yd0pGsTCEFNcCpa5W60_qvaxYMY1Wm59OObkRzj0X2PMnHnf0JTGl6o/s1600/menu_knowledge_00180.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4304": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/ring_of_betrothal.webp",
+          "alt": "Ring of Betrothal in-game icon (Bloodborne)",
+          "caption": "Ring of Betrothal (Chalice Labyrinth Relic (Pthumerian Betrothal)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipDgkZA5CM85AkmwrEzy0jxeNv_sCXqs5Bcft5JCLXy-7_EKa2rnQve7CGGLrXkRDMkQ1FHcC2sYiRzkhyphenhyphenA-9D-s1oovn0XIc3by1B7RNSILmO_na_PKxTiJjgNHWINEhmJdHfc6yCyLw/s1600/menu_knowledge_00185.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4305": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/queenly_flesh.webp",
+          "alt": "Queenly Flesh in-game icon (Bloodborne)",
+          "caption": "Queenly Flesh (Quest Relic (Queen Annalise's Remains)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYO756rhGkPkxweLRnmkuQ_NIolZGYKbRT3iaXWKXTFtJS5In-oW6vNu_gl1zhrVF_GVHxmaO8JtaQjPMkKgjxYsFKWqhyphenhyphen9DAnvyYLgYlOqK9brmtfytAG2g91XGYlmrlRAkAHK7ql2bE/s1600/menu_knowledge_00186.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4308": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/unopened_summons.webp",
+          "alt": "Unopened Summons in-game icon (Bloodborne)",
+          "caption": "Unopened Summons (Quest Key Item (Alfred's Cainhurst Summons)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIqQzevmAioZWPstTamGKrxsL8HDHOTU1DNT-fb5Is49xrZYl0CzL7NMNEEwaxkhBhYW4ECchwLaQwSQgoY2iuCb6GyDyeSvlwXxET-dB0w8MbU9ijqu6OLnGnbCGooo1qPXwim1lXj14/s1600/menu_knowledge_00189.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4310": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/tonsil_stone.webp",
+          "alt": "Tonsil Stone in-game icon (Bloodborne)",
+          "caption": "Tonsil Stone (Eldritch Relic (Amygdala / Lecture Building)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP9ImA-grGObQlKUSxdWn4HDp70fG3dWoktEl8bpJxeha_86uQf8EBa5DXpoogqjC9ujzkRYEZiGL7LHkHd2GuMgb0v9K1AXTEAg3ic1ITMNUnZ4TfqFSQ2nOz3g6Z3yzeyJ3fp7pg-yQ/s1600/menu_knowledge_00191.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4311": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/eye_of_a_blood_drunk_hunter.webp",
+          "alt": "Eye of a Blood-drunk Hunter in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Eye of a Blood-drunk Hunter (Key Item (Entry to The Old Hunters Nightmare)) — authentic in-game menu icon from Bloodborne: The Old Hunters.",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh57xsYj04wUVdtwu7dSk6LBR0L8jO1j5KIJvP0-I4w1WuSIOl2iMtoAyltVxk1JAD7ExHMCjNEZtq1cjvH2x9KLpEW5RBymr1PxPihbtbizon97DirPuZiNyvmpDz1MKwHhOXlw0kpo4Q/s1600/menu_knowledge_00070.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4312": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/old_hunter_bell.webp",
+          "alt": "Old Hunter Bell in-game icon (Bloodborne)",
+          "caption": "Old Hunter Bell (Multiplayer Bell (Old Hunter Summons)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDPH019W_CvFi30x5XyycYTn3STu1PKxzN0bGNX-PpOWnA6sMgyimF-eb7mncM4A-p0BbnUF3sjUA7swyn_G4D9i2F0sD20hAi8jdw0cHLvMxmY39uDqCG15G2vxiWM0GrD2sp9alpMvQ/s1600/menu_knowledge_00071.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4320": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/one_third_of_umbilical_cord.webp",
+          "alt": "One Third of Umbilical Cord in-game icon (Bloodborne)",
+          "caption": "One Third of Umbilical Cord — Cord of the Eye — Abandoned Old Workshop (Moon Presence & Hunter's Dream) (authentic in-game menu icon).",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYkzQJq-ErZDRvYj7BhdoUM33oibz8CTKKzQLbTUzjVbAmGxFt8BejnUc0RduZGEo9lF4AAUju0tzdvRxuX_WQOSxQ_wwl4ZQumRgBUWT0IvP6eqDdcqAnJEh114Aa8Mifn0pCoKz22i4/s1600/menu_knowledge_00035.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4321": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/one_third_of_umbilical_cord.webp",
+          "alt": "One Third of Umbilical Cord in-game icon (Bloodborne)",
+          "caption": "One Third of Umbilical Cord — Cord of the Eye — Arianna's Child of Blood (Formless Oedon) (authentic in-game menu icon).",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYkzQJq-ErZDRvYj7BhdoUM33oibz8CTKKzQLbTUzjVbAmGxFt8BejnUc0RduZGEo9lF4AAUju0tzdvRxuX_WQOSxQ_wwl4ZQumRgBUWT0IvP6eqDdcqAnJEh114Aa8Mifn0pCoKz22i4/s1600/menu_knowledge_00035.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4322": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/one_third_of_umbilical_cord.webp",
+          "alt": "One Third of Umbilical Cord in-game icon (Bloodborne)",
+          "caption": "One Third of Umbilical Cord — Cord of the Eye — Impostor Iosefka's Clinic (Provost Willem & Byrgenwerth) (authentic in-game menu icon).",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYkzQJq-ErZDRvYj7BhdoUM33oibz8CTKKzQLbTUzjVbAmGxFt8BejnUc0RduZGEo9lF4AAUju0tzdvRxuX_WQOSxQ_wwl4ZQumRgBUWT0IvP6eqDdcqAnJEh114Aa8Mifn0pCoKz22i4/s1600/menu_knowledge_00035.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4323": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/one_third_of_umbilical_cord.webp",
+          "alt": "One Third of Umbilical Cord in-game icon (Bloodborne)",
+          "caption": "One Third of Umbilical Cord — Cord of the Eye — Mergo's Wet Nurse (School of Mensis & Mergo) (authentic in-game menu icon).",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-consumables-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYkzQJq-ErZDRvYj7BhdoUM33oibz8CTKKzQLbTUzjVbAmGxFt8BejnUc0RduZGEo9lF4AAUju0tzdvRxuX_WQOSxQ_wwl4ZQumRgBUWT0IvP6eqDdcqAnJEh114Aa8Mifn0pCoKz22i4/s1600/menu_knowledge_00035.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4330": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/yharnam_stone.webp",
+          "alt": "Yharnam Stone in-game icon (Bloodborne)",
+          "caption": "Yharnam Stone (Chalice Sovereign Relic (Queen Yharnam)) — authentic in-game menu icon from Bloodborne.",
+          "game": "Bloodborne",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBGLAJM8RKRIarhz7c1dgxFE6lM8I285Z-ExEJErXpdZhXqoXFeovW_Pb4WOV5y5hQ830QiQXqTLd7lEzufZb3E84CyVOgUheoZ_biLq-0IfqfJwRfbIvqZSiT0x2N2NSxAiyeYwnw468/s1600/menu_knowledge_00036.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4340": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/brain_fluid.webp",
+          "alt": "Brain Fluid in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Brain Fluid — Research Hall Quest Relic — Stage 1 (Saint Adeline) (authentic in-game menu icon).",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpjDzb7Vacxt40nLsSmdxxdZ7Vw45FI1-2trejv3cka7xCe-YVvqvUMfhGfK_SLJqk6YIlFa1KOnekGpFCSFw-J2ey-xHNxNvPuCn3YorSlSPXQtTOIEOLLdumn1b99bZB51YBZhuWglg/s1600/menu_knowledge_00100.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4341": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/brain_fluid.webp",
+          "alt": "Brain Fluid in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Brain Fluid — Research Hall Quest Relic — Stage 2 (Saint Adeline & The Ocean) (authentic in-game menu icon).",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpjDzb7Vacxt40nLsSmdxxdZ7Vw45FI1-2trejv3cka7xCe-YVvqvUMfhGfK_SLJqk6YIlFa1KOnekGpFCSFw-J2ey-xHNxNvPuCn3YorSlSPXQtTOIEOLLdumn1b99bZB51YBZhuWglg/s1600/menu_knowledge_00100.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    },
+    "goods_4342": {
+      "images": [
+        {
+          "file": "assets/img/items/relics/brain_fluid.webp",
+          "alt": "Brain Fluid in-game icon (Bloodborne: The Old Hunters)",
+          "caption": "Brain Fluid — Research Hall Quest Relic — Stage 3 (Saint Adeline's Insight) (authentic in-game menu icon).",
+          "game": "Bloodborne: The Old Hunters",
+          "source_name": "Bloodborne-Wiki",
+          "source_url": "https://www.bloodborne-wiki.com/2018/06/in-game-art-key-items-datamined.html",
+          "original_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpjDzb7Vacxt40nLsSmdxxdZ7Vw45FI1-2trejv3cka7xCe-YVvqvUMfhGfK_SLJqk6YIlFa1KOnekGpFCSFw-J2ey-xHNxNvPuCn3YorSlSPXQtTOIEOLLdumn1b99bZB51YBZhuWglg/s1600/menu_knowledge_00100.png",
+          "kind": "icon",
+          "width": 220,
+          "height": 220
+        }
+      ]
+    }
+  }
+}
